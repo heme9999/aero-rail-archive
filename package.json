@@ -9,6 +9,7 @@
     "lint": "oxlint",
     "preview": "npm run build && wrangler dev",
     "deploy": "npm run build && wrangler deploy",
+    "nscale:check": "node --experimental-strip-types scripts/check-nscale.mjs",
     "images:check": "node scripts/update-image-credits.mjs",
     "images:update": "node scripts/update-image-credits.mjs --write"
   },

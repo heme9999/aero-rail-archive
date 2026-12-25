@@ -57,6 +57,12 @@ npm run images:check   # 核对图片是否存在、路径是否正确
 npm run images:update  # 同时更新作者与许可信息 (src/data/imageCredits.ts)
 ```
 
+N 比例模型专页（`/n-scale`）的数据在 `src/nscale/data/`，修改后检查：
+
+```bash
+npm run nscale:check   # 必填字段、来源网址、重复货号、引用是否有效
+```
+
 ---
 
 ## 🌐 在线体验 / Live Demo

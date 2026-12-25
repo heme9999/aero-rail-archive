@@ -1,5 +1,5 @@
 import React from 'react';
-import { Plane, Train, Box, Award, PlusCircle, Search } from 'lucide-react';
+import { Plane, Train, Box, Award, PlusCircle, Search, TrainTrack } from 'lucide-react';
 
 interface HeaderProps {
   activeTab: string;
@@ -160,6 +160,14 @@ export const Header: React.FC<HeaderProps> = ({
             <Box className="w-3.5 h-3.5 text-purple-400" />
             <span>📦 比例模型收录 / Scale Models</span>
           </button>
+
+          <a
+            href="/n-scale"
+            className="btn-press px-3.5 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap flex items-center space-x-1.5 transition-all text-slate-400 hover:text-emerald-300 hover:bg-slate-900/60"
+          >
+            <TrainTrack className="w-3.5 h-3.5 text-emerald-400" />
+            <span>N 比例火车 / N Scale</span>
+          </a>
 
           <button
             onClick={() => setActiveTab('retired')}

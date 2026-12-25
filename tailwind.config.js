@@ -2,6 +2,7 @@
 export default {
   content: [
     "./index.html",
+    "./n-scale.html",
     "./src/**/*.{js,ts,jsx,tsx}",
   ],
   darkMode: 'class',

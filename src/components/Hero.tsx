@@ -1,5 +1,5 @@
 import React from 'react';
-import { Plane, Train, Box, History } from 'lucide-react';
+import { Plane, Train, Box, History, TrainTrack } from 'lucide-react';
 
 interface HeroProps {
   totalVehicles: number;
@@ -77,6 +77,14 @@ export const Hero: React.FC<HeroProps> = ({
               <span className="text-emerald-300 font-semibold">KATO / TOMIX</span>、
               <span className="text-indigo-300 font-semibold">中车文创 / 长鸣火模</span> 等各大主流实体模玩典藏数据。
             </p>
+
+            <a
+              href="/n-scale"
+              className="btn-press mt-5 inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold bg-emerald-400 hover:bg-emerald-300 text-slate-950"
+            >
+              <TrainTrack className="w-4 h-4 shrink-0" aria-hidden="true" />
+              <span>N 比例火车模型目录 / N Scale Trains</span>
+            </a>
 
             {/* Quick Filter Tags (Tactile Chips) */}
             <div className="mt-5 -mx-4 px-4 sm:mx-0 sm:px-0 py-1 flex sm:flex-wrap items-center gap-2 overflow-x-auto sm:overflow-visible scrollbar-none">
