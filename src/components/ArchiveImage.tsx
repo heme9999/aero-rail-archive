@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { ImageOff } from 'lucide-react';
-import { imageCredit, imageSources } from '../lib/images';
+import { imageCredit, imageSources, photoNote } from '../lib/images';
 
 interface ArchiveImageProps {
   url: string;
@@ -23,17 +23,33 @@ export const ArchiveImage: React.FC<ArchiveImageProps> = ({ url, alt, sizes, cla
     );
   }
 
+  const note = photoNote(url);
+
   return (
     <img
       key={url}
       {...imageSources(url)}
       sizes={sizes}
-      alt={alt}
+      alt={alt && note ? `${alt}（${note.zh}）` : alt}
       className={className}
       loading={eager ? 'eager' : 'lazy'}
       decoding="async"
       onError={() => setFailedUrl(url)}
     />
+  );
+};
+
+/** 照片与条目不符时，直接在照片上注明 */
+export const PhotoNote: React.FC<{ url: string; className?: string }> = ({ url, className = '' }) => {
+  const note = photoNote(url);
+  if (!note) return null;
+  return (
+    <span
+      title={note.en}
+      className={`inline-block text-[11px] leading-snug px-2 py-0.5 rounded-md bg-amber-950/90 text-amber-200 border border-amber-500/40 ${className}`}
+    >
+      {note.zh}
+    </span>
   );
 };
 

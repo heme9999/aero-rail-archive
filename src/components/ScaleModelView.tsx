@@ -3,7 +3,7 @@ import type { Vehicle, ScaleModelItem, Livery } from '../types';
 import { ExternalLink, Sparkles, Filter, SearchX } from 'lucide-react';
 import { isModelPhoto } from '../lib/images';
 import { matchesModel, queryTerms } from '../lib/search';
-import { ArchiveImage } from './ArchiveImage';
+import { ArchiveImage, PhotoNote } from './ArchiveImage';
 
 interface ScaleModelViewProps {
   vehicles: Vehicle[];
@@ -175,7 +175,7 @@ export const ScaleModelView: React.FC<ScaleModelViewProps> = ({
                   url={item.model.imageUrl || item.livery.photoUrl}
                   alt={
                     isModelPhoto(item.model.imageUrl)
-                      ? `${item.model.brand} ${item.model.itemCode} 相关实体模型照片`
+                      ? `${item.vehicle.modelName.zh} 展出模型照片，不是 ${item.model.brand} ${item.model.itemCode} 商品`
                       : `${item.vehicle.modelName.zh} 真实载具参考图`
                   }
                   sizes="(min-width: 1024px) 400px, (min-width: 768px) 45vw, 92vw"
@@ -196,9 +196,14 @@ export const ScaleModelView: React.FC<ScaleModelViewProps> = ({
                   {/* Collector Diecast Badge */}
                   <span className="text-[10px] font-mono font-semibold px-2 py-0.5 rounded-full bg-indigo-950/90 text-indigo-300 border border-indigo-700/80 backdrop-blur-sm shadow-sm flex items-center space-x-1">
                     <Sparkles className="w-3 h-3 text-indigo-400" />
-                    <span>{isModelPhoto(item.model.imageUrl) ? '模型实拍' : '真机/真车参考图'}</span>
+                    <span>{isModelPhoto(item.model.imageUrl) ? '展出模型（非本商品）' : '真机/真车参考图'}</span>
                   </span>
                 </div>
+
+                <PhotoNote
+                  url={item.model.imageUrl || item.livery.photoUrl}
+                  className="absolute bottom-10 left-3"
+                />
 
                 {/* Bottom Model Info Banner */}
                 <div className="absolute bottom-2.5 left-3 right-3 flex items-center justify-between text-xs font-mono">

@@ -3,7 +3,7 @@ import type { Vehicle } from '../types';
 import { OPERATORS } from '../data/database';
 import { isModelPhoto } from '../lib/images';
 import { useDialog } from '../lib/useDialog';
-import { ArchiveImage, ImageCredit } from './ArchiveImage';
+import { ArchiveImage, ImageCredit, PhotoNote } from './ArchiveImage';
 import { StatusBadge } from './StatusBadge';
 import { Lightbox } from './Lightbox';
 import {
@@ -116,6 +116,7 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
                 <div className="font-mono text-sky-400 text-[11px]">当前展示涂装 / Displayed Livery:</div>
                 <div className="font-semibold text-white text-sm">{activeLivery?.name.zh}</div>
                 <div className="font-mono text-slate-400 text-xs">{activeLivery?.name.en}</div>
+                <PhotoNote url={activeLivery?.photoUrl || vehicle.heroImage} className="mt-1" />
               </div>
             </div>
             <ImageCredit url={activeLivery?.photoUrl || vehicle.heroImage} className="mt-2" />
@@ -257,7 +258,7 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
                       <div className="h-48 sm:h-56 overflow-hidden">
                         <ArchiveImage
                           url={vehicle.prototype.photoUrl}
-                          alt={`${vehicle.prototype.name.zh} 档案参考图`}
+                          alt={vehicle.prototype.photoCaption.zh}
                           sizes="(min-width: 1024px) 400px, 92vw"
                           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                         />
@@ -267,8 +268,8 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
                         参考实拍 / Reference
                       </div>
                       <div className="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between pointer-events-none">
-                        <span className="text-[11px] font-mono font-semibold px-2 py-0.5 rounded bg-slate-950/90 text-sky-300 border border-sky-800 backdrop-blur-sm truncate max-w-[200px]">
-                          {vehicle.prototype.liveryName.zh}
+                        <span className="text-[11px] font-mono font-semibold px-2 py-0.5 rounded bg-slate-950/90 text-sky-300 border border-sky-800 backdrop-blur-sm ">
+                          {vehicle.prototype.photoCaption.zh}
                         </span>
                         <div className="p-1 rounded-lg bg-sky-500 text-slate-950 opacity-90 group-hover:scale-110 transition-transform">
                           <Maximize2 className="w-3.5 h-3.5" />
@@ -276,7 +277,7 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
                       </div>
                     </button>
                     <p className="mt-2 text-[11px] text-slate-400">
-                      配图可能是同型号的其他机号/车号，实际拍摄对象以下方图片来源为准。
+                      {vehicle.prototype.photoCaption.en}
                     </p>
                     <ImageCredit url={vehicle.prototype.photoUrl} className="mt-1" />
                   </div>
@@ -339,18 +340,18 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
             </div>
           )}
 
-          {/* NEW SECTION: Close-Up Photo Gallery (特写图片) */}
+          {/* NEW SECTION: Close-Up Photo Gallery (图片画廊) */}
           {vehicle.detailPhotos && vehicle.detailPhotos.length > 0 && (
             <div className="bg-slate-950/90 rounded-2xl p-5 border border-slate-800">
               <div className="flex items-center justify-between mb-4">
                 <div className="flex items-center space-x-2">
                   <Camera className="w-4 h-4 text-sky-400" />
                   <h3 className="text-base font-bold text-white">
-                    机械构造与涂装特写画廊 / Close-up Engineering & Detail Gallery
+                    图片画廊 / Photo Gallery
                   </h3>
                 </div>
                 <span className="text-xs font-mono text-slate-400">
-                  收录 {vehicle.detailPhotos.length} 张高清细节特写
+                  收录 {vehicle.detailPhotos.length} 张图片
                 </span>
               </div>
 
@@ -486,7 +487,7 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
                                 url={m.imageUrl || activeLivery.photoUrl}
                                 alt={
                                   isModelPhoto(m.imageUrl)
-                                    ? `${m.brand} ${m.itemCode} 相关实体模型照片`
+                                    ? `${vehicle.modelName.zh} 展出模型照片，不是 ${m.brand} ${m.itemCode} 商品`
                                     : `${vehicle.modelName.zh} 真实载具参考图`
                                 }
                                 sizes="(min-width: 640px) 440px, 92vw"
@@ -503,9 +504,10 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
                                   </span>
                                 </div>
                                 <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-indigo-950/90 text-indigo-300 border border-indigo-700/80 backdrop-blur-sm">
-                                  {isModelPhoto(m.imageUrl) ? '模型实拍' : '真机/真车参考图'}
+                                  {isModelPhoto(m.imageUrl) ? '展出模型（非本商品）' : '真机/真车参考图'}
                                 </span>
                               </div>
+                              <PhotoNote url={m.imageUrl || activeLivery.photoUrl} className="absolute bottom-2 left-2 right-2" />
                             </div>
 
                             <div className="p-3">
@@ -564,14 +566,14 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
         <Lightbox
           url={activeDetailPhoto.url}
           alt={activeDetailPhoto.title.zh}
-          label={`特写大图：${activeDetailPhoto.title.zh}`}
+          label={`图片大图：${activeDetailPhoto.title.zh}`}
           heading={
             <>
               <span className="hidden md:inline-block text-xs font-semibold text-slate-300 max-w-[260px] truncate">
                 {vehicle.modelName.zh}
               </span>
               <span className="text-xs font-mono font-bold text-sky-400 bg-sky-950/80 px-2.5 py-1 rounded-full border border-sky-500/30 tabular-nums whitespace-nowrap">
-                特写 {activeDetailPhotoIndex + 1} / {vehicle.detailPhotos.length}
+                图片 {activeDetailPhotoIndex + 1} / {vehicle.detailPhotos.length}
               </span>
             </>
           }
@@ -624,7 +626,7 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
       {isPrototypePhotoOpen && vehicle.prototype && (
         <Lightbox
           url={vehicle.prototype.photoUrl}
-          alt={`${vehicle.prototype.name.zh} 档案参考图`}
+          alt={vehicle.prototype.photoCaption.zh}
           label={`原型档案大图：${vehicle.prototype.name.zh}`}
           heading={
             <span className="hidden sm:inline text-xs font-mono font-bold text-sky-400 bg-sky-950/80 px-2.5 py-1 rounded-full border border-sky-500/30">
@@ -640,7 +642,7 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
                   {vehicle.prototype.name.zh} ({vehicle.prototype.codeNumber})
                 </h3>
                 <span className="text-xs font-mono px-2 py-0.5 rounded bg-sky-950 text-sky-300 border border-sky-800">
-                  {vehicle.prototype.liveryName.zh}
+                  {vehicle.prototype.photoCaption.zh}
                 </span>
               </div>
               <p className="text-xs text-slate-300 mt-1 max-w-3xl line-clamp-4 md:line-clamp-none">

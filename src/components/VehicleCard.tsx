@@ -2,7 +2,7 @@ import React from 'react';
 import type { Vehicle } from '../types';
 import { OPERATORS } from '../data/database';
 import { vehicleHref } from '../lib/useSelectedVehicle';
-import { ArchiveImage } from './ArchiveImage';
+import { ArchiveImage, PhotoNote } from './ArchiveImage';
 import { StatusBadge } from './StatusBadge';
 import { Plane, Train, Gauge, Users, ArrowUpRight, Box, Camera } from 'lucide-react';
 
@@ -58,11 +58,13 @@ export const VehicleCard: React.FC<VehicleCardProps> = ({ vehicle, onSelect }) =
           <StatusBadge vehicle={vehicle} />
         </div>
 
+        <PhotoNote url={vehicle.heroImage} className="absolute bottom-10 left-3 pointer-events-none" />
+
         {/* Badges on bottom */}
         <div className="absolute bottom-3 left-3 flex items-center space-x-1.5 pointer-events-none">
           <div className="flex items-center space-x-1 font-mono text-[11px] px-2 py-0.5 rounded-md bg-slate-950/80 text-sky-300 border border-white/[0.08] backdrop-blur-sm">
             <Camera className="w-3 h-3 text-sky-400" />
-            <span className="tabular-nums">{vehicle.detailPhotos.length} 张特写</span>
+            <span className="tabular-nums">{vehicle.detailPhotos.length} 张图片</span>
           </div>
           {vehicle.prototype && (
             <div className="flex items-center space-x-1 font-mono text-[11px] px-2 py-0.5 rounded-md bg-sky-950/90 text-sky-200 border border-sky-400/30 backdrop-blur-sm" title={vehicle.prototype.name.zh}>

@@ -58,6 +58,7 @@ export interface PrototypeInfo {
   testLocation: LocalizedString; // e.g. "上海浦东国际机场 / 陕西阎良国家试飞院"
   significance: LocalizedString; // 关键验证使命与工程历史
   photoUrl: string; // 高清真机实拍直链
+  photoCaption: LocalizedString; // 照片实际拍摄对象（可能不是原型机本身）
   liveryName: LocalizedString; // 原厂测试/首飞涂装
   currentStatus: LocalizedString; // 现存状态 (科研试飞中、博物馆典藏等)
 }

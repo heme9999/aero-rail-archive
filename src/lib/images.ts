@@ -1,4 +1,5 @@
 import { IMAGE_CREDITS } from '../data/imageCredits';
+import { PHOTO_NOTES } from '../data/photoNotes';
 
 // Wikimedia 只提供固定档位的缩略图，其他宽度会返回 400
 const THUMB_WIDTHS = [330, 500, 960, 1280, 1920];
@@ -50,8 +51,16 @@ export function imageCredit(url: string) {
   };
 }
 
-// 目前只有这一张图拍的是实体模型，其余“模型图”都是真机/真车照片
-const MODEL_PHOTOS = new Set(['Kyoto_Railway_Museum_(1)_-_JNR_Shinkansen_Series_0_car_22-1_model.jpg']);
+/** 照片与所在条目的车型或涂装不符时的说明 */
+export function photoNote(url: string) {
+  return PHOTO_NOTES[commonsFile(url) ?? ''];
+}
+
+// 目前只有这两张图拍的是展出的实体模型（不是条目里出售的商品），其余“模型图”都是真机/真车照片
+const MODEL_PHOTOS = new Set([
+  'Kyoto_Railway_Museum_(1)_-_JNR_Shinkansen_Series_0_car_22-1_model.jpg',
+  'MA60_from_Joy_Air.jpg',
+]);
 
 export function isModelPhoto(url: string): boolean {
   return MODEL_PHOTOS.has(commonsFile(url) ?? '');

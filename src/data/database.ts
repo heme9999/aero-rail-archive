@@ -873,14 +873,11 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: 'ana-pokemon-1998',
-        name: { zh: '全日空 1998 首届宝可梦皮卡丘黄色特别彩绘 (JA8957)', en: 'ANA 1998 Original Pokemon Pikachu Jet (JA8957)' },
+        name: { zh: '全日空皮卡丘黄色特别彩绘 "Pikachu Jumbo" (JA8957)', en: 'ANA Yellow Pikachu Livery "Pikachu Jumbo" (JA8957)' },
         type: 'special',
-        yearsActive: '1998 - 2006',
+        yearsActive: '2004 - 2013',
         operatorId: 'ana',
-        description: {
-          zh: '整架波音 747 涂满明黄色背景，机身两侧分别绘有皮卡丘、妙蛙种子、喷火龙、梦幻等经典初代宝可梦，客舱头枕巾、纸杯与乘务员围裙均为宝可梦专属定制。',
-          en: 'Adorned in brilliant canary yellow with Pikachu, Mew, and Charizard murals across the giant fuselage, complete with themed headrest covers and flight amenities.',
-        },
+        description: { zh: '机身以明黄色为底，绘有皮卡丘等宝可梦角色。图中为 JA8957，停在羽田机场。这架飞机的黄色彩绘于 2004 年启用，并非 1998 年的首届宝可梦彩绘。', en: 'Bright yellow fuselage with Pikachu and other Pokémon characters. The photo shows JA8957 parked at Haneda. This yellow scheme was introduced in 2004; it is not the original 1998 Pokémon livery.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/4/4c/ANA_B747-481D_%28JA8957_%22Pikachu_Jumbo%22%29_%40_HND_RJTT_%28828722331%29.jpg',
         isRetired: true,
         scaleModels: [
@@ -900,10 +897,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '全日空 747 宝可梦彩绘机起飞展翼特写 (JA8956)', en: 'ANA Pokemon Jet Rotation & Wingspan (JA8956)' },
-        caption: { zh: '黄色宝可梦涂装起飞瞬间，机身下腹与翼尖气动结构展露无遗，机身上憨态可掬的皮卡丘清晰可见。', en: 'Vibrant yellow fuselage rotating into the air, showcasing Pikachu and iconic character art across the double-deck Boeing 747.' },
+        title: { zh: 'JA8956 羽田机场起飞', en: 'JA8956 Taking Off from Haneda' },
+        caption: { zh: '从下方远拍的全日空 747-400D（JA8956）起飞照片。这架是粉、绿、蓝、黄多色花朵彩绘的 "Ohana Jumbo"，不是 JA8957 的黄色皮卡丘彩绘。', en: 'ANA 747-400D JA8956 climbing out, seen from below at a distance. This is the multicolour flower-themed "Ohana Jumbo", not the yellow Pikachu livery of JA8957.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/9/9b/JA8956_take_off_%28412748934%29.jpg',
-        tag: { zh: '起飞满框特写', en: 'Takeoff Profile' },
+        tag: { zh: '起飞离场', en: 'Takeoff' },
       },
     ],
   },
@@ -1035,22 +1032,22 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '1号机 JA381A (Lani) 成田机场滑行机身侧后方全景', en: 'JA381A (Lani) Blue Turtle Side & Tail Profile at NRT' },
-        caption: { zh: '晴空蓝海龟彩绘机身侧面与高耸垂直尾翼全景，展现巨大的双层客舱舷窗与翼展。', en: 'Side and empennage perspective of Lani in brilliant sky blue livery taxiing at Narita.' },
+        title: { zh: '1号机 JA381A (Lani) 成田机场即将接地', en: 'JA381A (Lani) About to Touch Down at Narita' },
+        caption: { zh: '从侧后方拍摄，1号机起落架放下，尚未接地，可见蓝色海龟彩绘和双层舷窗。', en: 'JA381A seen from the rear quarter just before touchdown, gear down, showing the blue turtle artwork and two rows of windows.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/ANA_Airbus_A380_JA381A_in_Narita.jpg/1280px-ANA_Airbus_A380_JA381A_in_Narita.jpg',
-        tag: { zh: '1号蓝海龟全景', en: 'Lani Livery' },
+        tag: { zh: '1号蓝海龟降落', en: 'Lani Landing' },
       },
       {
-        title: { zh: '2号机 JA382A (Kai) 翡翠绿海龟成田机场五边进近降落', en: 'JA382A (Kai) Emerald Ocean Landing Approach at NRT' },
-        caption: { zh: '翡翠绿色彩绘机身在低空平稳进近降落，全开缝翼襟翼与22轮主起落架清晰可见。', en: 'Kai in vibrant emerald green on final approach to Narita with gear and flaps deployed.' },
+        title: { zh: '2号机 JA382A (Kai) 成田机场进近降落', en: 'JA382A (Kai) on Approach to Narita' },
+        caption: { zh: '翡翠绿彩绘的2号机低空进近，襟翼和起落架已放下。', en: 'JA382A in emerald green on final approach with flaps and landing gear down.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/ANA_Airbus_A380_JA382A_in_Narita.jpg/1280px-ANA_Airbus_A380_JA382A_in_Narita.jpg',
         tag: { zh: '2号绿海龟降落', en: 'Kai Approach' },
       },
       {
-        title: { zh: '3号机 JA383A (Ka La) 成田停机坪滑行正侧面全景', en: 'JA383A (Ka La) Sunset Orange Full Side Profile at NRT' },
-        caption: { zh: '夕阳橙色3号机在成田机场停机坪平稳滑行，机身中后段夏威夷亲子小海龟彩绘生动呈现。', en: 'Ka La dressed in warm Hawaiian sunset orange taxiing across the tarmac at Narita.' },
+        title: { zh: '3号机 JA383A (Ka La) 在成田机场地面', en: 'JA383A (Ka La) on the Ground at Narita' },
+        caption: { zh: '从侧后方拍摄，橙色3号机停在地面，机头前有牵引车，机身后段可见小海龟彩绘。', en: 'JA383A in sunset orange on the ground with a tug at the nose, seen from the rear quarter; smaller turtles are visible on the rear fuselage.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/JA383A_NRT_2026-05-24.jpg/1280px-JA383A_NRT_2026-05-24.jpg',
-        tag: { zh: '3号橙海龟全貌', en: 'Ka La Profile' },
+        tag: { zh: '3号橙海龟', en: 'Ka La' },
       },
     ],
   },
@@ -1085,10 +1082,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'special',
         yearsActive: '2015 - 至今 / Present',
         operatorId: 'ana',
-        description: {
-          zh: '整架梦想客机机头至驾驶舱风挡采用 R2-D2 机器人的钴蓝与银白机械纹路涂装，机尾喷涂 ANA 蓝带，极具未来科幻感。',
-          en: 'Cobalt-blue droid sensor patterns across the nose with Star Wars logotype on the Dreamliner fuselage.',
-        },
+        description: { zh: '机头和前机身采用 R2-D2 的蓝白图案，机身印有 STAR WARS 字样，垂直尾翼为 ANA 蓝色标志。图中为 JA873A。', en: 'Blue-and-white R2-D2 pattern on the nose and forward fuselage with STAR WARS titles and the blue ANA tail. The photo shows JA873A.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/JA873A_%2832075943136%29.jpg/1280px-JA873A_%2832075943136%29.jpg',
         isRetired: false,
         scaleModels: [
@@ -1108,28 +1102,28 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: 'JA873A R2-D2 机械机鼻正面特写', en: 'JA873A Star Wars Droid Nose Taxi Profile' },
-        caption: { zh: '机身正前方雷达罩与电子舱天线完美与 R2-D2 机械面具吻合，科幻感拉满。', en: 'Precisely positioned droid lens graphics over the forward radar radome.' },
+        title: { zh: 'JA873A 北京首都机场进近降落', en: 'JA873A Landing at Beijing Capital' },
+        caption: { zh: '飞行中的整机侧面照，起落架放下，可见前机身的 R2-D2 蓝白图案。', en: 'Full side view in flight with gear down, showing the blue-and-white R2-D2 pattern on the forward fuselage.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/JA873A%40PEK_%2820200705130526%29.jpg/1280px-JA873A%40PEK_%2820200705130526%29.jpg',
-        tag: { zh: '星战机鼻特写', en: 'Droid Nose Art' },
+        tag: { zh: '进近侧影', en: 'On Approach' },
       },
       {
-        title: { zh: 'JA873A 星战客机全侧面滑行英姿', en: 'JA873A Star Wars Full Fuselage Taxi' },
-        caption: { zh: '波音 787-9 碳纤维流线机身与 STAR WARS 官方字标、GEnx 发动机及超临界机翼。', en: 'Full side profile featuring official Star Wars branding and raked wingtips.' },
+        title: { zh: 'JA873A 地面机头正面', en: 'JA873A Head-on on the Ground' },
+        caption: { zh: '从正前方拍摄的地面照片，可见机头、机翼和两侧发动机。', en: 'Head-on view on the ground showing the nose, wings and both engines.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/JA873A_%2832075943136%29.jpg/1280px-JA873A_%2832075943136%29.jpg',
-        tag: { zh: '机身侧景', en: 'Side Profile' },
+        tag: { zh: '机头正面', en: 'Head-on' },
       },
       {
-        title: { zh: 'STAR WARS 机身中段官方标识特写', en: 'Star Wars Fuselage Branding Close-Up' },
-        caption: { zh: '机身正中央醒目的卢卡斯影业授权 STAR WARS 巨幅字样与客舱窗格排列。', en: 'Iconic Star Wars typography adorning the mid-fuselage passenger section.' },
+        title: { zh: 'JA873A 地面整机侧面', en: 'JA873A Full Side View on the Ground' },
+        caption: { zh: '地面整机侧面照，前机身为 R2-D2 图案，机身印有 STAR WARS 字样。', en: 'Full side view on the ground with the R2-D2 pattern and STAR WARS titles.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/e/e4/All_Nippon_Airways_%28Star_Wars_R2-D2_Livery%29%2C_JA873A%2C_Boeing_787-9_Dreamliner_%2840665125243%29.jpg',
-        tag: { zh: '星战专属涂装', en: 'Livery Detail' },
+        tag: { zh: '整机侧面', en: 'Side View' },
       },
       {
-        title: { zh: '停机坪整备与滑行道离场特写', en: 'JA873A Apron & Taxiway Departure' },
-        caption: { zh: '全日空 JA873A 滑入跑道前的前起落架舱门细节与高辨识度蓝色天线罩。', en: 'Nose gear and forward fuselage radome details during departure line-up.' },
+        title: { zh: 'JA873A 北京首都机场滑行', en: 'JA873A Taxiing at Beijing Capital' },
+        caption: { zh: '从侧后方拍摄，JA873A 正滑向北京首都机场 36R 跑道。', en: 'JA873A taxiing toward runway 36R at Beijing Capital, seen from the rear quarter.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/JA873A%40PEK_%2820201013154520%29.jpg/1280px-JA873A%40PEK_%2820201013154520%29.jpg',
-        tag: { zh: '起飞滑行', en: 'Runway Lineup' },
+        tag: { zh: '滑行', en: 'Taxiing' },
       },
     ],
   },
@@ -1164,10 +1158,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'special',
         yearsActive: '2019 - 至今 / Present',
         operatorId: 'jal',
-        description: {
-          zh: '素雅洁白的机身尾部以巨大的深红色手写体“AIRBUS A350”贯穿后货舱，尾翼为日航标志性红色仙鹤“鹤丸”金边标。',
-          en: 'Crisp white fuselage punctuated by giant crimson red script reading "AIRBUS A350" along the aft section, beneath the iconic red Tsurumaru crane tail.',
-        },
+        description: { zh: '白色机身后段印有大幅红色 "AIRBUS A350" 字样，垂直尾翼为日航红色鹤丸标志。图中为 JA01XJ 起飞。', en: 'White fuselage with large red "AIRBUS A350" titles on the rear fuselage and JAL\'s red crane on the tail. The photo shows JA01XJ taking off.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Japan_Airlines_Airbus_A350-900_JA01XJ_-_1.jpg/1280px-Japan_Airlines_Airbus_A350-900_JA01XJ_-_1.jpg',
         isRetired: false,
         scaleModels: [
@@ -1187,28 +1178,28 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: 'JA01XJ 首架机红色 AIRBUS A350 纪念机尾', en: 'JA01XJ Commemorative Red Tail Lettering' },
-        caption: { zh: '机尾巨大醒目的红色“AIRBUS A350”手书风格字样与日航经典红尾鹤丸图腾完美融合。', en: 'Bold red commemorative title contrasting with the classic Tsurumaru logo.' },
+        title: { zh: 'JA01XJ 起飞整机照', en: 'JA01XJ Taking Off' },
+        caption: { zh: '起飞中的整机照，机身后段可见红色 "AIRBUS A350" 字样，尾翼为红色鹤丸。', en: 'Full view on takeoff with red "AIRBUS A350" titles on the rear fuselage and the red crane tail.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Japan_Airlines_Airbus_A350-900_JA01XJ_-_1.jpg/1280px-Japan_Airlines_Airbus_A350-900_JA01XJ_-_1.jpg',
-        tag: { zh: '纪念机尾特写', en: 'Tail Livery' },
+        tag: { zh: '起飞', en: 'Takeoff' },
       },
       {
-        title: { zh: '羽田机场停机坪标准侧滑行全貌', en: 'JA01XJ Haneda Ramp Taxi Side View' },
-        caption: { zh: '首架 A350 标志性流线碳纤维机身、曲面翼尖小翼与低噪劳斯莱斯发动机。', en: 'Full side profile showcasing the curved sharklets and Trent XWB engines at Tokyo Haneda.' },
+        title: { zh: 'JA01XJ 羽田机场滑行道滑行', en: 'JA01XJ Taxiing at Haneda' },
+        caption: { zh: 'JA01XJ 在羽田机场滑行道上，机身后段可见红色 "AIRBUS A350" 字样。', en: 'JA01XJ on a taxiway at Haneda with red "AIRBUS A350" titles on the rear fuselage.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Japan_Airlines_Airbus_A350-900_JA01XJ_-_2.jpg/1280px-Japan_Airlines_Airbus_A350-900_JA01XJ_-_2.jpg',
-        tag: { zh: '机身全景', en: 'Full Profile' },
+        tag: { zh: '地面滑行', en: 'Taxiing' },
       },
       {
-        title: { zh: '墨镜风挡与罗尔斯·罗伊斯 Trent XWB 发动机', en: 'Cockpit Mask & Trent XWB Engine Close-Up' },
-        caption: { zh: 'A350 标志性的“黑眼圈”驾驶舱墨镜风挡设计与高涵道比超大风扇发动机进气道。', en: 'Airbus signature cockpit sunglass frame and massive Trent XWB turbofan nacelle.' },
+        title: { zh: 'A350 整机侧面与挥手的日航员工', en: 'JAL A350 with Staff Waving in the Foreground' },
+        caption: { zh: '羽田机场的 A350 整机侧面照，前景是一排挥手的日航员工。', en: 'Full side view of the A350 at Haneda with a row of JAL staff waving in the foreground.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/JAPAN_AIRLINES_JA01XJ_HND_28-FEB-2023.jpg/1280px-JAPAN_AIRLINES_JA01XJ_HND_28-FEB-2023.jpg',
-        tag: { zh: '机头与航发', en: 'Cockpit & Engine' },
+        tag: { zh: '地勤挥手', en: 'Staff Waving' },
       },
       {
-        title: { zh: '羽田进近接地飘降特写', en: 'JA01XJ Flare & Touchdown Profile' },
-        caption: { zh: '主起落架减震支柱平稳接地瞬间，气动缝翼与扰流板展开减速。', en: 'Main landing gear touchdown flare with flight spoilers deploying for rollout.' },
+        title: { zh: 'JA01XJ 在羽田机场一号航站楼前', en: 'JA01XJ in Front of Haneda Terminal 1' },
+        caption: { zh: '飞机在地面，背景为羽田机场一号航站楼。', en: 'The aircraft on the ground with Haneda Terminal 1 behind.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Japan_Airlines_Airbus_A350-900_JA01XJ_%2852826185266%29.jpg/1280px-Japan_Airlines_Airbus_A350-900_JA01XJ_%2852826185266%29.jpg',
-        tag: { zh: '着陆特写', en: 'Touchdown' },
+        tag: { zh: '地面侧影', en: 'On the Ground' },
       },
     ],
   },
@@ -1244,14 +1235,11 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: 'b747-ca-standard',
-        name: { zh: '中国国际航空 VIP专机标准涂装 (B-2472)', en: 'Air China VIP Government Fleet Standard (B-2472)' },
+        name: { zh: '中国国际航空标准涂装 (B-2472)', en: 'Air China Standard Livery (B-2472)' },
         type: 'standard',
         yearsActive: '1999 - 2021',
         operatorId: 'air_china',
-        description: {
-          zh: '国航经典的白底、蓝色腰线与五星红旗涂装，B-2472 长期承担高规格专机保障与国际航线任务，是国航波音747机队的经典代表。',
-          en: 'Air China classic livery featuring waist blue cheatline and national flag. B-2472 served both high-level VIP missions and key international routes.',
-        },
+        description: { zh: '白色机身、蓝色腰线和五星红旗的国航经典涂装。图中 B-2472 停放在苏黎世机场，发动机装有红色罩布。', en: 'Air China\'s classic scheme: white fuselage, blue cheatline and national flag. The photo shows B-2472 parked at Zurich with red engine covers.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Air_China_Boeing_747-4J6_%28B-2472%29.jpg/1280px-Air_China_Boeing_747-4J6_%28B-2472%29.jpg',
         isRetired: true,
         scaleModels: [
@@ -1271,16 +1259,16 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: 'B-2472 经典五星红旗机头与专机驾驶舱特写', en: 'B-2472 VIP Cockpit & National Flag Close-up' },
-        caption: { zh: '波音 747-400 经典的二层上层甲板与红白蓝三色国航腰线，承载多次国家元首出访任务。', en: 'Classic upper deck hump with national flag and iconic Air China blue cheatline.' },
+        title: { zh: 'B-2472 停放在苏黎世机场', en: 'B-2472 Parked at Zurich' },
+        caption: { zh: '整机侧面照，飞机停在苏黎世机场，发动机装有红色罩布，前机身可见五星红旗。', en: 'Full side view of the aircraft parked at Zurich with red engine covers; the national flag is on the forward fuselage.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Air_China_Boeing_747-4J6_%28B-2472%29.jpg/1280px-Air_China_Boeing_747-4J6_%28B-2472%29.jpg',
-        tag: { zh: '国旗机头', en: 'Nose & Flag' },
+        tag: { zh: '停放侧影', en: 'Parked' },
       },
       {
-        title: { zh: '苏黎世机场起飞爬升宏伟身姿', en: 'B-2472 Takeoff Climb at Zurich ZRH' },
-        caption: { zh: '四发通用电气 CF6 发动机全力推力爬升，空中皇后优雅的翼尖小翼与巨大机翼。', en: 'Four GE CF6 turbofans roaring in steep climb out with winglets silhouetted against the sky.' },
+        title: { zh: 'B-2472 在苏黎世机场地面', en: 'B-2472 on the Ground at Zurich' },
+        caption: { zh: '拍摄于 2010 年 7 月 16 日。飞机停在地面，前方有一架小型 T 尾喷气机。', en: 'Taken on 16 July 2010. The aircraft is standing on the ground with a small T-tail jet in front of it.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Air_China_Boeing_747-400%3B_B-2472%40ZRH%3B16.07.2010_583ex_%284799507367%29.jpg/1280px-Air_China_Boeing_747-400%3B_B-2472%40ZRH%3B16.07.2010_583ex_%284799507367%29.jpg',
-        tag: { zh: '起飞爬升', en: 'Takeoff Climb' },
+        tag: { zh: '地面停放', en: 'On the Ground' },
       },
       {
         title: { zh: '苏黎世机场停机坪地面保障与客梯车停靠特写', en: 'B-2472 Ground Handling & Apron Stand at Zurich ZRH' },
@@ -1289,8 +1277,8 @@ const RAW_VEHICLES: Vehicle[] = [
         tag: { zh: '地面停靠', en: 'Apron Stand' },
       },
       {
-        title: { zh: '北京首都机场 36R 跑道低空进近降落特写', en: 'B-2472 Beijing PEK Runway 36R Final Approach' },
-        caption: { zh: '原国家元首专机执飞国内干线，五边低空进近对正 36R 跑道，机腹主起落架完全放下。', en: 'Former Air Force One B-2472 on low final approach aligning with runway 36R at Beijing Capital, with gear down.' },
+        title: { zh: 'B-2472 北京首都机场 36R 跑道进近', en: 'B-2472 on Approach to Beijing Runway 36R' },
+        caption: { zh: '低空进近，起落架已放下。', en: 'Low on final approach with the landing gear down.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/B-2472%40PEK_%2820201102161315%29.jpg/1280px-B-2472%40PEK_%2820201102161315%29.jpg',
         tag: { zh: '进近降落', en: 'Approach & Landing' },
       },
@@ -1353,10 +1341,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'standard',
         yearsActive: '2024 - 至今 / Present',
         operatorId: 'china_southern',
-        description: {
-          zh: '南航接收的首架 C919 客机，垂直尾翼喷涂典雅的木棉花金红图腾，机身以经典的南航天蓝色和海蓝色腰带贯穿，执飞广州白云至上海虹桥、北京大兴等骨干干线。',
-          en: 'China Southerns flagship C919, featuring the iconic scarlet Kapok flower on the tailfin and classic dual azure cheatlines along the fuselage.',
-        },
+        description: { zh: '垂直尾翼为蓝底红色木棉花，机身有深蓝色腰带和一条较细的浅色线。图中为 B-919J 起飞。', en: 'Blue tail with a red kapok flower and a dark-blue band with a thinner light line along the fuselage. The photo shows B-919J taking off.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/8/85/20250731_COMAC_C919-100STD_of_China_Southern_Airlines_%28B-919J%29_taking-off_from_CGO_01.jpg',
         isRetired: false,
         scaleModels: [
@@ -1376,14 +1361,14 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: 'B-919A 机头流线型四块曲面风挡与“全球首架”中国印章', en: 'C919 4-Panel Streamlined Cockpit & First Delivery Seal' },
-        caption: { zh: '只有 4 块曲面大玻璃的流线型机头，阻力极低，机身侧面印有专属红色中国印印章。', en: 'Sleek 4-panel windshield cutting drag with scarlet "Worlds First" seal.' },
+        title: { zh: 'B-919A 北京首都机场降落', en: 'B-919A Landing at Beijing Capital' },
+        caption: { zh: '东航 B-919A 在 36R 跑道降落的整机照，前机身可见红色“全球首架”印章。', en: 'China Eastern B-919A landing on runway 36R, with the red "World\'s First" seal on the forward fuselage.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/B-919A%40PEK_%2820221226151722%29.jpg/1280px-B-919A%40PEK_%2820221226151722%29.jpg',
-        tag: { zh: '东航机头风挡特写', en: 'Cockpit & Seal' },
+        tag: { zh: '降落', en: 'Landing' },
       },
       {
-        title: { zh: 'B-919A 机身前部“全球首架”金色中国印印章高精特写', en: 'Worlds First C919 Delivery Seal Close-Up' },
-        caption: { zh: '由中国商飞与东航特别定制的交付纪念印章，象征国产大飞机商业运营里程碑。', en: 'Commemorative delivery seal graphic marking the historic entry into commercial aviation.' },
+        title: { zh: 'B-919A 前机身红色“全球首架”印章', en: 'Red "World\'s First" Seal on B-919A' },
+        caption: { zh: '前机身近景，可见红色的“全球首架”中英文印章图案。', en: 'Close view of the forward fuselage with the red bilingual "World\'s First" seal.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/B-919A_Special_Logo.jpg/1280px-B-919A_Special_Logo.jpg',
         tag: { zh: '全球首架印章', en: 'Commemorative Seal' },
       },
@@ -1394,10 +1379,10 @@ const RAW_VEHICLES: Vehicle[] = [
         tag: { zh: '南航爬升特写', en: 'Southern C919 Action' },
       },
       {
-        title: { zh: '南航 B-919J 广州白云机场停机坪地面整备全景', en: 'China Southern C919 Ramp Ready at CAN' },
-        caption: { zh: '标志性蓝色渐变木棉花垂直尾翼与银灰发动机舱，机身线条格外清爽利落。', en: 'Classic blue Kapok fin and pristine CFM LEAP-1C nacelles at Guangzhou Baiyun.' },
+        title: { zh: '南航 B-919J 广州白云机场廊桥停靠', en: 'China Southern B-919J at a Gate in Guangzhou' },
+        caption: { zh: '隔着玻璃拍摄，飞机停靠在廊桥旁，尾翼为蓝底红色木棉花。', en: 'Photographed through a window: the aircraft at a jet bridge, with a red kapok flower on its blue tail.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/China_Southern_Airline_C919_at_CAN.jpg/1280px-China_Southern_Airline_C919_at_CAN.jpg',
-        tag: { zh: '南航木棉全景', en: 'China Southern Ramp' },
+        tag: { zh: '廊桥停靠', en: 'At the Gate' },
       },
     ],
   },
@@ -1432,10 +1417,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'special',
         yearsActive: '2018 - 至今 / Present',
         operatorId: 'sichuan_airlines',
-        description: {
-          zh: '整架 A350 机身两侧绘有各种姿态的大熊猫滚滚，机尾为川航海椒红标。',
-          en: 'Adorned with giant pandas chewing bamboo and tumbling delightfully across the composite fuselage.',
-        },
+        description: { zh: '机身两侧绘有多只大熊猫，红色尾翼上是川航的海燕标志。图中为 B-301D。', en: 'Giant pandas painted along both sides of the fuselage, with Sichuan Airlines\' seabird logo on the red tail. The photo shows B-301D.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/b/b7/Sichuan_Airlines_%28Panda_Livery%29%2C_B-301D%2C_Airbus_A350-941_%2846721324435%29.jpg',
         isRetired: false,
         scaleModels: [
@@ -1455,26 +1437,26 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '机身中段啃食竹叶的大熊猫彩绘特写', en: 'Panda Chewing Bamboo Fuselage Art' },
-        caption: { zh: '高精度矢量丝网印刷，大熊猫毛发纤毫毕现，神态憨态可掬。', en: 'Vivid high-resolution detail of giant panda artwork.' },
+        title: { zh: 'B-301D 地面整机照', en: 'B-301D on the Ground' },
+        caption: { zh: '地面整机照，机身侧面绘有多只大熊猫。', en: 'Full view on the ground with giant pandas along the fuselage side.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/b/b7/Sichuan_Airlines_%28Panda_Livery%29%2C_B-301D%2C_Airbus_A350-941_%2846721324435%29.jpg',
-        tag: { zh: '熊猫彩绘特写', en: 'Panda Detail' },
+        tag: { zh: '整机侧面', en: 'Side View' },
       },
       {
-        title: { zh: 'B-301D 首都机场跑道降落接地滑跑', en: 'B-301D Landing Rollout at Beijing PEK' },
-        caption: { zh: '川航熊猫一号机接地减速瞬间，机腹及机身两侧不同造型的大熊猫活灵活现。', en: 'Touchdown flare with clear visibility of multiple pandas along the fuselage.' },
+        title: { zh: 'B-301D 北京首都机场进近', en: 'B-301D on Approach to Beijing Capital' },
+        caption: { zh: '飞机仍在空中，起落架已放下，翼梢小翼后方可见月亮。', en: 'Still airborne with gear down; the moon is visible behind the winglet.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/B-301D%40PEK_%2820191108162652%29.jpg/1280px-B-301D%40PEK_%2820191108162652%29.jpg',
-        tag: { zh: '着陆滑跑', en: 'Landing Roll' },
+        tag: { zh: '进近降落', en: 'On Approach' },
       },
       {
-        title: { zh: 'A350 墨镜风挡与机头熊猫迎宾造型', en: 'A350 Panda Nose & Sunglass Mask' },
-        caption: { zh: '驾驶舱防眩光黑色眼眶与憨态可掬的熊猫面孔交相辉映，被飞友戏称为“双重黑眼圈”。', en: 'Double dark eye circles: Airbus cockpit sunglasses matched with giant panda mask.' },
+        title: { zh: 'B-301D 北京首都机场地面侧面', en: 'B-301D on the Ground at Beijing Capital' },
+        caption: { zh: '首都机场三号航站楼前的整机侧面照，熊猫图案在机身侧面，机头没有熊猫图案。', en: 'Full side view at Beijing Capital Terminal 3. The pandas are on the fuselage sides; there is none on the nose.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/B-301D%40PEK_%2820191211135452%29.jpg/1280px-B-301D%40PEK_%2820191211135452%29.jpg',
-        tag: { zh: '双黑眼圈机鼻', en: 'Panda Nose' },
+        tag: { zh: '地面侧面', en: 'On the Ground' },
       },
       {
-        title: { zh: '北京首都国际机场五边进近低空降落姿态 (B-301D)', en: 'B-301D Final Approach at Beijing Capital PEK' },
-        caption: { zh: '川航熊猫彩绘 A350 客机放下全套起落架低空飞越机场周边建筑上空平稳进近，机腹各具萌态的熊猫群与红色垂直尾翼色彩明丽。', en: 'Panda livery A350 B-301D descending gracefully on final approach into PEK with gears down and vivid panda belly artwork.' },
+        title: { zh: 'B-301D 北京首都机场低空进近', en: 'B-301D on Final Approach to Beijing Capital' },
+        caption: { zh: '起落架放下，低空飞过机场周边建筑，机身侧面可见大熊猫彩绘。', en: 'Low over buildings near the airport with gear down; giant pandas are visible on the fuselage side.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/2/2b/B-301D%40PEK_%2820191025162839%29.jpg',
         tag: { zh: '进近着陆', en: 'Final Approach' },
       },
@@ -1511,10 +1493,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'standard',
         yearsActive: '2019 - 至今 / Present',
         operatorId: 'china_southern',
-        description: {
-          zh: '标志性的南航双色蓝腰线配典雅红金木棉花垂尾，驾驶舱墨镜风挡气势磅礴，机身印有立体光泽“CHINA SOUTHERN 中国南方航空”中英文标志。',
-          en: 'Classic dual-blue cheatline with scarlet-and-gold Kapok blossom tail, stylish cockpit sunglasses mask, and high-gloss bilingual titles.',
-        },
+        description: { zh: '蓝色尾翼上是红色木棉花，机身有蓝色腰线和中英文航司名称。图中为 B-32ED。', en: 'Blue tail with a red kapok flower, blue cheatlines and bilingual titles. The photo shows B-32ED.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/1/1a/China_Southern_Airlines_%28B-32ED%29_Airbus_A350-941_departing_Sydney_Airport_%283%29.jpg',
         isRetired: false,
         scaleModels: [
@@ -1545,22 +1524,22 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '广州白云机场跑道滑行机身前部特写 (B-30EA)', en: 'China Southern A350 (B-30EA) Runway Taxi Profile' },
-        caption: { zh: 'B-30EA客机在白云机场跑道平稳滑行，标志性的墨镜风挡、大涵道比罗罗遄达XWB发动机与前起落架清晰可见。', en: 'B-30EA taxiing smoothly along the runway showing cockpit sunglasses mask, Trent XWB engines, and nose gear.' },
+        title: { zh: 'B-30EA 在达卡机场着陆', en: 'B-30EA Landing at Dhaka' },
+        caption: { zh: '拍摄于达卡机场，飞机机头抬起，主轮位于跑道面。', en: 'Taken at Dhaka: the main gear is at the runway with the nose still raised.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/B-30EA_-_China_Southern_Airlines_-_Airbus_A350-941_-_398_-_VGHS.jpg/1280px-B-30EA_-_China_Southern_Airlines_-_Airbus_A350-941_-_398_-_VGHS.jpg',
-        tag: { zh: '跑道滑行', en: 'Runway Taxi' },
+        tag: { zh: '接地', en: 'Touchdown' },
       },
       {
-        title: { zh: '悉尼机场滑跑起飞正侧面全景 (B-32ED)', en: 'China Southern A350 (B-32ED) Sydney Takeoff Roll' },
-        caption: { zh: 'B-32ED在悉尼机场跑道高速滑跑准备抬头拉起，66.8米修长碳纤维复合材料机身与经典蓝带涂装尽显优雅。', en: 'B-32ED rolling down the runway at Sydney Airport on takeoff rotation with sleek composite fuselage.' },
+        title: { zh: 'B-32ED 悉尼机场起飞滑跑', en: 'B-32ED on Its Takeoff Roll at Sydney' },
+        caption: { zh: 'B-32ED 在悉尼机场跑道上滑跑的整机侧面照。', en: 'Full side view of B-32ED on its takeoff roll at Sydney.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/1/1a/China_Southern_Airlines_%28B-32ED%29_Airbus_A350-941_departing_Sydney_Airport_%283%29.jpg',
         tag: { zh: '起飞滑跑', en: 'Takeoff Roll' },
       },
       {
-        title: { zh: '主起落架轻触跑道接地瞬间 (B-32ED)', en: 'China Southern A350 (B-32ED) Runway Touchdown' },
-        caption: { zh: 'B-32ED在机场跑道轻盈接地刹车，主起落架减震支柱受力压缩，机翼后缘扰流板完全升起。', en: 'B-32ED touching down gently on the runway with main gear compressed and spoilers fully deployed.' },
+        title: { zh: 'B-32ED 主轮贴近跑道', en: 'B-32ED with Main Gear at the Runway' },
+        caption: { zh: '飞机机头抬起，主轮位于跑道面。', en: 'The nose is raised and the main gear is at the runway surface.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/0/05/China_Southern_Airlines%2C_B-32ED%2C_Airbus_A350-941_%2853212997754%29.jpg',
-        tag: { zh: '接地着陆', en: 'Touchdown' },
+        tag: { zh: '主轮着地姿态', en: 'Nose High' },
       },
     ],
   },
@@ -1591,14 +1570,11 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: 'csn-b787-standard',
-        name: { zh: '中国南方航空 梦想客机木棉花标准涂装 (B-2735)', en: 'China Southern Boeing 787 Dreamliner Standard (B-2735)' },
+        name: { zh: '中国南方航空 梦想客机涂装 (B-2735)', en: 'China Southern Boeing 787 Dreamliner Livery (B-2735)' },
         type: 'standard',
         yearsActive: '2013 - 至今 / Present',
         operatorId: 'china_southern',
-        description: {
-          zh: '白底蓝带与机身特别标注的“DREAMLINER 梦想飞机”字体，配合锯齿形 GEnx 发动机尾喷管，展现现代民航工程最高水准。',
-          en: 'Adorned with China Southerns classic livery, prominent "Dreamliner" titles, and acoustic chevron engine nacelles.',
-        },
+        description: { zh: '尾翼为蓝底红色木棉花，机身有浅蓝色羽毛状飘带。图中 B-2735 在旧金山机场地面。', en: 'Blue tail with a red kapok flower and light-blue feather-like ribbons on the fuselage. The photo shows B-2735 on the ground at San Francisco.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/4/44/China_Southern_Airlines%2C_Boeing_787-8_Dreamliner%2C_B-2735.jpg',
         isRetired: false,
         scaleModels: [
@@ -1629,22 +1605,22 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: 'B-2737 梦想客机虹桥地面滑行全景侧面特写', en: 'B-2737 Dreamliner Ground Taxi Profile' },
-        caption: { zh: '超临界机翼呈现优美的自然上翘弧度，GEnx-1B 发动机齿状减噪短舱清晰可见。', en: 'Sweeping raked wingtips flexed upward during ground taxi with chevron engine nacelles.' },
+        title: { zh: 'B-2737 上海虹桥机场降落', en: 'B-2737 Landing at Shanghai Hongqiao' },
+        caption: { zh: '飞机仍在空中，起落架放下，可见发动机短舱的锯齿状后缘。', en: 'Still airborne with gear down; the serrated trailing edges of the engine nacelles are visible.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/B-2737_-_China_Southern_Airlines_-_Boeing_787-8_Dreamliner_-_SHA_%2816143297384%29.jpg/1280px-B-2737_-_China_Southern_Airlines_-_Boeing_787-8_Dreamliner_-_SHA_%2816143297384%29.jpg',
-        tag: { zh: '滑行侧面特写', en: 'Taxi Profile' },
+        tag: { zh: '进近降落', en: 'On Approach' },
       },
       {
-        title: { zh: 'B-2735 接地瞬间主起落架青烟特写', en: 'B-2735 Touchdown Smoke Action' },
-        caption: { zh: '波音 787 四轮主起落架胎面高速接触跑道，升起一缕标志性青烟。', en: 'Four-wheel bogie tires kissing the runway surface generating a puff of touchdown smoke.' },
+        title: { zh: 'B-2735 在旧金山机场地面', en: 'B-2735 on the Ground at San Francisco' },
+        caption: { zh: 'B-2735 在旧金山机场的地面照片，背景是水面。', en: 'B-2735 on the ground at San Francisco with water in the background.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/4/44/China_Southern_Airlines%2C_Boeing_787-8_Dreamliner%2C_B-2735.jpg',
-        tag: { zh: '接地特写', en: 'Touchdown' },
+        tag: { zh: '地面侧影', en: 'On the Ground' },
       },
       {
-        title: { zh: 'B-2737 驾驶舱流线弧形鼻锥与前起落架', en: 'B-2737 Nose Cone & Cockpit Glass Detail' },
-        caption: { zh: '连续双曲度光滑前鼻锥极大削弱跨音速阻力，四扇超大风挡视野宽阔。', en: 'Continuous contour radome optimizing aerodynamic flow past the large four-panel cockpit glazing.' },
+        title: { zh: 'B-2737 飞行中的整机照', en: 'B-2737 in Flight' },
+        caption: { zh: '飞行中的整机照，可见尾翼的红色木棉花和上翘的机翼。', en: 'Full view in flight showing the red kapok tail and upswept wings.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/B-2737_-_China_Southern_Airlines_-_Boeing_787-8_Dreamliner_-_SHA_%2814071502363%29.jpg/1280px-B-2737_-_China_Southern_Airlines_-_Boeing_787-8_Dreamliner_-_SHA_%2814071502363%29.jpg',
-        tag: { zh: '机鼻特写', en: 'Nose Profile' },
+        tag: { zh: '飞行侧影', en: 'In Flight' },
       },
     ],
   },
@@ -1680,10 +1656,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'farewell',
         yearsActive: '2011 - 2022 (已退役传奇)',
         operatorId: 'china_southern',
-        description: {
-          zh: '巨大的双层客舱舷窗沿着白色机身整齐排布，高耸入云的垂直尾翼上盛开着中国民航最具气势的巨型红金木棉花，四台罗罗遄达 900 涡扇发动机气贯长虹。',
-          en: 'Two tiers of passenger windows flanking the immense fuselage with the monumental Kapok blossom emblazoned upon the towering vertical stabilizer.',
-        },
+        description: { zh: '白色机身上有两排舷窗和蓝色腰线，高大的蓝色尾翼上是红色木棉花。图中为 B-6139 进近。', en: 'White fuselage with two rows of windows and blue cheatlines, and a red kapok flower on the tall blue tail. The photo shows B-6139 on approach.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/B-6139_Airbus_A380_China_Southern_%2811115440585%29.jpg/1280px-B-6139_Airbus_A380_China_Southern_%2811115440585%29.jpg',
         isRetired: true,
         scaleModels: [
@@ -1714,16 +1687,16 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '北京首都机场进近降落特写 (B-6139)', en: 'China Southern A380 (B-6139) Final Approach at PEK' },
-        caption: { zh: '机身双层客舱舷窗清晰可见，机翼后缘缝翼襟翼与22轮主起落架完全展开，空中巨舰气势磅礴。', en: 'Approaching runway with fully deployed flaps, slats, and extended 22-wheel landing gear over Beijing Capital.' },
+        title: { zh: '北京首都机场进近降落 (B-6139)', en: 'China Southern A380 (B-6139) on Approach to PEK' },
+        caption: { zh: '起落架和襟翼放下，两排舷窗清晰可见。', en: 'Gear and flaps are down and both rows of windows are visible.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/3/38/B-6139_Airbus_A380_China_Southern_%2811115486806%29.jpg',
         tag: { zh: '进近降落', en: 'Final Approach' },
       },
       {
-        title: { zh: '右侧机腹仰角与四台遄达900发动机特写 (B-6139)', en: 'Right Underside & Quad Trent 900 Turbofans' },
-        caption: { zh: '近距离仰望超级空中巨无霸，四台罗罗遄达900引擎整齐排布，近80米超宽机翼遮天蔽日。', en: 'Close-up upward view highlighting the four Rolls-Royce Trent 900 turbofans mounted along the giant wingspan.' },
+        title: { zh: '从左侧下方仰视 B-6139', en: 'B-6139 Seen from Below on Its Left Side' },
+        caption: { zh: '从左侧下方拍摄，可见机腹、机翼和四台发动机。', en: 'Seen from below on the left side, showing the belly, wings and four engines.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/2/25/B-6139_Airbus_A380_China_Southern_%2811115632583%29.jpg',
-        tag: { zh: '四发机翼', en: 'Quad Turbofans' },
+        tag: { zh: '机腹仰视', en: 'From Below' },
       },
       {
         title: { zh: '北京首都机场地面滑行正侧面全景 (B-6139)', en: 'China Southern A380 Taxiing at Beijing Capital' },
@@ -1732,10 +1705,10 @@ const RAW_VEHICLES: Vehicle[] = [
         tag: { zh: '地面滑行', en: 'Taxi Profile' },
       },
       {
-        title: { zh: '阿姆斯特丹史基浦机场跑道接地反推减速 (B-6137)', en: 'China Southern A380 Touchdown & Thrust Reversers at AMS' },
-        caption: { zh: '南航跨洋洲际航线重点机型，在雨后湿滑跑道接地后开启反推减速，机轮后方激起漫天水雾。', en: 'B-6137 deploying thrust reversers on wet runway at Amsterdam Schiphol, kicking up a dramatic spray of water mist.' },
+        title: { zh: 'B-6137 在阿姆斯特丹史基浦机场湿滑跑道上', en: 'B-6137 on a Wet Runway at Amsterdam Schiphol' },
+        caption: { zh: '飞机在湿滑跑道上，机轮后方有水雾。', en: 'The aircraft on a wet runway with spray behind the wheels.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/5/5f/China_Southern_Airlines_Airbus_A380_B-6137_at_Schiphol_27-08-2021.jpg',
-        tag: { zh: '接地反推', en: 'Touchdown Reversers' },
+        tag: { zh: '湿滑跑道', en: 'Wet Runway' },
       },
     ],
   },
@@ -1770,10 +1743,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'special',
         yearsActive: '2014 - 至今 / Present',
         operatorId: 'air_china',
-        description: {
-          zh: '素洁机身两侧由绚丽热烈的中国红绸缎飘带环绕流动，机身上印有金红相间的“AIR CHINA · LOVE CHINA”书法印章与艺术字标，彰显大国旗舰风范。',
-          en: 'Graceful crimson ribbons flowing dynamically along the white fuselage with stylized bilingual "AIR CHINA · LOVE CHINA" script insignia.',
-        },
+        description: { zh: '白色机身上有红色丝带图案和“爱 China”字样。图中为 B-2006 起飞后爬升。', en: 'White fuselage with red ribbon artwork and "Love China" lettering. The photo shows B-2006 climbing after takeoff.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Air_China_%28Love_China_Livery%29%2C_B-2006%2C_Boeing_777-39L_ER_%2851272995165%29.jpg/1280px-Air_China_%28Love_China_Livery%29%2C_B-2006%2C_Boeing_777-39L_ER_%2851272995165%29.jpg',
         isRetired: false,
         scaleModels: [
@@ -1793,28 +1763,28 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: 'B-2006 "爱 China" 机身红绸飘带与 GE90-115B 发动机特写', en: 'Love China Ribbon & Mammoth GE90 Engine' },
-        caption: { zh: '机身侧面鲜艳明快的红丝带与相当于波音 737 机身粗细的 GE90 巨型引擎相得益彰。', en: 'The sweeping red silk ribbon motif contrasted with the mammoth GE90 turbofan nacelle.' },
+        title: { zh: 'B-2006 巴黎戴高乐机场降落', en: 'B-2006 Landing at Paris CDG' },
+        caption: { zh: '降落中的整机照，机身可见红色丝带彩绘。', en: 'Full view on landing with the red ribbon artwork along the fuselage.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Air_China%2C_Boeing_777-39L%28ER%29%2C_B-2006_-_CDG_%2818984554710%29.jpg/1280px-Air_China%2C_Boeing_777-39L%28ER%29%2C_B-2006_-_CDG_%2818984554710%29.jpg',
-        tag: { zh: '发动机与彩绘特写', en: 'GE90 & Ribbon' },
+        tag: { zh: '降落', en: 'Landing' },
       },
       {
-        title: { zh: '机身正红“AIR CHINA 爱 China”彩绘全貌', en: 'B-2006 Love China Full Fuselage Livery' },
-        caption: { zh: '为庆祝新中国成立65周年特别定制，以汉字书法与艺术丝带展现东方韵味。', en: 'Commemorating the 65th anniversary with flowing ribbon art and calligraphic typography.' },
+        title: { zh: 'B-2006 “爱 China”彩绘机爬升', en: 'B-2006 "Love China" Aircraft Climbing' },
+        caption: { zh: '起飞后爬升的整机照，机身绘有红色丝带和“爱 China”字样。', en: 'Climbing after takeoff, with red ribbons and "Love China" lettering on the fuselage.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/c/ca/Air_China_%28Love_China_Livery%29%2C_B-2006%2C_Boeing_777-39L_ER_%2851272995165%29.jpg',
-        tag: { zh: '彩绘全景', en: 'Love China Livery' },
+        tag: { zh: '爬升', en: 'Climbing' },
       },
       {
-        title: { zh: '法兰克福机场跑道滑行威严侧影', en: 'B-2006 Taxiing at Frankfurt FRA' },
-        caption: { zh: '波音 777-300ER 73.9 米的超长机身在滑行道上气场全开，翼尖斜削式后掠角极具辨识度。', en: 'Massive 73.9m fuselage commanding the taxiway at Frankfurt with raked wingtips.' },
+        title: { zh: 'B-2006 法兰克福机场空中侧影', en: 'B-2006 in the Air at Frankfurt' },
+        caption: { zh: '飞机仍在空中，起落架放下。', en: 'Still airborne with the landing gear down.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Air_China_B-2006_Boeing_777-39L%28ER%29_FRA_%2821905195283%29.jpg/1280px-Air_China_B-2006_Boeing_777-39L%28ER%29_FRA_%2821905195283%29.jpg',
-        tag: { zh: '法兰克福滑行', en: 'Frankfurt Taxi' },
+        tag: { zh: '法兰克福降落', en: 'Frankfurt' },
       },
       {
-        title: { zh: '巴黎戴高乐机场昂首离地冲入云霄', en: 'B-2006 Paris CDG Takeoff Rotation' },
-        caption: { zh: '双发推力全开，世界最大商用航空发动机发出震撼轰鸣，机头高昂拉起。', en: 'Maximum thrust rotation at Paris Charles de Gaulle with GE90 roaring into the clouds.' },
+        title: { zh: 'B-2006 巴黎戴高乐机场进近', en: 'B-2006 on Approach to Paris CDG' },
+        caption: { zh: '起落架和襟翼放下，机身姿态接近水平。', en: 'Gear and flaps down in a near-level attitude.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Air_China%2C_Boeing_777-39L%28ER%29%2C_B-2006_-_CDG_%2822962272685%29.jpg/1280px-Air_China%2C_Boeing_777-39L%28ER%29%2C_B-2006_-_CDG_%2822962272685%29.jpg',
-        tag: { zh: '巴黎起飞', en: 'Paris Rotation' },
+        tag: { zh: '巴黎进近', en: 'Paris Approach' },
       },
     ],
   },
@@ -1854,10 +1824,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'standard',
         yearsActive: '1997 - 2003',
         operatorId: 'british_airways',
-        description: {
-          zh: '协和客机在英航服役晚期的标志性涂装，垂直尾翼饰有飘逸的英国米字旗“飘带”，机身为了耐受超音速摩擦高热采用特制高反射白色涂料。',
-          en: 'BA late-service standard featuring the elegant flowing Union Flag fin, coated in special high-reflectivity heat-dissipating white formulation.',
-        },
+        description: { zh: '查塔姆涂装的尾翼为飘逸的米字旗图案。注意：图中的 G-BOAC 是更早的 Landor 涂装，尾翼为深蓝色并带有纹章。', en: 'The Chatham scheme has a flowing Union Flag tail. Note: the photo shows G-BOAC in the earlier Landor livery, with a dark-blue tail and crest.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/e/eb/British_Airways_Concorde_G-BOAC_03.jpg',
         isRetired: true,
         scaleModels: [
@@ -1877,28 +1844,28 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '传奇可下垂 12.5 度机械机鼻特写', en: '12.5-Degree Articulated Droop Nose' },
-        caption: { zh: '在起降阶段机鼻液压下垂，提供飞行员清晰的跑道视野；超音速巡航时收回变为尖锥减少波阻。', en: 'Hydraulically lowered for runway visibility during takeoff and landing.' },
+        title: { zh: 'G-BOAC 起飞爬升', en: 'G-BOAC Climbing' },
+        caption: { zh: '爬升中的整机照，飞机为 Landor 涂装，尾翼深蓝色并带有纹章。', en: 'Full view while climbing, in Landor livery with a dark-blue tail and crest.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/e/eb/British_Airways_Concorde_G-BOAC_03.jpg',
-        tag: { zh: '机械机鼻特写', en: 'Droop Nose' },
+        tag: { zh: '爬升', en: 'Climbing' },
       },
       {
-        title: { zh: '奥林匹斯 593 涡轮喷气发动机与加力燃烧室喷口', en: 'Rolls-Royce/Snecma Olympus 593 Reheat Exhausts' },
-        caption: { zh: '四台带加力燃烧室的纯喷气引擎，是民航客机唯一突破 2.04 马赫巡航的心脏。', en: 'The four afterburning pure turbojets capable of propelling Concorde past Mach 2.04.' },
+        title: { zh: '协和客机主轮着地、机头抬起', en: 'Concorde on Its Main Wheels, Nose High' },
+        caption: { zh: '主轮在跑道上，机头高抬，轮胎处有烟。', en: 'Main wheels on the runway with the nose high and smoke at the tyres.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/1/16/British_Airways_Concorde_G-BOAC_02.jpg',
-        tag: { zh: '加力喷口特写', en: 'Olympus Exhausts' },
+        tag: { zh: '主轮着地', en: 'Main Gear Down' },
       },
       {
-        title: { zh: '双哥特式大凤尾三角翼气动曲面特写', en: 'Ogival Delta Wing Complex Camber Profile' },
-        caption: { zh: '精巧的机翼扭转与前缘下垂设计，在超音速产生稳定锥状激波，低速产生强劲脱体涡。', en: 'Complex 3D curvature creating leading-edge vortex lift at low speed and low wave drag at Mach 2.' },
+        title: { zh: '协和客机停放在停机坪', en: 'Concorde Parked on the Apron' },
+        caption: { zh: '飞机停在停机坪，旁边有加油车和客梯。', en: 'Parked on the apron with a fuel truck and stairs alongside.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/2/26/British_Airways_Concorde_G-BOAC_04.jpg',
-        tag: { zh: '哥特三角翼', en: 'Delta Wing' },
+        tag: { zh: '停机坪停放', en: 'Parked' },
       },
       {
-        title: { zh: '伦敦希斯罗机场接地飘降抓地历史实拍 (G-BOAC)', en: 'G-BOAC Heathrow Touchdown Flare Historic Action' },
-        caption: { zh: '2000 年英航 G-BOAC 执飞跨大西洋航班在 LHR 接地瞬间，机头下垂大仰角姿态震撼非凡。', en: 'Historic trackside capture of G-BOAC flaring onto runway 27L at London Heathrow.' },
+        title: { zh: 'G-BOAC 在伦敦希思罗机场被牵引', en: 'G-BOAC Being Towed at London Heathrow' },
+        caption: { zh: '拍摄于 2000 年 8 月，牵引车正在拖行飞机，尾翼为查塔姆米字旗涂装。', en: 'Taken in August 2000: a tug is towing the aircraft, which wears the Chatham Union Flag tail.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/G-BOAC_Concorde_102_British_Aws_LHR_15AUG00_%286783784160%29.jpg/1280px-G-BOAC_Concorde_102_British_Aws_LHR_15AUG00_%286783784160%29.jpg',
-        tag: { zh: '超音速着陆', en: 'LHR Touchdown' },
+        tag: { zh: '地面牵引', en: 'Under Tow' },
       },
     ],
   },
@@ -1941,10 +1908,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'standard',
         yearsActive: '1964 - 2008',
         operatorId: 'jr_central',
-        description: {
-          zh: '新干线最具代表性的历史原色，奶白色车身配合车窗周围的钴蓝色宽带，车头光前头（车鼻中央透光罩）为早期标志性特征。',
-          en: 'The definitive classic bullet train palette: Ivory White with cobalt blue window ribbon, complete with translucent glowing nose cone on early units.',
-        },
+        description: { zh: '奶白色车身配蓝色窗带，是 0 系新干线的国铁原色。图中为 R67 编组。', en: 'Ivory-white body with a blue window band, the original JNR colours of the 0 Series. The photo shows set R67.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/9/90/Shinkansen_Series0_R67_JNRcolor.jpg',
         isRetired: true,
         scaleModels: [
@@ -1975,22 +1939,22 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '真实新干线 0 系子弹头车鼻与原色国铁蓝带', en: 'Authentic 0 Series Bullet Nose & JNR Blue' },
-        caption: { zh: '真正的初代 0 系圆弧形车鼻，中央嵌有发光光前头罩，开创了现代高铁工业美学。', en: 'The genuine round bullet nose with illuminated translucent cone that inaugurated high-speed rail.' },
+        title: { zh: 'R67 编组 0 系新干线在东广岛站', en: '0 Series Set R67 at Higashi-Hiroshima' },
+        caption: { zh: '国铁原色的 R67 编组，圆形车鼻，车身为白色和蓝色。', en: 'Set R67 in JNR colours, with the round nose and white-and-blue body.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/9/90/Shinkansen_Series0_R67_JNRcolor.jpg',
-        tag: { zh: '车鼻特写', en: 'Bullet Nose' },
+        tag: { zh: '车头', en: 'Front' },
       },
       {
-        title: { zh: '京都铁道博物馆 0 系先头车 (21-1) 纯正车体侧影', en: 'Series 0 Driving Car 21-1 Profile at Kyoto Museum' },
-        caption: { zh: '保存最完好的日本国铁 0 系首批制造车，白底蓝腰带与大面积侧窗展现昭和时代荣光。', en: 'Pristine first-batch production car 21-1 exhibiting the classic cream and blue livery.' },
+        title: { zh: '京都铁道博物馆的 0 系空气弹簧展品', en: '0 Series Air Spring at the Kyoto Railway Museum' },
+        caption: { zh: '图中展品是 0 系新干线的空气弹簧部件，不是先头车。', en: 'The exhibit is an air spring from a 0 Series Shinkansen, not a lead car.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Kyoto_Railway_Museum_%284%29_-_JNR_Shinkansen_Series_0_car.jpg/1280px-Kyoto_Railway_Museum_%284%29_-_JNR_Shinkansen_Series_0_car.jpg',
-        tag: { zh: '先头车体', en: 'Lead Car Body' },
+        tag: { zh: '空气弹簧展品', en: 'Air Spring Exhibit' },
       },
       {
-        title: { zh: 'DT200 动力转向架与空气弹簧机械特写', en: 'DT200 Motorized Bogie & Air Suspension' },
-        caption: { zh: '全车全动轴设计，每轴配备 185kW 牵引电机，为时速 210 公里世界最快纪录奠定稳固基础。', en: 'All-axle powered DT200 bogies with high-performance pneumatic secondary suspension.' },
+        title: { zh: 'DT200 转向架 1/5 缩尺模型', en: '1/5 Scale Model of the DT200 Bogie' },
+        caption: { zh: '展柜中的 DT200 转向架模型，说明牌标注为 1/5 缩尺。', en: 'A model of the DT200 bogie in a showcase, labelled as 1/5 scale.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Kyoto_Railway_Museum_%283%29_-_JNR_Shinkansen_Series_0_car_DT200_trum_bogies.jpg/1280px-Kyoto_Railway_Museum_%283%29_-_JNR_Shinkansen_Series_0_car_DT200_trum_bogies.jpg',
-        tag: { zh: '高速转向架', en: 'DT200 Bogie' },
+        tag: { zh: '转向架模型', en: 'Bogie Model' },
       },
     ],
   },
@@ -2025,10 +1989,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'special',
         yearsActive: '2015 - 2018',
         operatorId: 'jr_west',
-        description: {
-          zh: '由动漫导演庵野秀明与机械设计师山下育人监修，将整列新干线完美化身为 EVA 初号机紫绿战斗涂装，成为世界动漫铁道联动的空前奇迹。',
-          en: 'Supervised by director Hideaki Anno and mecha designer Ikuto Yamashita, fully coating the 500 series in iconic EVA-01 purple and neon green mecha colors.',
-        },
+        description: { zh: '500 系新干线的新世纪福音战士主题彩绘，车身以紫色为主，配绿色图案。', en: 'Evangelion-themed scheme on the 500 Series, mainly purple with green accents.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Shinkansen_500_%28500_TYPE_EVA-livery%29.jpg/1280px-Shinkansen_500_%28500_TYPE_EVA-livery%29.jpg',
         isRetired: true,
         scaleModels: [
@@ -2048,22 +2009,22 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '真实 500 TYPE EVA 初号机紫绿涂装与 NERV 徽标特写', en: 'Genuine 500 TYPE EVA Mecha Purple & Green' },
-        caption: { zh: '初号机标志性紫色、荧光绿线条与车侧 NERV 极密标志，实车飞驰在山阳新干线。', en: 'Actual photo of Evangelion Unit-01 paint scheme running in revenue service.' },
+        title: { zh: '500 TYPE EVA 全列侧面拼合图', en: 'Composite Side View of the 500 TYPE EVA' },
+        caption: { zh: '由多张侧面照拼合的全列车图，可见紫色和绿色彩绘。', en: 'A composite of side views showing the whole train in purple and green.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Shinkansen_500_%28500_TYPE_EVA-livery%29.jpg/1280px-Shinkansen_500_%28500_TYPE_EVA-livery%29.jpg',
-        tag: { zh: 'EVA 初号机特写', en: 'EVA-01 Mecha Nose' },
+        tag: { zh: '全列侧面', en: 'Full-Train Side View' },
       },
       {
-        title: { zh: '500 系 15 米战斗机圆筒型低风阻长机鼻', en: '500 Series 15-Meter Supersonic Jet Long Nose' },
-        caption: { zh: '参考翠鸟喙部与战斗机座舱研发的圆筒形先头车，彻底消除列车进出隧道产生的微气压波轰鸣。', en: 'Long conical aerodynamic nose inspired by kingfisher beaks and jet fighter fuselages.' },
+        title: { zh: '500 系长车鼻停靠站台', en: '500 Series Long Nose at a Platform' },
+        caption: { zh: '站台上的 500 系车头，可见细长的车鼻。', en: 'The slender nose of a 500 Series at a platform.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Shinkansen_500_%22Nozomi%22.jpg/1280px-Shinkansen_500_%22Nozomi%22.jpg',
-        tag: { zh: '希望号超长鼻', en: 'Nozomi Jet Nose' },
+        tag: { zh: '长车鼻', en: 'Long Nose' },
       },
       {
-        title: { zh: 'W2 编组全车圆截面航空座舱侧影', en: '500 Series W2 Formation Cylindrical Cross Section' },
-        caption: { zh: '完全圆形的车体截面如同一架贴地飞行的无翼客机，高速压弯倾斜时气动稳定性极高。', en: 'Full tubular profile reminiscent of an aircraft fuselage at top speed.' },
+        title: { zh: 'W2 编组经过小田原站', en: 'Set W2 at Odawara' },
+        caption: { zh: '从斜前方拍摄的 W2 编组，可见细长车鼻和圆弧形车身。', en: 'Set W2 from the front quarter, showing the slender nose and rounded body.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Shinkansen_500_series_W2_formation.jpg/1280px-Shinkansen_500_series_W2_formation.jpg',
-        tag: { zh: '圆筒车身', en: 'Cylindrical Body' },
+        tag: { zh: '车头斜侧', en: 'Front Three-Quarter' },
       },
     ],
   },
@@ -2098,10 +2059,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'standard',
         yearsActive: '2011 - 至今 / Present',
         operatorId: 'jr_east',
-        description: {
-          zh: '上半部为深邃亮丽的常盘绿，下半部为飞云白，中间以代表东北杜鹃花的鲜艳粉红色腰线分隔，第10号车厢侧面印有猎鹰疾驰徽标。',
-          en: 'Striking two-tone: Tokiwa emerald green upper and flying white lower, sliced by a vivid pink ribbon and Hayabusa falcon insignia.',
-        },
+        description: { zh: '车身上部为常盘绿，下部为飞云白，中间是杜鹃粉色带。图中为 U15 编组。', en: 'Tokiwa green above, Hiun white below and a tsutsuji-pink stripe between. The photo shows set U15.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Series-E5-U15_Yamabiko-50.jpg/1280px-Series-E5-U15_Yamabiko-50.jpg',
         isRetired: false,
         scaleModels: [
@@ -2121,22 +2079,22 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '真实 E5 系 15 米箭型长鼻与常盘绿车漆特写', en: 'Genuine E5 15-Meter Arrow Nose & Emerald Green' },
-        caption: { zh: '真车在大宫站进站实拍，展现常盘绿高光漆面与独特的流线鼻锥。', en: 'Crisp trackside photography showing the emerald metallic paint and extended arrow nose.' },
+        title: { zh: 'U15 编组驶入大宫站', en: 'E5 Set U15 Entering Omiya' },
+        caption: { zh: 'E5 系 U15 编组驶入大宫站，车身为常盘绿和飞云白，中间有粉色带。', en: 'E5 set U15 entering Omiya in Tokiwa green and Hiun white with a pink stripe.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Series-E5-U15_Yamabiko-50.jpg/1280px-Series-E5-U15_Yamabiko-50.jpg',
-        tag: { zh: '常盘绿车鼻特写', en: 'Hayabusa Nose' },
+        tag: { zh: '进站', en: 'Arriving' },
       },
       {
-        title: { zh: '隼号 (Hayabusa) 与秋田新干线小町号重联解编端部', en: 'Hayabusa & Super-Komachi Coupling Nose' },
-        caption: { zh: 'E5 系先头罩内藏自动车钩，盛冈站常态化与红色 E6 系以 320km/h 极速重联并结运行。', en: 'Retractable nose cone housing automatic coupler for 320 km/h double-heading operations.' },
+        title: { zh: 'E5 系与 E6 系通过那须盐原站', en: 'E5 and E6 Passing Nasu-Shiobara' },
+        caption: { zh: 'E5 系 U13 编组在前，后面连挂红色 E6 系，正通过那须盐原站。', en: 'E5 set U13 leading a red E6 through Nasu-Shiobara.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Shinkansen%2C_the_Hayabusa_and_the_Super-Komachi_super_express.jpg/1280px-Shinkansen%2C_the_Hayabusa_and_the_Super-Komachi_super_express.jpg',
-        tag: { zh: '重联车头特写', en: 'Coupling Nose' },
+        tag: { zh: '通过车站', en: 'Passing' },
       },
       {
-        title: { zh: 'E5 系 U44 编组极速掠过站台气动侧影', en: 'Series E5 U44 Formation Trackside Glide' },
-        caption: { zh: '飞翔的游隼 (Peregrine Falcon) 车侧金属粉彩粉带将常盘绿与飞云白上下分割。', en: 'The distinct pink waistline separating Tokiwa green roof from Hiun white underbody.' },
+        title: { zh: 'U44 编组驶入大宫站', en: 'E5 Set U44 Entering Omiya' },
+        caption: { zh: 'E5 系 U44 编组担当隼2号，正驶入大宫站。', en: 'E5 set U44 working Hayabusa 2 as it enters Omiya.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Series-E5-U44_Hayabusa-2.jpg/1280px-Series-E5-U44_Hayabusa-2.jpg',
-        tag: { zh: '飞驰侧影', en: 'Flyby Action' },
+        tag: { zh: '进站', en: 'Arriving' },
       },
     ],
   },
@@ -2171,10 +2129,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'standard',
         yearsActive: '2020 - 至今 / Present',
         operatorId: 'jr_central',
-        description: {
-          zh: '白底蓝带车身上，车头两侧嵌有金色与蓝色的双 S（Supreme）尊贵徽标。',
-          en: 'Pure white body with cobalt stripes and prestigious golden-blue dual-S "Supreme" logos on the cab sides.',
-        },
+        description: { zh: '白色车身配蓝色腰带。图中 J2 编组行驶在滨松至丰桥之间，车身徽标在图中看不清。', en: 'White body with blue stripes. The photo shows set J2 between Hamamatsu and Toyohashi; its emblems are too small to see.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Series-N700S-J2.jpg/1280px-Series-N700S-J2.jpg',
         isRetired: false,
         scaleModels: [
@@ -2194,22 +2149,22 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '真实 N700S 双翼型低阻力车鼻与 LED 鹰眼大灯特写', en: 'Dual Supreme Wing Aero Nose Profile' },
-        caption: { zh: '改善了车鼻两侧涡流分离的双翼气动轮廓，车头大灯采用全新高亮度 LED 矩阵。', en: 'Sculpted Dual Wing profile minimizing crosswind buffeting and air drag.' },
+        title: { zh: 'J2 编组行驶在滨松至丰桥之间', en: 'Set J2 Between Hamamatsu and Toyohashi' },
+        caption: { zh: '从远处拍摄的 N700S 列车行驶在水边。', en: 'An N700S beside the water, photographed from a distance.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Series-N700S-J2.jpg/1280px-Series-N700S-J2.jpg',
-        tag: { zh: '双翼车鼻特写', en: 'Supreme Nose' },
+        tag: { zh: '水边远景', en: 'Lakeside View' },
       },
       {
-        title: { zh: '品川站开出 J1 编组侧面金色 Supreme 专属图腾', en: 'N700S J1 Formation Golden Supreme Emblem' },
-        caption: { zh: '车厢前侧金色 S 字母飞翼刺绣徽标，代表东海道新干线至高品质 Supreme 旗舰列车。', en: 'Elegant golden S emblem marking the supreme standard of Tokaido Shinkansen fleet.' },
+        title: { zh: 'J1 编组驶离品川站', en: 'Set J1 Leaving Shinagawa' },
+        caption: { zh: 'J1 编组先头车侧面，正驶离品川站。', en: 'Side of the lead car of set J1 leaving Shinagawa.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/N700S_J1_leaving_Shinagawa_%2820230801164859%29.jpg/1280px-N700S_J1_leaving_Shinagawa_%2820230801164859%29.jpg',
-        tag: { zh: 'Supreme 金标', en: 'Supreme Emblem' },
+        tag: { zh: '驶离品川', en: 'Leaving Shinagawa' },
       },
       {
-        title: { zh: 'J39 编组清晨离站高光白色流线车体', en: 'N700S J39 Gleaming White Aerodynamic Lines' },
-        caption: { zh: '碳纤维复合导流裙板紧密包裹，车顶配置小型化低风阻碳滑板受电弓。', en: 'Full side contour with flush windows and low-noise pantograph shrouds.' },
+        title: { zh: 'J39 编组驶离品川站', en: 'Set J39 Leaving Shinagawa' },
+        caption: { zh: '白色车身配蓝色腰带的 J39 编组驶离品川站。', en: 'Set J39, white with blue stripes, leaving Shinagawa.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/N700S_J39_leaving_Shinagawa_%2820230802060836%29.jpg/1280px-N700S_J39_leaving_Shinagawa_%2820230802060836%29.jpg',
-        tag: { zh: '旗舰出站', en: 'Morning Departure' },
+        tag: { zh: '驶离品川', en: 'Leaving Shinagawa' },
       },
     ],
   },
@@ -2244,10 +2199,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'standard',
         yearsActive: '2021 - 至今 / Present',
         operatorId: 'china_railway',
-        description: {
-          zh: '白底车身贯穿金色凤凰流线羽翼腰线，象征神州大地的腾飞与高铁智能新时代。',
-          en: 'Pure white body with golden phoenix feathers sweeping across passenger cars.',
-        },
+        description: { zh: '注意：图中是标准型 CR400BF-5021，不是智能型 CR400BF-Z。银色车身配金黄色色带。', en: 'Note: the photo shows standard-type CR400BF-5021, not a CR400BF-Z. Silver body with golden-yellow bands.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/20241102_CR400BF-5021%40G6353.jpg/1280px-20241102_CR400BF-5021%40G6353.jpg',
         isRetired: false,
         scaleModels: [
@@ -2267,10 +2219,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '真实 CR400BF 金凤凰流线车头与鹰眼 LED 头灯', en: 'Genuine Golden Phoenix Nose & Falcon Headlamps' },
-        caption: { zh: '实车飞驰在京港高铁干线上，展现金色凤凰羽翼的工业美感。', en: 'Authentic revenue trackside shot of CR400BF high-speed EMU.' },
+        title: { zh: '标准型 CR400BF-5021 驶入深圳北站', en: 'Standard CR400BF-5021 Entering Shenzhen North' },
+        caption: { zh: '图中是标准型 CR400BF-5021，不是智能型 CR400BF-Z。', en: 'This is standard-type CR400BF-5021, not a CR400BF-Z.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/20241102_CR400BF-5021%40G6353.jpg/1280px-20241102_CR400BF-5021%40G6353.jpg',
-        tag: { zh: '金凤凰车头特写', en: 'Golden Phoenix Cab' },
+        tag: { zh: '标准型车头', en: 'Standard Type' },
       },
       {
         title: { zh: 'CR400BF-Z-3118 深圳北站智能型龙凤呈祥车体侧影', en: 'CR400BF-Z-3118 Smart Intelligent Livery at Shenzhenbei' },
@@ -2279,10 +2231,10 @@ const RAW_VEHICLES: Vehicle[] = [
         tag: { zh: '智能型飘带涂装', en: 'Smart Livery Ribbon' },
       },
       {
-        title: { zh: 'CR400BF-Z 0312 与 0311 北京交会重联车头特写', en: 'CR400BF-Z Dual Lead Cars Coupling Lineup' },
-        caption: { zh: '两列智能复兴号车头对向并列，棱角分明的风挡与微气压波导流槽清晰可见。', en: 'Crisp frontal profile highlighting the aerodynamic nose contours and cab styling.' },
+        title: { zh: 'CR400BF-Z-0312 与 0311 在北京重联运行', en: 'CR400BF-Z-0312 and 0311 Coupled in Beijing' },
+        caption: { zh: '从远处拍摄的两列重联动车组行驶在北京。', en: 'Two coupled trainsets running in Beijing, seen from a distance.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/CR400BF-Z-0312_and_0311%40BJI_%2820231004151504%29.jpg/1280px-CR400BF-Z-0312_and_0311%40BJI_%2820231004151504%29.jpg',
-        tag: { zh: '双星交会特写', en: 'Twin Lead Cars' },
+        tag: { zh: '重联远景', en: 'Coupled Trains' },
       },
     ],
   },
@@ -2317,10 +2269,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'standard',
         yearsActive: '2010 - 至今 / Present',
         operatorId: 'china_railway',
-        description: {
-          zh: '和谐号经典的白底深蓝动感浪花腰线，展现出中国高铁飞驰奔向现代化的高速张力。',
-          en: 'The iconic Harmony palette: pure white body surging forward with vibrant dark cobalt waves along the side windows.',
-        },
+        description: { zh: '白色车身，侧面有一条蓝色细腰线。图中为 CRH380A-6020。', en: 'White body with a thin blue line along the side. The photo shows CRH380A-6020.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/CRH380A-6020_20130414.jpg/1280px-CRH380A-6020_20130414.jpg',
         isRetired: false,
         scaleModels: [
@@ -2340,20 +2289,20 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '真实 CRH380A 低阻力火箭车头实拍', en: 'Authentic CRH380A Aerodynamic Nose' },
-        caption: { zh: '低风阻流线车头与驾驶室侧窗，高速行驶时气流阻力极低。', en: 'Streamlined rocket fairing engineered for minimum aerodynamic drag.' },
+        title: { zh: 'CRH380A-6020 整列侧面', en: 'CRH380A-6020 Side View' },
+        caption: { zh: '行驶中的整列侧面照，白色车身配蓝色细线。', en: 'The train from the side: white body with a thin blue line.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/CRH380A-6020_20130414.jpg/1280px-CRH380A-6020_20130414.jpg',
-        tag: { zh: '火箭车头特写', en: 'Rocket Nose' },
+        tag: { zh: '全列侧面', en: 'Side View' },
       },
       {
-        title: { zh: '武夷山站停靠车顶高压绝缘子与受电弓细节', en: 'CRH380A Roof Insulators & Pantograph at Wuyishan' },
-        caption: { zh: '低风阻单臂受电弓与车顶导流罩，有效降低 380km/h 下的空气集电噪音。', en: 'High-voltage vacuum circuit breakers and aerodynamic pantograph fairing.' },
+        title: { zh: 'CRH380A-2923 停靠武夷山北站', en: 'CRH380A-2923 at Wuyishan North' },
+        caption: { zh: 'CRH380A-2923 停在武夷山北站站台，车头和前几节车厢可见。', en: 'CRH380A-2923 at the Wuyishan North platform, showing the nose and first cars.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/CRH380A-2923_gare_de_Wuyishan_03.jpg/1280px-CRH380A-2923_gare_de_Wuyishan_03.jpg',
-        tag: { zh: '受电弓导流罩', en: 'Pantograph Fairing' },
+        tag: { zh: '站台停靠', en: 'At the Platform' },
       },
       {
-        title: { zh: '港铁动感号 (Vibrant Express) 橙白波浪涂装特写', en: 'MTR Vibrant Express Orange Waves Livery' },
-        caption: { zh: '基于 CRH380A 平台定制的港铁动感号，橙白相间的动感条纹充满活力。', en: 'Distinctive curved orange dynamic stripes of Hong Kong MTR Vibrant Express.' },
+        title: { zh: '港铁动感号', en: 'MTR Vibrant Express' },
+        caption: { zh: '动感号车身以红、橙、灰、白色波浪线条装饰。', en: 'The Vibrant Express with red, orange, grey and white wave stripes.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/CRH380A_Vibrant_Express_EMU.jpg/1280px-CRH380A_Vibrant_Express_EMU.jpg',
         tag: { zh: '动感号涂装', en: 'Vibrant Express' },
       },
@@ -2386,14 +2335,11 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: 'ss8-light-blue',
-        name: { zh: '经典天蓝白腰带 "蓝精灵" 准高速涂装', en: 'Guangzhou Railway Sky-Blue & White "Smurf" Livery' },
+        name: { zh: '经典天蓝白涂装 "蓝精灵"', en: 'Sky-Blue & White "Smurf" Livery' },
         type: 'standard',
         yearsActive: '1997 - 至今 / Present',
         operatorId: 'china_railway',
-        description: {
-          zh: 'SS8 最具灵魂的天蓝白相间准高速经典涂装，车头两侧醒目的金色韶山毛体字徽标。',
-          en: 'The definitive sky-blue and white livery that hauled prestigious express passenger services.',
-        },
+        description: { zh: '天蓝色与白色相间的机车涂装。图中为北京西站的 SS8 0031，受电弓已降下。', en: 'Sky-blue and white locomotive livery. The photo shows SS8 0031 at Beijing West with its pantographs lowered.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/SS8_0031%40BJX_%2820150118142451%29.JPG/1280px-SS8_0031%40BJX_%2820150118142451%29.JPG',
         isRetired: false,
         scaleModels: [
@@ -2413,22 +2359,22 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '真实 SS8 电力机车天蓝车头与韶山书法铭牌', en: 'Authentic SS8 Sky-Blue Cab & Shaoshan Calligraphy' },
-        caption: { zh: '北京西站实拍：棱角分明的天蓝白机身与双受电弓。', en: 'Authentic trackside shot at Beijing West Station.' },
+        title: { zh: 'SS8 0031 在北京西站', en: 'SS8 0031 at Beijing West' },
+        caption: { zh: '天蓝白涂装的 SS8 0031，受电弓已降下。', en: 'SS8 0031 in sky blue and white with its pantographs lowered.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/SS8_0031%40BJX_%2820150118142451%29.JPG/1280px-SS8_0031%40BJX_%2820150118142451%29.JPG',
-        tag: { zh: '韶山8车头特写', en: 'SS8 Cab Profile' },
+        tag: { zh: '机车侧前方', en: 'Front Quarter' },
       },
       {
-        title: { zh: 'SS8-0001 原型功勋机车广州机务段车头正侧照', en: 'SS8-0001 Legendary Prototype Cab Frontal' },
-        caption: { zh: '创下 240km/h 中国铁路最高速试验纪录的 0001 号功勋机车，蓝白原漆维护极其完好。', en: 'The historic SS8-0001 locomotive that set the 240 km/h Chinese rail speed record.' },
+        title: { zh: 'SS8-0001 在广州机车检修段', en: 'SS8-0001 at a Guangzhou Locomotive Depot' },
+        caption: { zh: '天蓝白涂装的 SS8-0001 整车照。', en: 'Full view of SS8-0001 in sky blue and white.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/SS8-0001_at_Guangzhou_Locomotive_Repair_Depot_20260404.jpg/1280px-SS8-0001_at_Guangzhou_Locomotive_Repair_Depot_20260404.jpg',
-        tag: { zh: '0001功勋机车', en: 'SS8-0001 Legend' },
+        tag: { zh: '0001号机车', en: 'SS8-0001' },
       },
       {
-        title: { zh: '中国铁路经典准高速牵引双受电弓挺立特写', en: 'SS8 Dual Pantographs & B-B High-Speed Bogies' },
-        caption: { zh: 'B0-B0 轴式与电机空心轴全悬挂驱动，大幅减小轮轨动作用力，提速干线的中流砥柱。', en: 'B0-B0 axle configuration with hollow-shaft fully suspended traction motors.' },
+        title: { zh: 'SS8 牵引客车经过新郑', en: 'SS8 Hauling Coaches at Xinzheng' },
+        caption: { zh: 'SS8 机车牵引客车行驶。', en: 'An SS8 hauling passenger coaches.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/China_Rail_Shaoshan_SS8_Electric_Locomotive_-_21880581646.jpg/1280px-China_Rail_Shaoshan_SS8_Electric_Locomotive_-_21880581646.jpg',
-        tag: { zh: '高压受电弓', en: 'Roof Pantographs' },
+        tag: { zh: '牵引客车', en: 'With a Train' },
       },
     ],
   },
@@ -2463,10 +2409,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'standard',
         yearsActive: '1998 - 至今 / Present',
         operatorId: 'china_railway',
-        description: {
-          zh: '经典的提速线条与白色机身，曾牵引无数特快（T字头）与快速（K字头）列车飞驰大江南北。',
-          en: 'The speed streaks on clean ivory body that hauled Chinas top express passenger services.',
-        },
+        description: { zh: '深红色与奶油色相间的车身，车头正面挂有“民兵号”铭牌。图中为哈尔滨三棵树机务段的 DF4D-3245。', en: 'Dark red and cream body with a "Minbing" (Militia) nameplate on the front. The photo shows DF4D-3245 at Sankeshu depot, Harbin.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/DF4D-3245_at_Sankeshu_Locomotive_Depot%2C_Harbin_20240120.jpg/1280px-DF4D-3245_at_Sankeshu_Locomotive_Depot%2C_Harbin_20240120.jpg',
         isRetired: false,
         scaleModels: [
@@ -2486,22 +2429,22 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '真实东风 4D 内燃机车头车窗与前照大灯', en: 'Authentic DF4D Cab Front' },
-        caption: { zh: '机务段实拍的经典东风 4D 机车前脸与粗壮排障器。', en: 'Authentic locomotive depot photo showing rugged pilot and cab windows.' },
+        title: { zh: 'DF4D-3245 “民兵号”正面', en: 'DF4D-3245 "Minbing" from the Front' },
+        caption: { zh: '机务段内的 DF4D-3245，正面有五星徽和“民兵号”铭牌。', en: 'DF4D-3245 in the depot with a star badge and "Minbing" nameplate on the front.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/DF4D-3245_at_Sankeshu_Locomotive_Depot%2C_Harbin_20240120.jpg/1280px-DF4D-3245_at_Sankeshu_Locomotive_Depot%2C_Harbin_20240120.jpg',
-        tag: { zh: '东风4D前脸特写', en: 'DF4D Cab' },
+        tag: { zh: '正面', en: 'Front' },
       },
       {
-        title: { zh: '红太阳经典红黄准高速客运涂装侧影 (DF4D-3058)', en: 'DF4D-3058 Red Sun Classic High-Speed Livery' },
-        caption: { zh: '车头喷涂红白金相间的“红太阳”标志性涂装，专司特快列车牵引，奔腾在非电化干线上。', en: 'Iconic scarlet and bright yellow livery that defined Chinas express passenger trains.' },
+        title: { zh: 'DF4D-3058 停在桂林机务段', en: 'DF4D-3058 at Guilin Depot' },
+        caption: { zh: '深红色和奶黄色车身的 DF4D-3058，停在机务段内。', en: 'DF4D-3058 in dark red and cream-yellow, stationary at the depot.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/China_Railways_DF4D_3058_20170130.jpg/1280px-China_Railways_DF4D_3058_20170130.jpg',
-        tag: { zh: '红太阳客运涂装', en: 'Red Sun Passenger' },
+        tag: { zh: '机务段停放', en: 'At the Depot' },
       },
       {
-        title: { zh: '上海站进站 16V240ZJD 柴油机轰鸣排气姿态', en: 'DF4D-3072 Arriving at Shanghai Station' },
-        caption: { zh: '大连机车车辆厂研发的 16 缸大功率柴油机，额定功率达 2940kW，动力澎湃。', en: 'Rugged 16-cylinder diesel power plant generating 2,940 kW hauling passenger consists.' },
+        title: { zh: 'DF4D-3072 在上海站', en: 'DF4D-3072 at Shanghai Station' },
+        caption: { zh: '2007 年拍摄，机车侧面远景。', en: 'A distant side view taken in 2007.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/5/57/China_Railways_DF4D_3072_at_Shanghai_Railway_Station_20070222.jpg',
-        tag: { zh: '内燃重机进站', en: 'Diesel Engine Rumble' },
+        tag: { zh: '上海站', en: 'Shanghai Station' },
       },
     ],
   },
@@ -2541,10 +2484,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'retro',
         yearsActive: '2019 - 至今 / Present (复活运行)',
         operatorId: 'union_pacific',
-        description: {
-          zh: '改装为燃油燃烧锅炉后的 4014 号神车，车头巨大的排障器与银色锅炉前脸，煤水车饰有巨大的 UNION PACIFIC 金色手写体标。',
-          en: 'Converted to oil-firing, pristine graphite smokebox and gleaming black boiler surging across North America.',
-        },
+        description: { zh: '黑色涂装的 UP 4014 蒸汽机车。图中为 2019 年 7 月在威斯康星州弗里斯兰附近行驶。', en: 'UP 4014 in black. The photo shows it near Friesland, Wisconsin, in July 2019.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/UP_4014_Friesland%2C_WI_%2848379660372%29.jpg/1280px-UP_4014_Friesland%2C_WI_%2848379660372%29.jpg',
         isRetired: false,
         scaleModels: [
@@ -2564,22 +2504,22 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '真实 UP 4014 铰接蒸汽动轮与喷吐浓烟实拍', en: 'Genuine UP 4014 Articulated Drivers Under Steam' },
-        caption: { zh: '庞大的黑色蒸汽巨兽全速通过威斯康星州实拍，浓烟滚滚震撼人心。', en: 'Trackside photograph of 4014 steaming under full throttle across Wisconsin.' },
+        title: { zh: 'UP 4014 行驶在威斯康星州', en: 'UP 4014 in Wisconsin' },
+        caption: { zh: '从斜前方拍摄的 UP 4014，拍摄于弗里斯兰附近。', en: 'UP 4014 from the front quarter near Friesland.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/UP_4014_Friesland%2C_WI_%2848379660372%29.jpg/1280px-UP_4014_Friesland%2C_WI_%2848379660372%29.jpg',
-        tag: { zh: '蒸汽巨轮特写', en: 'Steam Drivers' },
+        tag: { zh: '行驶中', en: 'Running' },
       },
       {
-        title: { zh: '奥格登站整备待发 4-8-8-4 铰接车头正面巨观', en: 'Union Pacific Big Boy 4014 Frontal Presence at Ogden' },
-        caption: { zh: '烟箱正面硕大的 4014 铸铁铭牌与居中头灯，巨大的锅炉圆柱面压迫感十足。', en: 'Massive front smokebox door with cast metal number plate 4014 and single headlight.' },
+        title: { zh: '清晨的 UP 4014，奥格登', en: 'UP 4014 at Dawn in Ogden' },
+        caption: { zh: '2019 年 5 月 12 日拍摄的远景，机车周围有蒸汽。', en: 'A distant view taken on 12 May 2019 with steam around the locomotive.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Union_Pacific_Big_Boy_4014_Ready_to_Depart_Ogden.jpg/1280px-Union_Pacific_Big_Boy_4014_Ready_to_Depart_Ogden.jpg',
-        tag: { zh: '车头正脸威仪', en: 'Front Smokebox' },
+        tag: { zh: '清晨远景', en: 'Dawn View' },
       },
       {
-        title: { zh: '加州尼普顿旷野全速奔腾白烟漫天 (2021实拍)', en: 'UP 4014 Roaring Through Nipton, California' },
-        caption: { zh: '纯机械连杆飞速运转，双套 8 驱铰接动轮迸发出 6290 马力的澎湃牵引力。', en: 'Mechanical rods and valve gear in thunderous motion across California desert.' },
+        title: { zh: 'UP 4014 在加州尼普顿', en: 'UP 4014 at Nipton, California' },
+        caption: { zh: '机车牵引列车行驶在沙漠中，冒出深色烟雾。拍摄年份在来源中有 2019 和 2021 两种写法。', en: 'Hauling a train through the desert with dark smoke. The source gives both 2019 and 2021 as the year.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Union_Pacific_Big_Boy_4014_Through_Nipton%2C_CA%2C_October_8th%2C_2021.jpg/1280px-Union_Pacific_Big_Boy_4014_Through_Nipton%2C_CA%2C_October_8th%2C_2021.jpg',
-        tag: { zh: '旷野奔腾', en: 'Desert Run' },
+        tag: { zh: '沙漠行驶', en: 'In the Desert' },
       },
     ],
   },
@@ -2614,10 +2554,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'special',
         yearsActive: '2018 - 至今 / Present',
         operatorId: 'jr_west',
-        description: {
-          zh: '整列 500 系以樱花粉色丝带贯穿各个车厢，车身彩绘描绘了西日本 8 个府县专属特色的 Hello Kitty 萌趣造型，车门与车窗边框饰有精致的粉色蝴蝶结。',
-          en: 'Adorned in glowing pastel pink bows connecting carriages, celebrating local cultures across Western Japan with custom Sanrio badges.',
-        },
+        description: { zh: '500 系新干线的粉色与白色 Hello Kitty 彩绘，车头有粉色丝带图案。', en: 'Pink-and-white Hello Kitty scheme on the 500 Series with ribbon artwork on the nose.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/HELLO_KITTY_500_Series_Shinkansen.jpg/1280px-HELLO_KITTY_500_Series_Shinkansen.jpg',
         isRetired: false,
         scaleModels: [
@@ -2637,22 +2574,22 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '500 系 Kitty 极具辨识度的粉白缎带车头先头车', en: 'Series 500 Hello Kitty Pink Ribbon Streamlined Nose' },
-        caption: { zh: '车鼻长达 15 米的超长低阻力机头完全包裹在粉红丝带之中，萌感与极致速度兼备。', en: 'The 15-meter supersonic needle nose draped in Hello Kitty pink ribbon motifs.' },
+        title: { zh: 'Hello Kitty 新干线车头', en: 'Hello Kitty Shinkansen Nose' },
+        caption: { zh: '停在站台的 500 系车头，粉白配色并有丝带图案。来源对拍摄车站有博多和广岛两种写法。', en: 'The nose at a platform in pink and white with ribbon artwork. The source names both Hakata and Hiroshima.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Shinkansen_500_Hello_Kitty_at_Hakata_Station_2025-03-27.jpg_1.jpg/1280px-Shinkansen_500_Hello_Kitty_at_Hakata_Station_2025-03-27.jpg_1.jpg',
-        tag: { zh: '粉红车鼻特写', en: 'Kitty Nose' },
+        tag: { zh: '车头', en: 'Nose' },
       },
       {
-        title: { zh: '博多站进站全编组粉白渐变车厢侧影', en: 'Hello Kitty Shinkansen Full Formation at Hakata' },
-        caption: { zh: '8 节编组由粉色蝴蝶结纽带连接，1 号车为 HELLO! PLAZA 专属特产展示空间。', en: 'Full 8-car formation decorated with connecting ribbons celebrating west Japan regions.' },
+        title: { zh: 'Hello Kitty 新干线停靠站台', en: 'Hello Kitty Shinkansen at a Platform' },
+        caption: { zh: '站台上的车头近照，来源没有注明车站。', en: 'Close view of the nose at a platform; the source does not name the station.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/HELLO_KITTY_500_Series_Shinkansen.jpg/1280px-HELLO_KITTY_500_Series_Shinkansen.jpg',
-        tag: { zh: '全编组侧影', en: 'Full Train' },
+        tag: { zh: '站台车头', en: 'At the Platform' },
       },
       {
-        title: { zh: '西明石站飞驰通过超低阻力机甲先头端面', en: 'High-Speed Pass at Nishi-Akashi Station' },
-        caption: { zh: '在山阳新干线上以 285km/h 极速破风飞驰，粉色车体掠过站台宛如一道粉色闪电。', en: 'Slicing through Nishi-Akashi station at high speed with aerodynamic elegance.' },
+        title: { zh: 'Hello Kitty 新干线在西明石站', en: 'Hello Kitty Shinkansen at Nishi-Akashi' },
+        caption: { zh: '粉白彩绘的 500 系列车在西明石站。', en: 'The pink-and-white 500 Series at Nishi-Akashi.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Shinkansen_500_Hello_Kitty_at_Nishi-Akashi_Station_2019-11-15_%2849765227723%29.jpg/1280px-Shinkansen_500_Hello_Kitty_at_Nishi-Akashi_Station_2019-11-15_%2849765227723%29.jpg',
-        tag: { zh: '极速破风', en: 'High-Speed Pass' },
+        tag: { zh: '西明石站', en: 'Nishi-Akashi' },
       },
     ],
   },
@@ -2683,14 +2620,11 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: 'haruka-hellokitty-butterfly',
-        name: { zh: 'JR西日本 和风蝴蝶扇子凯蒂猫特别涂装 (HA604 编组)', en: 'JR West Hello Kitty "Butterfly & Fan" Kimono Livery' },
+        name: { zh: 'JR西日本 Hello Kitty HARUKA 蝴蝶花卉彩绘', en: 'JR West Hello Kitty HARUKA Butterfly & Flower Livery' },
         type: 'special',
         yearsActive: '2019 - 至今 / Present',
         operatorId: 'jr_west',
-        description: {
-          zh: '白底车身配湛蓝底色波浪，Hello Kitty 身着传统深蓝花纹和服，手持折扇，周围簇拥着绚烂的樱花与飞舞彩蝶。',
-          en: 'Adorned with Kimono-clad Hello Kitty holding a folding fan amidst swirling cherry blossoms and butterflies.',
-        },
+        description: { zh: '白色车身上绘有 Hello Kitty、彩色花卉和蝴蝶，并有 "Hello Kitty HARUKA" 字样。', en: 'White body with Hello Kitty, colourful flowers and butterflies, and "Hello Kitty HARUKA" lettering.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/At_Kyoto_2024_316_-_Hello_Kitty_Haruka_at_Kyoto_Station.jpg/1280px-At_Kyoto_2024_316_-_Hello_Kitty_Haruka_at_Kyoto_Station.jpg',
         isRetired: false,
         scaleModels: [
@@ -2710,22 +2644,22 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '281 系京都站进站和风彩绘车头正面特写', en: 'Series 281 Japanese Kimono Kitty Cab Frontal' },
-        caption: { zh: '车头喷涂身着传统和服的 Hello Kitty 与蝴蝶、樱花彩绘，为关西机场旅客送上最温馨的欢迎。', en: 'Hello Kitty in traditional kimono surrounded by butterflies and cherry blossoms at Kyoto Station.' },
+        title: { zh: 'Hello Kitty HARUKA 在京都站', en: 'Hello Kitty HARUKA at Kyoto' },
+        caption: { zh: '从斜侧面拍摄的整列车，车身有彩色花卉图案。', en: 'The whole train seen at an angle with colourful floral artwork.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/JRW_281_Haruka_at_Kyoto_Station_2020-03-22.jpg/1280px-JRW_281_Haruka_at_Kyoto_Station_2020-03-22.jpg',
-        tag: { zh: '和风车头特写', en: 'Kimono Kitty Cab' },
+        tag: { zh: '整列斜侧', en: 'Side View' },
       },
       {
-        title: { zh: '关西机场特快专属花鸟风月车体侧面涂装', en: 'Haruka Floral & Butterfly Livery Car Sides' },
-        caption: { zh: '白底蓝顶车体点缀以“花草与蝴蝶”为主题的和风图案，车门旁印有迎宾 Kitty 标志。', en: 'Graceful floral and butterfly motifs representing the spirit of traditional Kyoto hospitality.' },
+        title: { zh: 'HARUKA 车身侧面花卉彩绘', en: 'Floral Artwork on the HARUKA Car Side' },
+        caption: { zh: '白色车身绘有花卉和蝴蝶，下部有蓝色线条。', en: 'White car side with flowers and butterflies and a blue line along the bottom.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/9/90/JRW_281_Haruka_Hello_Kitty_Kyoto_Station_2020-03-22.jpg',
-        tag: { zh: '和风彩绘侧影', en: 'Japanese Floral Sides' },
+        tag: { zh: '车身彩绘', en: 'Car-Side Artwork' },
       },
       {
-        title: { zh: '京都站站台待发先头贯通门与标志性前照灯', en: 'Haruka Gangway Door & Twin Headlights at Kyoto' },
-        caption: { zh: '281 系独特的垂直贯通门构型，在需要时可重联 3 节附属编组应对高峰客流。', en: 'Upright center gangway door allowing formation coupling for peak airport passenger demand.' },
+        title: { zh: 'HARUKA 车头 Hello Kitty 彩绘', en: 'Hello Kitty Artwork on the HARUKA Nose' },
+        caption: { zh: '京都站的 281 系车头，绘有 Hello Kitty、花卉和蝴蝶。', en: 'The 281 Series nose at Kyoto with Hello Kitty, flowers and butterflies.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/8/8d/At_Kyoto_2024_316_-_Hello_Kitty_Haruka_at_Kyoto_Station.jpg',
-        tag: { zh: '贯通车头特写', en: 'Gangway Front' },
+        tag: { zh: '车头彩绘', en: 'Nose Artwork' },
       },
     ],
   },
@@ -2760,10 +2694,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'special',
         yearsActive: '2011 - 至今 / Present',
         operatorId: 'jr_kyushu',
-        description: {
-          zh: '极具辨识度的黑白相间现代撞色车身，前后车头为全景高顶玻璃，车身四处绘满奔跑、打滚、戴列车长帽的黑柴犬 KURO。',
-          en: 'Monochrome black-and-white theme covered with 101 hand-drawn stances of KURO the playful puppy.',
-        },
+        description: { zh: '黑白两色车身，侧面绘有小黑狗 KURO。', en: 'Black-and-white body with the dog character KURO on the sides.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/JRK_Kiha183-1000_Aso-Boy%21.jpg/1280px-JRK_Kiha183-1000_Aso-Boy%21.jpg',
         isRetired: false,
         scaleModels: [
@@ -2783,22 +2714,22 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '阿苏男孩 1 号车全景落地大窗与 KURO 狗黑白车头', en: 'Aso Boy Car 1 Panoramic Glass & KURO Cab' },
-        caption: { zh: '车头配置三面环绕的落地全景大玻璃展望席，前脸黑色防撞格栅印有阿苏火山犬 KURO 标志。', en: 'Front row panoramic glazing offering children and parents 180-degree view of Mount Aso.' },
+        title: { zh: '阿苏男孩 4 号车 KiHa 183-1002', en: 'Aso Boy Car 4, KiHa 183-1002' },
+        caption: { zh: '4 号车的黑色车头和白色车身，侧面绘有小黑狗 KURO。', en: 'Car 4 with its black nose and white body, with KURO on the side.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/JRK_kiha183-1002_ASO_BOY_20211127.jpg/1280px-JRK_kiha183-1002_ASO_BOY_20211127.jpg',
-        tag: { zh: '观景车头特写', en: 'Panoramic Nose' },
+        tag: { zh: '4号车车头', en: 'Car 4' },
       },
       {
-        title: { zh: '车身遍布 101 只姿态各异的可爱小黑狗 KURO 涂装', en: '101 Playful KURO Mascot Illustrations Across Car Body' },
-        caption: { zh: '水户冈锐治大师设计，车身每一只 KURO 狗都有不同动作，有的奔跑、有的嬉戏打闹。', en: 'Every car exterior features Eiji Mitookas playful mascots in various endearing poses.' },
+        title: { zh: '阿苏男孩行驶照', en: 'Aso Boy Running' },
+        caption: { zh: '黑色车头、黑白车身的阿苏男孩行驶在民居旁。', en: 'Aso Boy with its black nose and black-and-white body, running past houses.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/JRK_Kiha183-1000_Aso-Boy%21.jpg/1280px-JRK_Kiha183-1000_Aso-Boy%21.jpg',
-        tag: { zh: 'KURO 萌犬涂装', en: 'KURO Mascot Art' },
+        tag: { zh: '行驶中', en: 'Running' },
       },
       {
-        title: { zh: '阿苏男孩 KiHa 183-1001 号先头车丰肥本线绿意疾驰', en: 'KiHa 183-1001 Rolling Through Lush Aso Valley' },
-        caption: { zh: '黑白撞色车体穿行在九州阿苏大草原与火山山麓之间，是全日本最具童趣的观光特急。', en: 'Black and white aesthetic cruising through picturesque volcanic landscapes of Kyushu.' },
+        title: { zh: '阿苏男孩 1 号车 KiHa 183-1001', en: 'Aso Boy Car 1, KiHa 183-1001' },
+        caption: { zh: '1 号车的黑色车头和车身侧面，拍摄于车站附近的线路上。', en: 'Car 1 with its black nose, on tracks by a station.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/JRK_kiha183-1001_ASO_BOY_20211127.jpg/1280px-JRK_kiha183-1001_ASO_BOY_20211127.jpg',
-        tag: { zh: '阿苏草原疾驰', en: 'Volcanic Run' },
+        tag: { zh: '1号车车头', en: 'Car 1' },
       },
     ],
   },
@@ -2833,10 +2764,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'standard',
         yearsActive: '2005 - 至今 / Present (更新涂装)',
         operatorId: 'jr_kyushu',
-        description: {
-          zh: '整列车身喷涂闪耀深邃金属光泽的钴蓝色珠光漆，前脸嵌有醒目的亮黄色机械扰流片与金色“S”音速字母标。',
-          en: 'Gleaming metallic cobalt blue enamel with bright yellow bumper spoilers and golden Sonic "S" crest.',
-        },
+        description: { zh: '整列车身为金属蓝色，侧面有白色 "S" 标志和 SONIC 字样，车头下方装有黄色灯。', en: 'Metallic-blue body with a white "S" mark and SONIC lettering on the side, and yellow lamps low on the front.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/883_Series_Limited_Express_Sonic_%2C_883%E7%B3%BB_%E7%89%B9%E6%80%A5%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF_-_panoramio.jpg/1280px-883_Series_Limited_Express_Sonic_%2C_883%E7%B3%BB_%E7%89%B9%E6%80%A5%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF_-_panoramio.jpg',
         isRetired: false,
         scaleModels: [
@@ -2856,22 +2784,22 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '883 系别府站机甲式车头与黄蓝防撞面板特写', en: 'Series 883 Cybernetic Nose & Yellow Spoiler at Beppu' },
-        caption: { zh: '宛如高达机器人装甲的前脸构型，中央金色字母 S 象征高速如声波破空而过的 Sonic 特急。', en: 'Gundam-like armored face styling with the golden Sonic emblem.' },
+        title: { zh: '883 系 AO-1 编组在别府站', en: 'Series 883 Set AO-1 at Beppu' },
+        caption: { zh: '蓝色车头，下方亮着黄色灯，正停靠或驶入别府站站台。', en: 'The blue front with yellow lamps lit, at the Beppu platform.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/JRK_883_Sonic_Beppu_Station_2017-02-22_%2833563469355%29.jpg/1280px-JRK_883_Sonic_Beppu_Station_2017-02-22_%2833563469355%29.jpg',
-        tag: { zh: '机甲车头特写', en: 'Cyber Mech Nose' },
+        tag: { zh: '别府站', en: 'Beppu' },
       },
       {
-        title: { zh: '金属靛蓝 (Indigo Blue) 抛光不锈钢车身全景侧影', en: 'Metallic Indigo Blue Stainless Steel Carbody' },
-        caption: { zh: '全日本首款摆式不锈钢车体特急，深邃的靛蓝金属漆面在九州烈日下泛出宝石般的冷艳光泽。', en: 'Deep metallic indigo coating reflecting radiant sunbeams across the Nippo Main Line.' },
+        title: { zh: '883 系音速号行驶照', en: 'Series 883 Sonic Running' },
+        caption: { zh: '从斜前方拍摄的整列车，车身为金属蓝色。', en: 'The whole train from the front quarter in metallic blue.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Kyushu_Railway_-_Series_883_-_02.JPG/1280px-Kyushu_Railway_-_Series_883_-_02.JPG',
-        tag: { zh: '金属蓝身侧影', en: 'Indigo Blue Body' },
+        tag: { zh: '整列斜前方', en: 'Front Three-Quarter' },
       },
       {
-        title: { zh: '883 系先头车驾驶室与顶部流线整流翼端部', en: 'Cab Roof Streamlined Fairings & Cockpit Details' },
-        caption: { zh: '振子倾斜式控制系统可在弯道内侧自动倾斜 5 度，高速压弯时稳定性极其惊人。', en: 'Active pendulum tilt mechanism leaning up to 5 degrees through winding coastal curves.' },
+        title: { zh: '883 系 AO-3 编组通过弯道', en: 'Series 883 Set AO-3 on a Curve' },
+        caption: { zh: 'AO-3 编组担当音速号，正通过弯道。', en: 'Set AO-3 on a Sonic service rounding a curve.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Kyushu_Railway_-_Series_883_-_01.JPG/1280px-Kyushu_Railway_-_Series_883_-_01.JPG',
-        tag: { zh: '流线驾驶室', en: 'Cockpit Fairing' },
+        tag: { zh: '弯道行驶', en: 'On a Curve' },
       },
     ],
   },
@@ -2906,10 +2834,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'standard',
         yearsActive: '2013 - 至今 / Present',
         operatorId: 'jr_central',
-        description: {
-          zh: '极度光滑纯白的超长空气动力学整流车头，车窗极小且与车身平齐，两侧涂有充满科技速度感的深蓝与浅蓝双色电磁速度带。',
-          en: 'Immaculately smooth white fuselage with aerodynamic flush windows and dual cobalt-and-sky speed cheatlines.',
-        },
+        description: { zh: '白色车身配深蓝色线条，车头细长。图中为 2014 年 8 月在山梨试验线运行的 7 节编组。', en: 'White body with dark-blue lines and a very long nose. The photo shows a 7-car set on the Yamanashi Test Track in August 2014.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/1/13/JR_Central_SCMaglev_L0_Series_Shinkansen_201408081006.jpg',
         isRetired: false,
         scaleModels: [
@@ -2929,16 +2854,16 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '山梨试验线上百米导轨飞驰超导悬浮姿态特写', en: 'L0 Series Levitation Stance on Yamanashi Test Track' },
-        caption: { zh: '超长车头刺破空气阻力，车底轮胎完全收回，整车悬浮在混凝土电磁导轨之间疾驰。', en: 'Floating 10 cm above guideway walls with all rubber landing gear retracted.' },
+        title: { zh: 'L0 系在山梨试验线高架上', en: 'L0 Series on the Yamanashi Test Track Viaduct' },
+        caption: { zh: '从高处远拍的 L0 系列车行驶在高架导轨上，看不到车底和车轮。', en: 'The L0 Series on the elevated guideway from a distance; its underside and wheels are hidden.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/8/87/JR_Central_SCMaglev_L0_Series_Shinkansen_201408081002.jpg',
-        tag: { zh: '悬浮飞驰特写', en: 'Maglev Flight' },
+        tag: { zh: '试验线远景', en: 'Test Track View' },
       },
       {
-        title: { zh: '创下 603 km/h 载人世界最高时速的 15 米气动针尖长鼻', en: 'World Record 603 km/h 15-Meter Needle Nose Frontal' },
-        caption: { zh: '车头前端几乎看不到任何驾驶舱突起，平滑过渡的超长车鼻极大降低进入隧道时的声爆冲击。', en: 'Ultra-long streamlined nose minimizing micro-pressure wave noise during tunnel entry at 600 km/h.' },
+        title: { zh: 'L0 系的长车鼻', en: 'The Long Nose of the L0 Series' },
+        caption: { zh: '2014 年 8 月在山梨试验线拍摄。603 km/h 纪录是 2015 年创下的，图中不是破纪录的那次运行。', en: 'Taken on the Yamanashi Test Track in August 2014. The 603 km/h record came in 2015, so this is not the record run.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/JR_Central_SCMaglev_L0_Series_Shinkansen_201408081006.jpg/1280px-JR_Central_SCMaglev_L0_Series_Shinkansen_201408081006.jpg',
-        tag: { zh: '603时速车头', en: 'Record-Breaking Nose' },
+        tag: { zh: '长车鼻', en: 'Long Nose' },
       },
     ],
   },
@@ -2973,10 +2898,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'special',
         yearsActive: '2021 - 至今 / Present',
         operatorId: 'china_railway',
-        description: {
-          zh: '银灰质感车底，车侧贯穿鲜艳夺目的国旗红飘带与智能金色渐变数码方块龙鳞，车头凌厉的车灯犹如怒目神龙，尽显王者之气。',
-          en: 'Silver fuselage emblazoned with scarlet national ribbons and golden digital dragon scales, flanked by aggressive dragon eye LED headlamps.',
-        },
+        description: { zh: '银色车身，侧面有红色和金黄色交织的飘带。图中为 CR400AF-Z-0217。', en: 'Silver body with intertwined red and golden-yellow ribbons. The photo shows CR400AF-Z-0217.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/CR400AF-Z-0217_at_Lianyuqiao_%2820260405160513%29.jpg/1280px-CR400AF-Z-0217_at_Lianyuqiao_%2820260405160513%29.jpg',
         isRetired: false,
         scaleModels: [
@@ -3007,22 +2929,22 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: 'CR400AF-Z 龙眼 LED 矩阵前照灯与机鼻金色龙纹特写', en: 'CR400AF-Z Dragon Eyes LED Headlamps & Golden Scales' },
-        caption: { zh: '凌厉狭长的刀锋式前照灯，配合机盖两侧精细印制的金色科技龙鳞花纹，霸气侧漏。', en: 'Aggressive matrix LED headlamps paired with intricate digital dragon scale graphics.' },
+        title: { zh: 'CR400AF-Z-2251 与 2252 在北京重联运行', en: 'CR400AF-Z-2251 and 2252 Coupled in Beijing' },
+        caption: { zh: '从高处俯拍，两列重联列车行驶在北京西站附近的线路上。', en: 'Seen from above, two coupled trainsets on the tracks near Beijing West.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/CR400AF-Z-2251_and_2252%40BJX_%2820210626122931%29.jpg/1280px-CR400AF-Z-2251_and_2252%40BJX_%2820210626122931%29.jpg',
-        tag: { zh: '龙眼前脸特写', en: 'Dragon Eyes Nose' },
+        tag: { zh: '俯拍远景', en: 'View from Above' },
       },
       {
-        title: { zh: 'CR400AF-Z 智能配置展厅整备状态英姿', en: 'CR400AF-Z Smart Fuxing Official Profile' },
-        caption: { zh: '车身通体银灰底色配合鲜红飞龙流线，展现时速 350 公里商业运营高铁的最强设计。', en: 'Silver body adorned with dynamic vermilion dragon graphics running the length of the train.' },
+        title: { zh: 'CR400AF-Z 行驶在城区弯道', en: 'CR400AF-Z on a City Curve' },
+        caption: { zh: '银色车身配红橙色飘带，行驶在楼群旁的弯道上。', en: 'Silver body with red-orange ribbons, rounding a curve beside city buildings.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CR400AF-Z_Fuxing_Intelligent_EMU.jpg/1280px-CR400AF-Z_Fuxing_Intelligent_EMU.jpg',
-        tag: { zh: '智能飞龙全貌', en: 'Intelligent Dragon' },
+        tag: { zh: '弯道行驶', en: 'On a Curve' },
       },
       {
-        title: { zh: '双列重联 CR400AF 飞龙在天高速进站', en: 'Coupled CR400AF Double-Heading Action' },
-        caption: { zh: '两列 8 编组 16 节车厢重联，350km/h 极速运力翻倍，极具威仪气势。', en: 'Two 8-car trainsets coupled together, doubling seat capacity at top speed.' },
+        title: { zh: '两列 CR400AF-Z 重联停靠站台', en: 'Two Coupled CR400AF-Z Sets at a Platform' },
+        caption: { zh: '从对面站台拍摄，两列车头相连，旅客正在站台上。', en: 'Seen from the opposite platform with the two noses coupled and passengers waiting.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Coupled_Fuxing_CR400AF_%2853996957175%29.jpg/1280px-Coupled_Fuxing_CR400AF_%2853996957175%29.jpg',
-        tag: { zh: '双列重联特写', en: 'Double Heading' },
+        tag: { zh: '站台停靠', en: 'At the Platform' },
       },
     ],
   },
@@ -3057,10 +2979,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'standard',
         yearsActive: '2019 - 至今 / Present',
         operatorId: 'china_railway',
-        description: {
-          zh: '整车通体喷涂清新现代的国槐绿面漆，车窗下方贯穿明黄色彩带，动力车头流线型机鼻配银色车钩罩，兼具现代感与普速情怀。',
-          en: 'Locust green livery punctuated by vivid canary yellow cheatlines, seamlessly honoring classic Chinese passenger heritage.',
-        },
+        description: { zh: 'CR200J 的标准涂装为国槐绿配黄色腰带。注意：图中的 FXD1-J0280 是白色车身配绿色和红色的特殊涂装。', en: 'The standard CR200J scheme is locust green with a yellow stripe. Note: FXD1-J0280 in the photo wears a different white, green and red scheme.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/FXD1-J0280%40HLC_%2820240115093352%29.jpg/1280px-FXD1-J0280%40HLC_%2820240115093352%29.jpg',
         isRetired: false,
         scaleModels: [
@@ -3080,22 +2999,22 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '绿巨人 FXD1-J 动力车机鼻正面饱满特写', en: 'CR200J Streamlined Power Car Frontal' },
-        caption: { zh: '流线型机鼻线条饱满，国槐绿漆面光泽明艳，车钩导流罩闭合气动外形极佳。', en: 'Aerodynamically contoured green nose cone with fully shrouded automatic coupler.' },
+        title: { zh: '两列 CR200J 在昆明站重联', en: 'Two CR200J Sets Coupled at Kunming' },
+        caption: { zh: '近景可见两个绿色车头之间露出的车钩。', en: 'Close view of the exposed coupler between two green noses.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Double-heading_CR200J_EMU_train.jpg/1280px-Double-heading_CR200J_EMU_train.jpg',
-        tag: { zh: '绿巨人体态特写', en: 'Green Giant Nose' },
+        tag: { zh: '重联车钩', en: 'Coupled Noses' },
       },
       {
-        title: { zh: 'FXD1-J0280 黄流线腰带与金色中国铁路徽标', en: 'CR200J Golden Waistline & China Railway Emblem' },
-        caption: { zh: '亮黄色动感腰线贯穿整列车厢，机车前方金色路徽在国槐绿车头上熠熠生辉。', en: 'Bright yellow dynamic accent line running through the locust green passenger coaches.' },
+        title: { zh: 'FXD1-J0280 牵引 D35 次', en: 'FXD1-J0280 on Train D35' },
+        caption: { zh: 'FXD1-J0280 为白色车身配绿色和红色，与标准国槐绿涂装不同。', en: 'FXD1-J0280 in white, green and red, different from the standard locust-green scheme.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/FXD1-J0280%40HLC_%2820240115093352%29.jpg/1280px-FXD1-J0280%40HLC_%2820240115093352%29.jpg',
-        tag: { zh: '路徽与黄腰带', en: 'CR Emblem & Stripe' },
+        tag: { zh: '白绿红涂装', en: 'White, Green and Red' },
       },
       {
-        title: { zh: '金华站停靠标准化动力集中车厢全景', en: 'CR200J Concentrated Power Car at Jinhua Station' },
-        caption: { zh: '160km/h 普速铁路升级换代主力，全封闭车厢与气密塞拉门提供舒适乘坐环境。', en: 'Sealed plug doors and modernized passenger coaches upgrading traditional lines.' },
+        title: { zh: 'CR200J-2039 停靠金华站', en: 'CR200J-2039 at Jinhua' },
+        caption: { zh: '站台上的绿色车头，侧面有橙黄色线条。', en: 'The green front at the platform with an orange-yellow line on the side.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/CR200J-2039_at_Jinhua_Railway_Station.jpg/1280px-CR200J-2039_at_Jinhua_Railway_Station.jpg',
-        tag: { zh: '标准化动集全景', en: 'Station Lineup' },
+        tag: { zh: '金华站', en: 'Jinhua' },
       },
     ],
   },
@@ -3130,10 +3049,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'standard',
         yearsActive: '2001 - 至今 / Present',
         operatorId: 'jr_central',
-        description: {
-          zh: '整列车身通体覆盖高饱和度柠檬黄色漆面，车窗下方贯穿 JR 经典钴蓝腰线，车顶装备各种用于检测电网火花、轨道几何形态与通信信号的高精度激光传感器。',
-          en: 'High-visibility lemon yellow body punctuated by cobalt blue cheatline, topped with pantograph inspection searchlights and laser cameras.',
-        },
+        description: { zh: '整列车身为黄色，配深蓝色腰线。图中为 T4 编组。', en: 'Yellow body with a dark-blue stripe. The photo shows set T4.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Type923-T4.jpg/1280px-Type923-T4.jpg',
         isRetired: false,
         scaleModels: [
@@ -3164,28 +3080,28 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '东海道新干线全速飞驰满框明黄车身侧影特写', en: 'Doctor Yellow High-Speed Flyby Profile' },
-        caption: { zh: '700系鸭嘴鼻形换上柠檬黄衣，划过绿色原野，金色阳光下格外耀眼夺目。', en: 'The distinct aero duckbill nose slicing through the Japanese countryside.' },
+        title: { zh: '黄医生经过二川站附近', en: 'Doctor Yellow near Futagawa' },
+        caption: { zh: '阴天从高处远拍的行驶照，车身因速度略显模糊。', en: 'Photographed from a distance on an overcast day, with slight motion blur.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Doctor_Yellow_inspection_running_on_Tokaido_Shinkansen.jpg/1280px-Doctor_Yellow_inspection_running_on_Tokaido_Shinkansen.jpg',
-        tag: { zh: '全速疾驰特写', en: 'High Speed Action' },
+        tag: { zh: '二川站附近', en: 'Near Futagawa' },
       },
       {
-        title: { zh: '伊吹山雪景映衬下划过大地的黄色闪电', en: 'Doctor Yellow with Mount Ibuki Winter Backdrop' },
-        caption: { zh: '新干线铁道迷心中的“奇迹之景”，在雄伟的伊吹山脚下疾驰，被誉为看见便能带来幸运的列车。', en: 'The miraculous sight of the Yellow Doctor racing past snow-capped Mount Ibuki.' },
+        title: { zh: '从伊吹山上远眺黄医生', en: 'Doctor Yellow Seen from Mount Ibuki' },
+        caption: { zh: '从伊吹山上俯瞰平原，列车在远处只是一条细线，画面中没有积雪。', en: 'Looking down from Mount Ibuki; the train is a thin line far away and there is no snow.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Doctor_Yellow_from_Mount_Ibuki.jpg/1280px-Doctor_Yellow_from_Mount_Ibuki.jpg',
-        tag: { zh: '伊吹山名景', en: 'Mount Ibuki Vista' },
+        tag: { zh: '伊吹山远眺', en: 'From Mount Ibuki' },
       },
       {
-        title: { zh: '923 形 T4 编组车顶轨道激光检测窗与射灯', en: 'Type 923-T4 Track Laser & Camera Domes' },
-        caption: { zh: '车顶配备高精度激光轨道几何检测装置与超高照度探照灯，夜间也能毫秒级感知毫米级轨道沉降。', en: 'Equipped with roof-mounted laser scanners, track inspection cameras, and high-intensity searchlights.' },
+        title: { zh: 'T4 编组行驶在滨松至丰桥之间', en: 'Set T4 Between Hamamatsu and Toyohashi' },
+        caption: { zh: '从高处拍摄的整列车，旁边是水面。', en: 'The whole train from above, running beside the water.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Type923-T4.jpg/1280px-Type923-T4.jpg',
-        tag: { zh: '检测探照灯', en: 'Laser Inspection' },
+        tag: { zh: '水边行驶', en: 'Beside the Water' },
       },
       {
-        title: { zh: '新干线感谢日车头鸭嘴风挡近景', en: 'Doctor Yellow Aero Nose Close-Up at Depot' },
-        caption: { zh: '近距离观察车头圆润的空气动力学流线，鼻翼两侧隐藏着超声波探伤探头。', en: 'Detailed view of the yellow aero fairing housing ultrasonic flaw detection equipment.' },
+        title: { zh: '2013 年新干线开放日的黄医生', en: 'Doctor Yellow at a 2013 Shinkansen Open Day' },
+        caption: { zh: '停在场内的列车，可见黄色长车鼻。', en: 'Stationary in the yard, showing the long yellow nose.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Doctor_Yellow_at_Discover_Shinkansen_Day_2013.jpg/1280px-Doctor_Yellow_at_Discover_Shinkansen_Day_2013.jpg',
-        tag: { zh: '车鼻近景', en: 'Yellow Fairing' },
+        tag: { zh: '车头近景', en: 'Nose' },
       },
     ],
   },
@@ -3220,10 +3136,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'standard',
         yearsActive: '1989 - 至今 / Present',
         operatorId: 'jr_kyushu',
-        description: {
-          zh: '如浓郁翡翠般深邃闪烁的深绿色珠光车漆，车身镶嵌金色古典“Yufuin no Mori”飞鸟花草盾形徽章，尽显贵族度假风情。',
-          en: 'Lustrous emerald metallic lacquer adorned with golden heraldic birds and filigree crests.',
-        },
+        description: { zh: '绿色车身配金色线条，车头有金色 "Yufuin no Mori" 椭圆形铭牌。', en: 'Green body with gold lines and an oval gold "Yufuin no Mori" emblem on the front.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/JR_Kyushu_Kiha_71_%22Yufuin_no_Mori%22.jpg/1280px-JR_Kyushu_Kiha_71_%22Yufuin_no_Mori%22.jpg',
         isRetired: false,
         scaleModels: [
@@ -3243,22 +3156,22 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '由布院之森复古圆弧机头与流金车灯特写', en: 'KiHa 71 Vintage Curved Nose & Brass Accents' },
-        caption: { zh: '圆弧形欧式经典车头线条，在九州森林与由布岳火山环抱下显得宁静而庄重。', en: 'Timeless retro styling against the idyllic backdrop of Mount Yufu.' },
+        title: { zh: 'KiHa 71 系由布院之森停靠站台', en: 'KiHa 71 Yufuin no Mori at a Platform' },
+        caption: { zh: '站台上的绿色车头，旁边线路上有一辆黄色列车。', en: 'The green front at a platform with a yellow railcar on another track.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/JR_Kyushu_Kiha_71_%22Yufuin_no_Mori%22.jpg/1280px-JR_Kyushu_Kiha_71_%22Yufuin_no_Mori%22.jpg',
-        tag: { zh: '古典机头特写', en: 'Forest Vintage Nose' },
+        tag: { zh: '车站停靠', en: 'At a Station' },
       },
       {
-        title: { zh: '高床式观景客舱奢华木质地板与复古遮阳帘', en: 'High-Floor Saloon Interior & Polished Wood Craft' },
-        caption: { zh: '地板离轨面高达 1.4 米的高床构造，令乘客能俯瞰由布院溪谷美景，车厢内大量采用纯木质装潢。', en: 'Elevated seating deck providing sweeping mountain views with hand-crafted natural wood trim.' },
+        title: { zh: 'KiHa 71 系咖啡车厢内景', en: 'KiHa 71 Café Car Interior' },
+        caption: { zh: '木质吧台、座椅和小桌，窗外是绿色山林。', en: 'Wooden counter, seats and small tables with green hills outside.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/JR_Kyushu_Kiha_71_Series_DMU_Yufuin-no-mori_Interior.jpg/1280px-JR_Kyushu_Kiha_71_Series_DMU_Yufuin-no-mori_Interior.jpg',
-        tag: { zh: '木质客舱特写', en: 'Wood Craft Interior' },
+        tag: { zh: '咖啡车厢', en: 'Café Car' },
       },
       {
-        title: { zh: '墨绿金线车身与深邃由布岳森林融为一体', en: 'Forest Green & Gold Pinstripe Body Gliding Through Nature' },
-        caption: { zh: '墨绿亮面漆面搭配双道细金腰线，开创了现代日本奢华观光铁道美学新纪元。', en: 'Forest green livery with gold trim blending seamlessly with the woodlands of Kyushu.' },
+        title: { zh: 'KiHa 72 系（左）与 KiHa 71 系（右）在野矢站交会', en: 'KiHa 72 (Left) Meets KiHa 71 (Right) at Noya' },
+        caption: { zh: '两列由布院之森在野矢站并排。', en: 'Two Yufuin no Mori trains side by side at Noya Station.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/JRK_Yufuin-no-Mori_Kiha71_Kiha72.jpg/1280px-JRK_Yufuin-no-Mori_Kiha71_Kiha72.jpg',
-        tag: { zh: '森林墨绿车身', en: 'Emerald Forest Body' },
+        tag: { zh: '两代列车交会', en: 'Two Generations' },
       },
     ],
   },
@@ -3289,14 +3202,11 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: 'seven-stars-royal-lacquer',
-        name: { zh: 'JR九州 皇室古典暗红漆色配纯金七星徽标 (DF200-7000)', en: 'Seven Stars Royal Lacquer Brown & Solid Gold Emblem' },
+        name: { zh: 'JR九州 深褐红色漆面配金色七星徽标 (DF200-7000)', en: 'Seven Stars Deep Maroon with Gold Emblem (DF200-7000)' },
         type: 'special',
         yearsActive: '2013 - 至今 / Present',
         operatorId: 'jr_kyushu',
-        description: {
-          zh: '如钢琴漆般倒映周围山川倒影的古代漆深褐色镜面车体，车身镶嵌金色罗马字母和象征九州七个县的北斗七星黄金浮雕徽章。',
-          en: 'Piano-gloss royal lacquer brown reflecting Kyushu’s mountains like a mirror, punctuated with solid gold Seven Stars crests.',
-        },
+        description: { zh: '深褐红色光亮车身，配金色字样和徽标。图中为阿苏站的 DF200-7000 机车。', en: 'Glossy deep-maroon body with gold lettering and emblems. The photo shows locomotive DF200-7000 at Aso Station.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Seven_Stars_in_Kyushu_at_Aso_Station_20131103.jpg/1280px-Seven_Stars_in_Kyushu_at_Aso_Station_20131103.jpg',
         isRetired: false,
         scaleModels: [
@@ -3316,28 +3226,28 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '九州七星号金色徽章与纯铜前格栅特写', en: 'Seven Stars Gold Heraldry & Brass Grille' },
-        caption: { zh: 'DF200 机车正前方高纯度金色七星徽章，周围环绕罗马数字与巴洛克花纹。', en: 'The solid golden Seven Stars emblem flanked by polished brass grilles.' },
+        title: { zh: '车身侧面的七星号金色徽章', en: 'Gold Seven Stars Emblem on the Car Side' },
+        caption: { zh: '金色五角星徽章位于两扇车窗之间，上下有 KAGOSHIMA 和 SEVEN STARS IN KYUSHU 字样。', en: 'A gold star emblem between two windows, with KAGOSHIMA and SEVEN STARS IN KYUSHU lettering.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Emblem_of_Cruise_train_%22Seven_Stars_in_Kyushu%22.jpg/1280px-Emblem_of_Cruise_train_%22Seven_Stars_in_Kyushu%22.jpg',
-        tag: { zh: '纯金徽章特写', en: 'Gold Emblem' },
+        tag: { zh: '车身徽章', en: 'Car-Side Emblem' },
       },
       {
-        title: { zh: '筑后吉井站古色古香站台旁的七星号古代漆色车身', en: 'Seven Stars Deep Lacquer Carriage at Chikugo-Yoshii' },
-        caption: { zh: '车身经过多层手工反复抛光的“古代漆”深红褐色漆面，光滑如镜，倒映出周围古建筑风貌。', en: 'Multi-layered ancient lacquer finish reflecting surroundings like a hand-crafted mirror.' },
+        title: { zh: '七星号行驶在筑后吉井附近', en: 'Seven Stars near Chikugo-Yoshii' },
+        caption: { zh: '从田野远拍的整列车，背景是民居。', en: 'The whole train seen across a field with houses behind.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/JR_%E3%81%AA%E3%81%AA%E3%81%A4%E6%98%9F_Seven_Stars_in_Kyushu%2C_%E7%AD%91%E5%BE%8C%E5%90%89%E4%BA%95_%2820250128%29.jpg/1280px-JR_%E3%81%AA%E3%81%AA%E3%81%A4%E6%98%9F_Seven_Stars_in_Kyushu%2C_%E7%AD%91%E5%BE%8C%E5%90%89%E4%BA%95_%2820250128%29.jpg',
-        tag: { zh: '古代漆车身', en: 'Ancient Lacquer' },
+        tag: { zh: '田野行驶', en: 'Across the Fields' },
       },
       {
-        title: { zh: '由布院站停靠尾车大久川木子全景落地观景套房', en: 'Panoramic Observation Lounge Window at Yufuin' },
-        caption: { zh: '最后一节车厢尽头采用整面落地大玻璃，车窗内镶嵌大川组子 (Okawa Kumiko) 传统木雕格栅。', en: 'Floor-to-ceiling rear observation lounge window framed with handcrafted Okawa Kumiko woodwork.' },
+        title: { zh: '由布院站雪中的 DF200 机车', en: 'DF200 Locomotive in the Snow at Yufuin' },
+        caption: { zh: '雪中拍摄的机车正面，右侧是一列黄色列车。', en: 'The front of the locomotive in falling snow with a yellow train on the right.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/JR_%E3%81%AA%E3%81%AA%E3%81%A4%E6%98%9F_Seven_Stars_in_Kyushu%2C_%E7%94%B1%E5%B8%83%E9%99%A2%E9%A7%85_%2820250128%29.jpg/1280px-JR_%E3%81%AA%E3%81%AA%E3%81%A4%E6%98%9F_Seven_Stars_in_Kyushu%2C_%E7%94%B1%E5%B8%83%E9%99%A2%E9%A7%85_%2820250128%29.jpg',
-        tag: { zh: '尾部观景套房', en: 'Observation Lounge' },
+        tag: { zh: '雪中机车', en: 'In the Snow' },
       },
       {
-        title: { zh: '别府湾海风吹拂下的七星号 DF200-7000 旗舰机车', en: 'DF200-7000 Locomotive Along Beppu Coast' },
-        caption: { zh: '专为七星号打造的重型柴油电力机车，金色罗马字“CRUISE TRAIN SEVEN STARS IN KYUSHU”彰显至尊地位。', en: 'Dedicated heavy diesel-electric locomotive hauling the finest cruise train on rails.' },
+        title: { zh: '别府站的七星号尾部观景车', en: 'Seven Stars Observation Car at Beppu' },
+        caption: { zh: '列车尾部的大面积玻璃窗，两侧红灯亮着。', en: 'The large rear window of the train with its red tail lamps lit.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/JR_%E3%81%AA%E3%81%AA%E3%81%A4%E6%98%9F_Seven_Stars_in_Kyushu%2C_%E5%88%A5%E5%BA%9C%E9%A7%85_%2820190618b%29.jpg/1280px-JR_%E3%81%AA%E3%81%AA%E3%81%A4%E6%98%9F_Seven_Stars_in_Kyushu%2C_%E5%88%A5%E5%BA%9C%E9%A7%85_%2820190618b%29.jpg',
-        tag: { zh: '旗舰机车侧影', en: 'Flagship Locomotive' },
+        tag: { zh: '尾部观景车', en: 'Observation Car' },
       },
     ],
   },
@@ -3372,10 +3282,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'standard',
         yearsActive: '2018 - 至今 / Present',
         operatorId: 'odakyu',
-        description: {
-          zh: '如熟透鲜玫瑰般明丽优雅的朱红色珠光漆，侧窗下方环绕一圈细长的金橙色腰线，车顶配深灰色流畅弧线。',
-          en: 'Vibrant Rose Vermilion body with metallic orange cheatline beneath expansive panoramic glass windows.',
-        },
+        description: { zh: '玫瑰朱红色车身，车窗连续，底部为银灰色。图中为 70051 编组。', en: 'Rose-vermilion body with a continuous window band and silver-grey skirt. The photo shows set 70051.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Odakyu_70000_series_GSE_Haruhino_Station_20180208.jpg/1280px-Odakyu_70000_series_GSE_Haruhino_Station_20180208.jpg',
         isRetired: false,
         scaleModels: [
@@ -3395,10 +3302,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: 'GSE 车头无立柱曲面大玻璃展望席正面特写', en: 'GSE Seamless Panoramic Windshield & Front Row' },
-        caption: { zh: '巨大的圆弧落地玻璃将阳光洒满前排观景席，驾驶室悬于上方二层。', en: 'Vast wraparound glass nose granting front-row passengers uninterrupted horizon vistas.' },
+        title: { zh: 'GSE 经过祖师谷大藏站', en: 'GSE Passing Soshigaya-Okura' },
+        caption: { zh: '从斜前方拍摄的整列车，可见前方大玻璃和上层驾驶室。', en: 'The whole train from the front quarter with its large front glass and raised cab.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Odakyu-Series70000_GSE.jpg/1280px-Odakyu-Series70000_GSE.jpg',
-        tag: { zh: '全景风挡特写', en: 'Panoramic Glass' },
+        tag: { zh: '整列斜前方', en: 'Front Three-Quarter' },
       },
       {
         title: { zh: '海老名车辆基地 GSE 70000 与初代 SE 3000 传奇并列', en: 'GSE 70000 Alongside Legendary Romancecar SE 3000' },
@@ -3407,10 +3314,10 @@ const RAW_VEHICLES: Vehicle[] = [
         tag: { zh: '传奇两代并列', en: 'Generations of Romancecar' },
       },
       {
-        title: { zh: '小田原站开出 GSE 侧面大视野连续车窗与空气弹簧车体', en: 'GSE Continuous Window Line Departing Odawara' },
-        caption: { zh: '车窗高度达到 1 米的大型连续景观玻璃，全自动电液复合减震系统确保平稳无振动。', en: '1-meter high continuous side windows paired with electro-hydraulic active vibration suppression.' },
+        title: { zh: 'GSE 先头车在小田原站', en: 'GSE Lead Car at Odawara' },
+        caption: { zh: '隔着股道拍摄的先头车侧面，可见连续车窗。', en: 'The side of the lead car across the tracks, showing its continuous windows.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/OER_70000_series_GSE_at_Odawara_Station_2025-03-19.jpg/1280px-OER_70000_series_GSE_at_Odawara_Station_2025-03-19.jpg',
-        tag: { zh: '小田原出发', en: 'Odawara Departure' },
+        tag: { zh: '小田原站', en: 'Odawara' },
       },
     ],
   },
@@ -3445,10 +3352,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'standard',
         yearsActive: '2013 - 至今 / Present',
         operatorId: 'kintetsu',
-        description: {
-          zh: '象征伊势志摩晴朗晴空的深海蓝与纯白基调，车顶两侧饰以流线金线条，车侧嵌有优雅的“SHIMA KAZE”金色海风海浪徽标。',
-          en: 'Oceanic deep blue paired with crystal white, accented with sweeping gold roof piping and the metallic Shimakaze wave badge.',
-        },
+        description: { zh: '上部蓝色、下部白色，中间有金色细线，车头为多面体造型。图中为京都站的 50001。', en: 'Blue above and white below with a thin gold line, and a faceted front. The photo shows 50001 at Kyoto.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Kintetsu_50000_Shimakaze_%2837370407976%29.jpg/1280px-Kintetsu_50000_Shimakaze_%2837370407976%29.jpg',
         isRetired: false,
         scaleModels: [
@@ -3468,22 +3372,22 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '多面水晶棱角车头与六边形驾驶舱大玻璃特写', en: 'Shimakaze Faceted Diamond Cockpit Nose' },
-        caption: { zh: '极具前卫现代主义的切角机鼻造型，犹如一枚切削精细的蓝宝石在轨道上闪耀。', en: 'Futuristic polygonal angular nose evoking a cut gemstone glinting along coastal tracks.' },
+        title: { zh: '岛风号在近铁京都站', en: 'Shimakaze at Kintetsu Kyoto' },
+        caption: { zh: '从站台尽头拍摄的车头正面，两侧有等候的旅客。', en: 'The front from the end of the platform with passengers alongside.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Kintetsu_50000_Shimakaze_%2837370408586%29.jpg/1280px-Kintetsu_50000_Shimakaze_%2837370408586%29.jpg',
-        tag: { zh: '水晶棱角特写', en: 'Crystalline Nose' },
+        tag: { zh: '京都站正面', en: 'Front at Kyoto' },
       },
       {
-        title: { zh: '鸟羽站靠海进站水晶天蓝与纯白双色流线车体', en: 'Shimakaze Azure & Pearl White Body at Toba' },
-        caption: { zh: '象征伊势志摩蔚蓝晴空与浩瀚珍珠之海，双层观景咖啡车厢令旅途极为闲适惬意。', en: 'Azure and pearl white palette celebrating the sky and ocean of the Ise-Shima national park.' },
+        title: { zh: '岛风号停在鸟羽站', en: 'Shimakaze Standing at Toba' },
+        caption: { zh: '回送列车停在站内，车身为蓝白两色。', en: 'An out-of-service train standing at the station in blue and white.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Kintetsu_50000_at_Toba.jpg/1280px-Kintetsu_50000_at_Toba.jpg',
-        tag: { zh: '鸟羽海滨车影', en: 'Toba Coastal Vista' },
+        tag: { zh: '鸟羽站停靠', en: 'At Toba' },
       },
       {
-        title: { zh: '鹤桥站飞驰通过前卫切角几何先头车', en: 'Futuristic Multi-Facet Cab Passing Tsuruhashi' },
-        caption: { zh: '先头车 6 枚多曲度特殊钢化夹胶玻璃组成钻石穹顶，驾驶座视野极度开阔。', en: 'Multi-piece polygonal panoramic canopy shielding the elevated driver and front-row seats.' },
+        title: { zh: '岛风号在鹤桥站附近', en: 'Shimakaze at Tsuruhashi' },
+        caption: { zh: '多面玻璃组成的车头，尾灯亮着红色。', en: 'The faceted glass front with red tail lamps lit.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Kintetsu_50000_series_at_Tsuruhashi_Station_2019-11-17_%2849925908647%29.jpg/1280px-Kintetsu_50000_series_at_Tsuruhashi_Station_2019-11-17_%2849925908647%29.jpg',
-        tag: { zh: '钻石穹顶车头', en: 'Diamond Canopy' },
+        tag: { zh: '鹤桥站', en: 'Tsuruhashi' },
       },
     ],
   },
@@ -3518,10 +3422,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'standard',
         yearsActive: '2009 - 至今 / Present',
         operatorId: 'jr_east',
-        description: {
-          zh: '车顶全红，车头正面为钢琴黑配大面积北极白车体，车身侧面印有红色圆圈与机翼交融的 N\'EX 专属立体字标。',
-          en: 'Bold crimson roofline over high-gloss black nose and immaculate polar white flank with N\'EX insignia.',
-        },
+        description: { zh: '红色车顶、白色车身和黑灰色车头，车头有竖排 N\'EX 字样。图中为 NE018 编组。', en: 'Red roof, white body and dark front with vertical N\'EX lettering. The photo shows set NE018.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Series-E259_NE018.jpg/1280px-Series-E259_NE018.jpg',
         isRetired: false,
         scaleModels: [
@@ -3541,22 +3442,22 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: "E259 经典垂直车头与飞翼 N'EX 红白立体徽标特写", en: "E259 Vertical Nose & Winged N'EX Emblem" },
-        caption: { zh: '刚毅的四方立体机头与极具辨识度的红白撞色，无论何时进站都极为夺目。', en: 'Upright aerodynamic nose showcasing the iconic crimson wing heraldry.' },
+        title: { zh: 'E259 系新涂装在惠比寿', en: 'E259 in Its New Livery at Ebisu' },
+        caption: { zh: '2025 年 12 月拍摄，银灰色车头印有 SERIES E259 字样，没有 N\'EX 标志。', en: 'Taken in December 2025: a silver-grey front with SERIES E259 lettering and no N\'EX mark.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/JR_E259_%E6%88%90%E7%94%B0%E3%82%A8%E3%82%AF%E3%82%B9%E3%83%97%E3%83%AC%E3%82%B9_Narita_Express_%E6%81%B5%E6%AF%94%E5%AF%BF%E9%A7%85_%2820251229%29.jpg/1280px-JR_E259_%E6%88%90%E7%94%B0%E3%82%A8%E3%82%AF%E3%82%B9%E3%83%97%E3%83%AC%E3%82%B9_Narita_Express_%E6%81%B5%E6%AF%94%E5%AF%BF%E9%A7%85_%2820251229%29.jpg',
-        tag: { zh: 'NEX机头特写', en: "N'EX Face" },
+        tag: { zh: '新涂装', en: 'New Livery' },
       },
       {
-        title: { zh: '成田机场特快飞驰穿梭东京市区高架轨道', en: 'E259 Narita Express High-Speed Viaduct Dash' },
-        caption: { zh: '银灰、极光黑与漆红三重对比色，车顶配备低风阻单臂受电弓与高速全自动贯通门。', en: 'High-contrast silver, cosmic black, and crimson palette streaking across Tokyo.' },
+        title: { zh: 'E259 系在津田沼站', en: 'E259 at Tsudanuma' },
+        caption: { zh: '成田特快在总武快速线津田沼站附近的地面线路上。', en: 'A Narita Express on ground-level tracks at Tsudanuma on the Sobu Rapid Line.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/JR_East_E259_Series_Narita-Express.jpg/1280px-JR_East_E259_Series_Narita-Express.jpg',
-        tag: { zh: '高速掠过市区', en: 'Viaduct Run' },
+        tag: { zh: '津田沼站', en: 'Tsudanuma' },
       },
       {
-        title: { zh: '成田机场站出发 12 节重联完整编组全景', en: 'E259 12-Car Coupled Formation at Airport Depot' },
-        caption: { zh: '在东京站将新宿方向与横滨方向两列 6 节编组解挂或重联，全车提供防盗密码行李架。', en: 'Two 6-car trainsets coupled together linking Narita Airport to Tokyo, Shinjuku, and Yokohama.' },
+        title: { zh: 'E259 系行驶在市区', en: 'E259 Running Through the City' },
+        caption: { zh: '旧涂装的 E259 系行驶在楼群旁，来源没有注明地点。', en: 'An E259 in the original livery beside city buildings; the source does not give the location.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/JR_East_E259_Narita-Express_1920x1280.jpg/1280px-JR_East_E259_Narita-Express_1920x1280.jpg',
-        tag: { zh: '12节重联全景', en: '12-Car Formation' },
+        tag: { zh: '市区行驶', en: 'In the City' },
       },
     ],
   },
@@ -3591,10 +3492,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'standard',
         yearsActive: '2002 - 至今 / Present',
         operatorId: 'shanghai_maglev',
-        description: {
-          zh: '洁白流线型车身贯穿水蓝与深蓝色速度条带，车侧喷涂飘逸的“SHANGHAI MAGLEV 上海磁浮”双语字标与飞翼标志，车窗通透平整。',
-          en: 'Immaculate white aerodynamic body accented with turquoise and ocean blue waves, emblazoned with bilingual "SHANGHAI MAGLEV" insignia.',
-        },
+        description: { zh: '白色车身，侧面有青绿色和橙色线条，车头有 SMT 标志。', en: 'White body with teal and orange stripes and the SMT logo on the front.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Shanghai_Maglev_2.jpg/1280px-Shanghai_Maglev_2.jpg',
         isRetired: false,
         scaleModels: [
@@ -3614,28 +3512,28 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '浦东机场站出站 T 形导轨抱轨悬浮姿态特写', en: 'Transrapid EMS Levitation Stance at Pudong Airport' },
-        caption: { zh: '列车裙板电磁铁下包完全咬住水泥轨道梁，无轮轨摩擦，悬浮间隙精确稳定在 10 毫米。', en: 'Clear view of the wrap-around electromagnet skirt gripping the concrete guideway.' },
+        title: { zh: '磁浮列车驶出浦东机场站', en: 'Maglev Train Leaving Pudong Airport' },
+        caption: { zh: '从高处拍摄的整列车，背景是机场航站楼。', en: 'The whole train from above with the airport terminal behind.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/A_maglev_train_coming_out%2C_Pudong_International_Airport%2C_Shanghai.jpg/1280px-A_maglev_train_coming_out%2C_Pudong_International_Airport%2C_Shanghai.jpg',
-        tag: { zh: '抱轨悬浮特写', en: 'EMS Levitation' },
+        tag: { zh: '驶出浦东机场', en: 'Leaving Pudong' },
       },
       {
-        title: { zh: '上海磁浮海天三路区间 430km/h 极速破风侧影', en: 'Shanghai Maglev 430 km/h Flyby Action Profile' },
-        caption: { zh: '犹如一柄银色利刃紧贴地平线飞驰，车厢前端平滑低阻力机鼻在强风阻下依然保持极佳流线型。', en: 'Streaking across the suburban landscape at over 430 km/h like an airplane on ground.' },
+        title: { zh: '磁浮列车行驶在海天三路站附近', en: 'Maglev Train near Haitiansan Road' },
+        caption: { zh: '2023 年 8 月 11 日拍摄的侧面照，前景是公路和灯杆。', en: 'A side view taken on 11 August 2023 with a road and lamp posts in front.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Shanghai_Maglev_Train_near_Haitiansan_Road_Station%2C_Aug_11_2023.jpg/1280px-Shanghai_Maglev_Train_near_Haitiansan_Road_Station%2C_Aug_11_2023.jpg',
-        tag: { zh: '极速飞驰特写', en: 'High Speed Flyby' },
+        tag: { zh: '海天三路站附近', en: 'Near Haitiansan Road' },
       },
       {
-        title: { zh: '龙阳路站台高架停靠波浪形车体与车门细节', en: 'Shanghai Maglev Transrapid Docked at Longyang Road' },
-        caption: { zh: '常导电磁吸力驱动，车厢内配置清晰的实时时速液晶显示屏与开阔观景大窗。', en: 'Electromagnetic levitation train docked at terminal with expansive viewing windows and clean aerodynamic livery.' },
+        title: { zh: '磁浮列车停靠龙阳路站', en: 'Maglev Train at Longyang Road' },
+        caption: { zh: '站内的车头近照，可见 SMT 标志和青绿、橙色线条。', en: 'Close view of the nose in the station with the SMT logo and teal and orange stripes.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/THE_SHANGHAI_TO_PUDONG_AIRPORT_MAGLEV_LINK_SHANGHAI_LONGYANG_STATION_CHINA_OCT_2012_%288154535080%29.jpg/1280px-THE_SHANGHAI_TO_PUDONG_AIRPORT_MAGLEV_LINK_SHANGHAI_LONGYANG_STATION_CHINA_OCT_2012_%288154535080%29.jpg',
-        tag: { zh: '龙阳路终点站', en: 'Terminal Station' },
+        tag: { zh: '龙阳路站', en: 'Longyang Road' },
       },
       {
-        title: { zh: '两列 430km/h 磁浮列车相对掠过破空激波瞬间', en: 'Two Maglev Trains Passing Each Other at 860 km/h Relative Speed' },
-        caption: { zh: '以高达 860km/h 的相对速度在相距仅约 1.5 米的轨道上会车，瞬间掀起狂暴气浪。', en: 'Spectacular passing shot with a combined closing velocity exceeding 860 km/h.' },
+        title: { zh: '磁浮列车在龙阳路站附近', en: 'Maglev Train near Longyang Road' },
+        caption: { zh: '2012 年拍摄，一列磁浮列车在高架导轨上。', en: 'A single maglev train on the elevated guideway in 2012.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Transrapid_Shanghai_2012.jpg/1280px-Transrapid_Shanghai_2012.jpg',
-        tag: { zh: '相对会车激波', en: 'Relative Passing' },
+        tag: { zh: '龙阳路站附近', en: 'Near Longyang Road' },
       },
     ],
   },
@@ -3670,10 +3568,7 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'special',
         yearsActive: '2021 - 至今 / Present',
         operatorId: 'china_railway',
-        description: {
-          zh: '整车流线型外壳由纯净冰白渐变至深邃科技蓝，两侧贯穿锋利金橙色闪电光影线条，机鼻两侧镶嵌仿生鹰眼 LED 大灯，极具视觉冲击力。',
-          en: 'Glacier white seamlessly fading into deep celestial blue with lightning orange accents and razor-sharp falcon eye matrix headlights.',
-        },
+        description: { zh: '银灰色车身，车头两侧有蓝紫色条带。图片是较模糊的视频截图。', en: 'Silver-grey body with blue-violet bands beside the nose. The picture is a soft video still.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/0/0d/%E4%B8%AD%E5%9B%BD%E6%97%B6%E9%80%9F600%E5%85%AC%E9%87%8C%E9%AB%98%E9%80%9F%E7%A3%81%E6%B5%AE%E4%BA%A4%E9%80%9A%E7%B3%BB%E7%BB%9F%E4%B8%8B%E7%BA%BF.jpg',
         isRetired: false,
         scaleModels: [
@@ -3693,16 +3588,16 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '时速600公里仿生鹰隼低风阻超流线机头正面特写', en: 'Falcon Biomorphic Low-Drag Aerodynamic Nose Frontal' },
-        caption: { zh: '3D 空间曲面仿生车头有效克服 600 公里时速下的剧烈空气激波，线条饱满充满力量感。', en: 'Sculpted 3D aerodynamic surfaces designed to pierce through intense air friction at 600 km/h.' },
+        title: { zh: '时速 600 公里磁浮列车在线路上', en: '600 km/h Maglev on the Guideway' },
+        caption: { zh: '从斜前方拍摄的画面，银灰色车头配蓝紫色条带。', en: 'Seen from the front quarter: a silver-grey nose with blue-violet bands.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/0/0d/%E4%B8%AD%E5%9B%BD%E6%97%B6%E9%80%9F600%E5%85%AC%E9%87%8C%E9%AB%98%E9%80%9F%E7%A3%81%E6%B5%AE%E4%BA%A4%E9%80%9A%E7%B3%BB%E7%BB%9F%E4%B8%8B%E7%BA%BF.jpg',
-        tag: { zh: '仿生机头特写', en: 'Falcon Nose' },
+        tag: { zh: '斜前方', en: 'Front Quarter' },
       },
       {
-        title: { zh: '青岛四方下线仪式深蓝锐利车身与超导电磁抱轨侧影', en: 'CRRC 600 km/h Maglev Unveiling at Qingdao Sifang' },
-        caption: { zh: '车体涂装采用极具未来科技感的深蓝与银灰撞色，悬浮导向电磁铁完全融入下部流线裙板。', en: 'Deep metallic cobalt and silver finish integrating electromagnetic guidance skirts seamlessly.' },
+        title: { zh: '时速 600 公里磁浮列车室外画面', en: '600 km/h Maglev Outdoors' },
+        caption: { zh: '列车在室外导轨上，与上一张为同一张图片。该列车采用常导磁浮，不是超导。', en: 'The train on an outdoor guideway; this is the same picture as the previous one. It uses normal-conducting, not superconducting, maglev.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/%E4%B8%AD%E5%9B%BD%E6%97%B6%E9%80%9F600%E5%85%AC%E9%87%8C%E9%AB%98%E9%80%9F%E7%A3%81%E6%B5%AE%E4%BA%A4%E9%80%9A%E7%B3%BB%E7%BB%9F%E4%B8%8B%E7%BA%BF.jpg/1280px-%E4%B8%AD%E5%9B%BD%E6%97%B6%E9%80%9F600%E5%85%AC%E9%87%8C%E9%AB%98%E9%80%9F%E7%A3%81%E6%B5%AE%E4%BA%A4%E9%80%9A%E7%B3%BB%E7%BB%9F%E4%B8%8B%E7%BA%BF.jpg',
-        tag: { zh: '下线仪式全景', en: 'Rollout Ceremony' },
+        tag: { zh: '线路画面', en: 'On the Guideway' },
       },
     ],
   },
@@ -3737,10 +3632,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2017 - 至今 / Present',
         operatorId: 'hainan_airlines',
         isRetired: false,
-        description: {
-          zh: '梦工厂官方正版授权，红黄祥云底纹烘托神龙大侠阿宝经典功夫造型，机身前段印制东方大剧院与传统剪纸艺术。',
-          en: 'Officially licensed DreamWorks livery featuring dragon warrior Po against vibrant Chinese red and gold clouds.',
-        },
+        description: { zh: '黄色机身绘有功夫熊猫阿宝等角色，尾翼为海航红黄标志。图中为曼彻斯特机场的 B-7302。', en: 'Yellow fuselage with Po and other Kung Fu Panda characters and Hainan\'s red-and-yellow tail. The photo shows B-7302 at Manchester.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Hainan_Airlines_%28Kung_Fu_Panda_livery%29%2C_Boeing_787-9%2C_B-7302_%2835853676452%29.jpg/1280px-Hainan_Airlines_%28Kung_Fu_Panda_livery%29%2C_Boeing_787-9%2C_B-7302_%2835853676452%29.jpg',
         scaleModels: [
           {
@@ -3759,22 +3651,22 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '阿宝与师傅机身前段国风祥云功夫彩绘特写', en: 'Po & Master Shifu Forward Fuselage Artwork' },
-        caption: { zh: '机鼻后方阿宝腾空踢腿姿态栩栩如生，深红底色搭配金色祥云，极具东方美学韵味。', en: 'Vivid imagery of Po performing martial arts kicks framed by auspicious crimson and gold clouds.' },
+        title: { zh: 'B-7302 在曼彻斯特机场跑道上', en: 'B-7302 on the Runway at Manchester' },
+        caption: { zh: '整机侧面照，机头抬起、主轮在跑道上，黄色机身绘有功夫熊猫角色。', en: 'Full side view with the nose raised and main wheels on the runway; Kung Fu Panda characters cover the yellow fuselage.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Hainan_Airlines_%28Kung_Fu_Panda_livery%29%2C_Boeing_787-9%2C_B-7302_%2835853676402%29.jpg/1280px-Hainan_Airlines_%28Kung_Fu_Panda_livery%29%2C_Boeing_787-9%2C_B-7302_%2835853676402%29.jpg',
-        tag: { zh: '阿宝彩绘特写', en: 'Panda Po Art' },
+        tag: { zh: '主轮着地', en: 'Main Gear Down' },
       },
       {
-        title: { zh: '上海浦东机场五边低空进近降落翼展侧影 (B-7302)', en: 'B-7302 Final Approach Profile at Shanghai PVG' },
-        caption: { zh: '波音 787-9 碳纤维机翼微微上翘，GEnx-1B 锯齿形短舱与整机功夫熊猫画卷在晨光下十分耀眼。', en: 'Full fuselage side profile descending into Shanghai Pudong with raked wingtips flexed.' },
+        title: { zh: 'B-7302 在上海浦东机场地面', en: 'B-7302 on the Ground at Shanghai Pudong' },
+        caption: { zh: '整机侧面照，飞机在浦东机场地面。', en: 'Full side view on the ground at Shanghai Pudong.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/B-7302_Hainan_Airlines_Boeing_787-9_Dreamliner_PVG_100519_%2847780896162%29.jpg/1280px-B-7302_Hainan_Airlines_Boeing_787-9_Dreamliner_PVG_100519_%2847780896162%29.jpg',
-        tag: { zh: '进近降落', en: 'Final Approach' },
+        tag: { zh: '地面滑行', en: 'Taxiing' },
       },
       {
-        title: { zh: '机身中后段盖世五侠全员集结特写 (B-6998 同系彩绘机)', en: 'Furious Five Mid-Fuselage Kung Fu Assembly' },
-        caption: { zh: '悍娇虎、猴王、快螳螂、俏小龙、灵鹤全员亮相，大曲率复材蒙皮上彩绘精度极高。', en: 'Tigress, Monkey, Mantis, Viper, and Crane assembled on the composite fuselage skin.' },
+        title: { zh: 'B-6998 在拉斯维加斯机场', en: 'B-6998 at Las Vegas' },
+        caption: { zh: '另一架红色底的功夫熊猫彩绘机，机身绘有多只熊猫。拍摄于 2017 年 5 月 26 日。', en: 'A second Kung Fu Panda aircraft with a red fuselage showing several pandas, taken on 26 May 2017.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/B-6998_Hainan_Airlines_2017_Boeing_787-9_Dreamliner_-_cn_62718_-_514_%22Kung_Fu_Panda%22_%2834754193182%29.jpg/1280px-B-6998_Hainan_Airlines_2017_Boeing_787-9_Dreamliner_-_cn_62718_-_514_%22Kung_Fu_Panda%22_%2834754193182%29.jpg',
-        tag: { zh: '盖世五侠彩绘', en: 'Furious Five Art' },
+        tag: { zh: '红色熊猫彩绘', en: 'Red Panda Livery' },
       },
     ],
   },
@@ -3810,10 +3702,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2018 - 至今 / Present',
         operatorId: 'xiamen_air',
         isRetired: false,
-        description: {
-          zh: '机身通体天蓝渐变与纯白，机尾喷涂白鹭标志，机身两侧呈现联合国 17 色可持续发展目标图腾与醒目中英文宣传字样。',
-          en: 'Sky blue gradient fuselage highlighting the UN 17 Sustainable Development Goals color wheel alongside XiamenAirs egret tail logo.',
-        },
+        description: { zh: '蓝白机身印有“联合国可持续发展目标”和 "in support of the UN" 字样，尾翼为白鹭标志。图中为 B-1356。', en: 'Blue-and-white fuselage with Sustainable Development Goals wording and "in support of the UN", and the egret tail logo. The photo shows B-1356.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/XiamenAir_Boeing_787-9_Dreamliner_B-1356_%28United_Nations_special_livery%29_taxiing_at_JFK_Airport.jpg/1280px-XiamenAir_Boeing_787-9_Dreamliner_B-1356_%28United_Nations_special_livery%29_taxiing_at_JFK_Airport.jpg',
         scaleModels: [
           {
@@ -3832,22 +3721,22 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '纽约肯尼迪机场地面滑行实拍 (B-1356)', en: 'B-1356 Taxiing at New York JFK Terminal' },
-        caption: { zh: '执飞中美越洋航线抵达纽约，联合国总部所在地上空迎来代表可持续发展目标的蓝白客机。', en: 'Pristine side view taxiing along New York JFK taxiways with full UN insignia.' },
+        title: { zh: 'B-1356 纽约肯尼迪机场滑行', en: 'B-1356 Taxiing at New York JFK' },
+        caption: { zh: '飞机正滑行准备飞往福州，机身印有 "in support of the UN" 字样。', en: 'Taxiing out for Fuzhou with "in support of the UN" on the fuselage.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/XiamenAir_Boeing_787-9_Dreamliner_B-1356_%28United_Nations_special_livery%29_taxiing_at_JFK_Airport.jpg/1280px-XiamenAir_Boeing_787-9_Dreamliner_B-1356_%28United_Nations_special_livery%29_taxiing_at_JFK_Airport.jpg',
         tag: { zh: '地面滑行', en: 'JFK Taxi' },
       },
       {
-        title: { zh: '伦敦希斯罗机场降落五边与联合国 17 色轮特写', en: 'Final Approach at London Heathrow LHR' },
-        caption: { zh: '机身前段清晰可见五彩斑斓的联合国 SDG 环形色标与白底蓝字涂装。', en: 'Crisp capture landing at London Heathrow showcasing the vibrant UN SDG color ring.' },
+        title: { zh: 'B-1356 伦敦希思罗机场进近', en: 'B-1356 on Approach to London Heathrow' },
+        caption: { zh: '起落架放下，机身可见联合国可持续发展目标文字。', en: 'Gear down, with Sustainable Development Goals wording on the fuselage.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/B-1356_Boeing_787-9_Xiamen_Air_LHR_2.11.21.jpg/1280px-B-1356_Boeing_787-9_Xiamen_Air_LHR_2.11.21.jpg',
         tag: { zh: '进近降落', en: 'LHR Approach' },
       },
       {
-        title: { zh: '墨尔本机场起飞爬升机腹仰角与白鹭尾翼', en: 'Climb Out at Melbourne Airport' },
-        caption: { zh: '南半球艳阳下昂首离地，机尾经典的白鹭天蓝垂尾在天际线中格外明艳。', en: 'Ascending into azure skies above Melbourne with XiamenAir iconic egret emblem.' },
+        title: { zh: 'B-1356 在墨尔本机场', en: 'B-1356 at Melbourne' },
+        caption: { zh: '起落架放下，天空灰暗。来源标注的航班为 MF803。', en: 'Gear down under a grey sky. The source lists the flight as MF803.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Xiamen_Airlines_B-1356_%28United_Dream_Livery%29_Boeing_787-9_Dreamliner_Melbourne_International_Airport_%28MEL_YMML%29_%2852206298734%29.jpg/1280px-Xiamen_Airlines_B-1356_%28United_Dream_Livery%29_Boeing_787-9_Dreamliner_Melbourne_International_Airport_%28MEL_YMML%29_%2852206298734%29.jpg',
-        tag: { zh: '起飞爬升', en: 'Melbourne Climb' },
+        tag: { zh: '低空飞行', en: 'Low Flight' },
       },
     ],
   },
@@ -3883,10 +3772,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2019 - 至今 / Present',
         operatorId: 'juneyao_air',
         isRetired: false,
-        description: {
-          zh: '以暖金色与大红牡丹花卉缠绕机身，代表富贵吉祥与温馨旅途，机身工艺采用复杂的珠光高光油漆多层喷涂。',
-          en: 'Intricate blooming peony florals in champagne gold and crimson pearl finish stretching along the fuselage.',
-        },
+        description: { zh: '白色机身后段绘有蓝、紫、黄、红等色的牡丹，红色尾翼为吉祥航空标志。图中为 B-20DT。', en: 'White fuselage with blue, purple, yellow and red peonies toward the rear and Juneyao\'s red tail. The photo shows B-20DT.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/e/e8/Juneyao_Air_%28%E6%A2%A6%E6%97%85%E7%94%9F%E8%8A%B1_-_Chinese_Peony_Livery%29%2C_B-20DT%2C_Boeing_787-9_Dreamliner.jpg',
         scaleModels: [
           {
@@ -3905,10 +3791,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '机身中段盛放牡丹花瓣与金色飘带高精特写', en: 'Blooming Peony Petals & Golden Ribbon Art' },
-        caption: { zh: '牡丹花瓣从机翼前缘舒展绽放，多重渐变色调与客舱窗格巧妙咬合。', en: 'Dynamic petals unfolding across passenger windows with multi-shade gradient tones.' },
+        title: { zh: 'B-20DT 地面整机侧面', en: 'B-20DT on the Ground' },
+        caption: { zh: '机身后段绘有多色牡丹。', en: 'Multicoloured peonies on the rear fuselage.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/e/e8/Juneyao_Air_%28%E6%A2%A6%E6%97%85%E7%94%9F%E8%8A%B1_-_Chinese_Peony_Livery%29%2C_B-20DT%2C_Boeing_787-9_Dreamliner.jpg',
-        tag: { zh: '牡丹花瓣特写', en: 'Peony Petals' },
+        tag: { zh: '整机侧面', en: 'Side View' },
       },
       {
         title: { zh: '英伦多云天气下五边进近降落中的绚彩牡丹 (B-20DT)', en: 'B-20DT on Final Approach into London Gatwick LGW' },
@@ -3917,10 +3803,10 @@ const RAW_VEHICLES: Vehicle[] = [
         tag: { zh: '进近降落', en: 'Final Approach' },
       },
       {
-        title: { zh: '郑州新郑机场滑行道滑入跑道起飞全景 (2025实拍)', en: 'Taxiway Alignment at Zhengzhou CGO' },
-        caption: { zh: '机头平滑流线弧度与金红相间的牡丹花首，在机务指挥下缓缓驶向起飞线。', en: 'Crisp trackside photography of B-20DT lining up for departure at Zhengzhou CGO.' },
+        title: { zh: 'B-20DT 郑州新郑机场滑行', en: 'B-20DT Taxiing at Zhengzhou' },
+        caption: { zh: '2025 年 5 月 2 日拍摄，机身后段绘有牡丹。', en: 'Taken on 2 May 2025, with peonies on the rear fuselage.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/20250502_Boeing_787-9_of_Juneyao_Airlines_%28B-20DT%29_taxiing_at_CGO.jpg/1280px-20250502_Boeing_787-9_of_Juneyao_Airlines_%28B-20DT%29_taxiing_at_CGO.jpg',
-        tag: { zh: '地面滑行', en: 'Runway Taxi' },
+        tag: { zh: '地面滑行', en: 'Taxiing' },
       },
     ],
   },
@@ -3956,10 +3842,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2010 - 至今 / Present',
         operatorId: 'spring_airlines',
         isRetired: false,
-        description: {
-          zh: '机身通体象牙白，尾翼由深绿、草绿与淡黄三道动感回旋燕形弧线组成，机头以简明汉字书写"春秋航空"。',
-          en: 'Clean ivory white fuselage with dynamic multi-shade green swirl tail fins and minimalist branding.',
-        },
+        description: { zh: '白色机身印有绿色“春秋航空”字样，绿色尾翼上是黄色标志。图中为 B-6708。', en: 'White fuselage with green "Spring Airlines" characters and a yellow logo on the green tail. The photo shows B-6708.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Spring_Airlines_Airbus_A320_B-6708_at_Narita_June_2025.jpg/1280px-Spring_Airlines_Airbus_A320_B-6708_at_Narita_June_2025.jpg',
         scaleModels: [
           {
@@ -3978,20 +3861,20 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '东京成田机场跑道起飞爬升展翼 (B-6708 2025实拍)', en: 'Takeoff Climb at Tokyo Narita NRT' },
-        caption: { zh: '执飞中日国际干线航线，翼尖经典垂直翼梢小翼（Wingtip Fence）在晴空中格外挺拔。', en: 'B-6708 ascending smoothly out of Tokyo Narita on international regional rotation.' },
+        title: { zh: 'B-6708 左侧发动机近景（成田机场）', en: 'B-6708 Left Engine at Narita' },
+        caption: { zh: '飞机停在地面，近处是左侧发动机和“春秋航空”字样。', en: 'Parked, with the left engine and green Chinese titles close to the camera.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Spring_Airlines_Airbus_A320_B-6708_at_Narita_June_2025.jpg/1280px-Spring_Airlines_Airbus_A320_B-6708_at_Narita_June_2025.jpg',
-        tag: { zh: '起飞离场', en: 'Narita Takeoff' },
+        tag: { zh: '地面近景', en: 'Close View' },
       },
       {
-        title: { zh: '上海浦东国际机场停机坪地面标准侧影', en: 'Ramp Tarmac Profile at Shanghai Pudong PVG' },
-        caption: { zh: '春秋航空总部主基地日常周转实拍，两台 CFM56-5B 发动机进气道维护光洁。', en: 'Main base turnaround at Shanghai PVG showing twin CFM56 turbofan engines.' },
+        title: { zh: 'B-6708 停靠上海浦东机场廊桥', en: 'B-6708 at a Gate at Shanghai Pudong' },
+        caption: { zh: '从斜前方拍摄，廊桥已连接，周围是地勤车辆。', en: 'Seen from the front quarter with the jet bridge attached and ground vehicles around.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Spring_Airlines_Airbus_A320_B-6708_at_Shanghai_Pudong_June_2025.jpg/1280px-Spring_Airlines_Airbus_A320_B-6708_at_Shanghai_Pudong_June_2025.jpg',
-        tag: { zh: '停机坪整备', en: 'Pudong Ramp' },
+        tag: { zh: '廊桥停靠', en: 'At the Gate' },
       },
       {
-        title: { zh: '夜间停机坪泛光灯照射下的 B-6645 号客机地面侧影', en: 'B-6645 Under Apron Floodlights at Night' },
-        caption: { zh: '在机场停机坪高杆泛光灯照射下，春秋航空 A320 停靠机位进行夜间过站周转与地勤保障，绿色三瓣燕形尾翼格外醒目。', en: 'Spring Airlines A320 B-6645 resting on the ramp under warm yellow floodlights during nighttime turnaround operation.' },
+        title: { zh: 'B-6645 夜间停在上海虹桥机场', en: 'B-6645 at Shanghai Hongqiao at Night' },
+        caption: { zh: '泛光灯下的侧面照，机身印有 China-sss.com 字样，尾翼为黄色标志。', en: 'Side view under floodlights with China-sss.com titles and a yellow tail logo.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/0/0d/B-6645_Airbus_A320_Spring_Airlines_%2812157209443%29.jpg',
         tag: { zh: '夜间机坪', en: 'Night Apron' },
       },
@@ -4024,15 +3907,12 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: '9air-rainbow-dots',
-        name: { zh: '九元航空经典彩虹九色圆点涂装 (B-1472)', en: '9 Air Rainbow Nine Dots Livery (B-1472)' },
+        name: { zh: '九元航空彩色圆点涂装 (B-1472)', en: '9 Air Colourful Dots Livery (B-1472)' },
         type: 'standard',
         yearsActive: '2014 - 至今 / Present',
         operatorId: 'air_nine',
         isRetired: false,
-        description: {
-          zh: '白底机身上印有红、橙、黄、绿、青、蓝、紫、粉等 9 颗巨大透明质感波点彩球，机翼配置醒目的混合式融合双弯小翼（Split Scimitar Winglet）。',
-          en: 'Nine overlapping vibrant colorful dots dancing along the fuselage with modern Split Scimitar winglets.',
-        },
+        description: { zh: '白色机身上有大小不一的彩色圆点，图中 B-1472 为绿色尾翼，正从郑州机场起飞。', en: 'White fuselage with coloured dots of different sizes. The photo shows B-1472, with a green tail, taking off from Zhengzhou.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/20241013_Boeing_737-86X%28WL%29_of_9_Air_%28B-1472%29_at_CGO.jpg/1280px-20241013_Boeing_737-86X%28WL%29_of_9_Air_%28B-1472%29_at_CGO.jpg',
         scaleModels: [
           {
@@ -4051,22 +3931,22 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '郑州新郑机场机坪停靠九元多彩波点侧影 (B-1472)', en: '9 Air B-1472 Polka Dot Profile at CGO' },
-        caption: { zh: '阳光照耀下，红粉橙蓝等九色波点如同跳动的音符，机身中段醒目印有汉字“九元航空”。', en: 'Dynamic colorful polka dot sequence adorning the rear fuselage at Zhengzhou Airport.' },
+        title: { zh: 'B-1472 郑州新郑机场起飞', en: 'B-1472 Taking Off from Zhengzhou' },
+        caption: { zh: '绿色尾翼的 B-1472 离地起飞，机身有彩色圆点。', en: 'B-1472 with its green tail lifting off, with coloured dots along the fuselage.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/20241013_Boeing_737-86X%28WL%29_of_9_Air_%28B-1472%29_at_CGO.jpg/1280px-20241013_Boeing_737-86X%28WL%29_of_9_Air_%28B-1472%29_at_CGO.jpg',
-        tag: { zh: '彩虹波点特写', en: 'Polka Dots Art' },
+        tag: { zh: '起飞', en: 'Takeoff' },
       },
       {
-        title: { zh: 'B-221M 侧面滑行与双弯刀分叉小翼特写', en: 'Split Scimitar Winglets & Taxiing Lineup' },
-        caption: { zh: '波音 737 新一代 Split Scimitar 小翼不仅大幅削减诱导阻力，双叉外形科技感十足。', en: 'Advanced Split Scimitar winglet cutting drag while enhancing the playful modern profile.' },
+        title: { zh: 'B-221M 郑州新郑机场滑行', en: 'B-221M Taxiing at Zhengzhou' },
+        caption: { zh: '粉红色尾翼，机身有彩色圆点，翼梢为上翘小翼。', en: 'A pink tail, coloured dots and upturned winglets.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/20240427_Boeing_737-86N%28WL%29_of_9_Air_%28B-221M%29_at_CGO.jpg/1280px-20240427_Boeing_737-86N%28WL%29_of_9_Air_%28B-221M%29_at_CGO.jpg',
-        tag: { zh: '双弯刀小翼', en: 'Split Scimitar' },
+        tag: { zh: '滑行', en: 'Taxiing' },
       },
       {
-        title: { zh: '广州白云国际机场主基地大本营机尾波点群', en: 'Main Hub Turnaround at Guangzhou CAN' },
-        caption: { zh: '九元航空在华南枢纽广州白云机场主运营基地，机尾橙白高辨识度垂直尾翼格外惹眼。', en: 'Guangzhou Baiyun main base flight preparations with distinct orange-accented tail markings.' },
+        title: { zh: '九元航空 737-800 在广州白云机场', en: '9 Air 737-800 at Guangzhou Baiyun' },
+        caption: { zh: '深蓝色尾翼，背景是机场塔台。', en: 'A dark-blue tail with the control tower behind.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/1/19/9_Air_Boeing_737-800_at_Guangzhou_Baiyun.jpg',
-        tag: { zh: '停机坪整备', en: 'Guangzhou Ramp' },
+        tag: { zh: '广州白云机场', en: 'Guangzhou' },
       },
     ],
   },
@@ -4097,15 +3977,12 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: 'china-express-orange',
-        name: { zh: '华夏航空鸽舞祥云红橙标准涂装 (B-3363)', en: 'China Express Dove Dance Red & Orange Livery (B-3363)' },
+        name: { zh: '华夏航空蓝白标准涂装 (B-3363)', en: 'China Express Blue & White Livery (B-3363)' },
         type: 'standard',
         yearsActive: '2012 - 至今 / Present',
         operatorId: 'china_express',
         isRetired: false,
-        description: {
-          zh: '白底机身上贯穿红橙相间的动感线条，垂直尾翼印有金色飞鸽图腾，修长身形被航空迷亲切称为“空中灵动铅笔”。',
-          en: 'Red and orange dynamic wave ribbons along the sleek pencil-thin fuselage with golden dove heraldry.',
-        },
+        description: { zh: '白色机身配蓝色尾翼，机身前部和尾翼上有飞鸟图案。图中为 B-3363。', en: 'White fuselage with a blue tail and bird motifs on the tail and forward fuselage. The photo shows B-3363.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/China_Express_CRJ-900_B-3363_at_HET_%2826180715120%29.jpg/1280px-China_Express_CRJ-900_B-3363_at_HET_%2826180715120%29.jpg',
         scaleModels: [
           {
@@ -4124,22 +4001,22 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '呼和浩特白塔机场停机坪修长铅笔身姿 (B-3363)', en: 'B-3363 Tarmac Turnaround at Hohhot HET' },
-        caption: { zh: '华夏航空立足内蒙古呼和浩特支线基地，纤细优雅的 CRJ-900 机身在北国艳阳下格外挺拔。', en: 'China Express CRJ-900 at Hohhot regional base, exhibiting its slender aerodynamic fuselage.' },
+        title: { zh: 'B-3363 在呼和浩特机场地面', en: 'B-3363 on the Ground at Hohhot' },
+        caption: { zh: '隔着树木和围墙拍摄的地面照片，蓝色尾翼。', en: 'Photographed across trees and a wall; the tail is blue.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/China_Express_CRJ-900_B-3363_at_HET_%2826180715120%29.jpg/1280px-China_Express_CRJ-900_B-3363_at_HET_%2826180715120%29.jpg',
-        tag: { zh: '呼和浩特整备', en: 'Hohhot Tarmac' },
+        tag: { zh: '滑行道', en: 'On the Taxiway' },
       },
       {
-        title: { zh: '重庆江北国际机场基地地面滑行正侧面 (B-3360)', en: 'B-3360 Full Side Profile at Chongqing CKG' },
-        caption: { zh: '重庆大本营枢纽实拍，尾部高耸的 T 型水平安定面与后置通用电气航发清晰可见。', en: 'Chongqing home hub departure highlighting the high T-tail and rear fuselage engine cowlings.' },
+        title: { zh: 'B-3360 重庆江北机场跑道上方', en: 'B-3360 at the Runway at Chongqing' },
+        caption: { zh: '机头抬起，主轮贴近跑道，尾翼为蓝色。', en: 'Nose up with the main wheels close to the runway; the tail is blue.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/B-3360_-_China_Express_Airlines_-_CRJ-900_-_CKG_%2810021627085%29.jpg/1280px-B-3360_-_China_Express_Airlines_-_CRJ-900_-_CKG_%2810021627085%29.jpg',
-        tag: { zh: '地面滑行', en: 'Chongqing Hub' },
+        tag: { zh: '抬头姿态', en: 'Nose Up' },
       },
       {
-        title: { zh: '支线机头驾驶舱小窗与前起落架近景特写 (B-3362)', en: 'Cockpit Glazing & Nose Gear Detail' },
-        caption: { zh: 'CRJ 家族经典的尖削机鼻轮廓，低阻力进气设计适应多高原短跑道起降。', en: 'Sharp pointed nose cone engineered for fast climb and rugged regional operations.' },
+        title: { zh: 'B-3362 在重庆江北机场', en: 'B-3362 at Chongqing' },
+        caption: { zh: '雾霾中拍摄的整机侧面远景。', en: 'A distant full side view in haze.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/B-3362_Canadair_CRJ.900_China_Express_Airlines_%2812189149613%29.jpg/1280px-B-3362_Canadair_CRJ.900_China_Express_Airlines_%2812189149613%29.jpg',
-        tag: { zh: '机鼻进气特写', en: 'Nose Profile' },
+        tag: { zh: '雾中远景', en: 'In the Haze' },
       },
     ],
   },
@@ -4176,10 +4053,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2005 - 2016',
         operatorId: 'china_eastern',
         isRetired: true,
-        description: {
-          zh: '东航历史悠久的红黑双色腰线与红太阳燕子航徽，机身极其纤细小巧，客舱 1+2 布局左侧单座备受独自差旅乘客喜爱。',
-          en: 'Classic retro red and black cheatline with China Eastern traditional swallow logo on the agile 50-seater.',
-        },
+        description: { zh: '白色机身配红、蓝等色腰线，机头为红色，尾翼为东航旧版燕子标志。图中为 B-3051。', en: 'White fuselage with red and blue cheatlines, a red nose and China Eastern\'s former swallow logo. The photo shows B-3051.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/China_Eastern_Embraer_ERJ-145LI%28B-3051%29_%285740224948%29.jpg/1280px-China_Eastern_Embraer_ERJ-145LI%28B-3051%29_%285740224948%29.jpg',
         scaleModels: [
           {
@@ -4198,16 +4072,16 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: 'B-3051 经典红黑腰线停机坪侧影特写', en: 'B-3051 Classic Cheatline Ramp Profile' },
-        caption: { zh: '哈尔滨安博威下线的国产组装 ERJ-145LI，机鼻小巧玲珑，线条如同一支敏捷的银白飞燕。', en: 'Harbin-assembled ERJ-145LI in pristine livery showing its agile narrow cabin profile.' },
+        title: { zh: 'B-3051 在上海浦东机场', en: 'B-3051 at Shanghai Pudong' },
+        caption: { zh: '从斜前方拍摄，机头为红色，机身有红蓝腰线。', en: 'Seen from the front quarter with a red nose and red and blue cheatlines.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/China_Eastern_Embraer_ERJ-145LI%28B-3051%29_%285740224948%29.jpg/1280px-China_Eastern_Embraer_ERJ-145LI%28B-3051%29_%285740224948%29.jpg',
-        tag: { zh: '经典红黑腰带', en: 'Classic Cheatline' },
+        tag: { zh: '地面停放', en: 'On the Ground' },
       },
       {
-        title: { zh: 'B-3050 昂首拔地而起大角度起飞爬升特写', en: 'B-3050 Steep Takeoff Climb into Sky' },
-        caption: { zh: '东航云南公司 ERJ-145 支线喷气客机起飞后大角度仰角穿云爬升，机尾两台罗尔斯·罗伊斯 AE 3007 涡扇引擎动力强劲。', en: 'China Eastern ERJ-145 B-3050 rocketing skyward at a high climb angle with twin rear-mounted Rolls-Royce AE 3007 engines.' },
+        title: { zh: 'B-3050 上海虹桥机场爬升', en: 'B-3050 Climbing at Shanghai Hongqiao' },
+        caption: { zh: '起落架已收起，机头上仰。', en: 'Landing gear retracted and nose raised.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/4/47/B-3050_Embraer_ERJ.145_China_Eastern_%2812157018793%29.jpg',
-        tag: { zh: '起飞爬升', en: 'Takeoff Climb' },
+        tag: { zh: '起飞爬升', en: 'Climbing' },
       },
       {
         title: { zh: 'B-3053 在联络滑行道平稳滑行侧视姿态', en: 'B-3053 Taxiing on Taxiway Lineup' },
@@ -4249,10 +4123,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2020 - 2022',
         operatorId: 'jal',
         isRetired: false,
-        description: {
-          zh: '左右两侧机身图案不同，左侧为施展魔法指挥水流的魔法师米奇，右侧为米奇微笑着触摸闪耀星光，充满童真与梦幻。',
-          en: 'Asymmetrical design: Sorcerer Mickey commanding the waters on port side, and Mickey touching sparkling stars on starboard.',
-        },
+        description: { zh: '机身两侧绘有《幻想曲》80 周年主题的魔法师米奇。图中为 JA622J 左侧。', en: 'Sorcerer Mickey artwork for the 80th anniversary of Fantasia on both sides. The photo shows the left side of JA622J.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Japan_Airlines_JA622J_Boeing_767-346ER_Dream_Express_Fantasia_80_%28Port_side%29.jpg/1280px-Japan_Airlines_JA622J_Boeing_767-346ER_Dream_Express_Fantasia_80_%28Port_side%29.jpg',
         scaleModels: [
           {
@@ -4270,37 +4141,34 @@ const RAW_VEHICLES: Vehicle[] = [
       },
       {
         id: 'jal-doraemon',
-        name: { zh: '日航波音 767 哆啦A梦中日航线纪念彩绘 (JA622J 同机前身)', en: 'JAL Doraemon Jet China-Japan Route (JA622J Former Livery)' },
+        name: { zh: '日航波音 767 哆啦A梦电影彩绘 (JA622J)', en: 'JAL Doraemon Jet, 2017 Film Livery (JA622J)' },
         type: 'special',
         yearsActive: '2016 - 2017',
         operatorId: 'jal',
         isRetired: true,
-        description: {
-          zh: '为执飞羽田至北京、上海航线特别打造，机尾喷涂巨大的蓝色哆啦A梦挥手致意，前门贴有竹蜻蜓与任意门。',
-          en: 'Special Doraemon Jet operating Tokyo-Beijing/Shanghai routes with bamboo-copter and magic door motifs.',
-        },
+        description: { zh: '机身后段绘有哆啦A梦图案，为 2017 年哆啦A梦电影宣传彩绘，尾翼仍为红色鹤丸。', en: 'Doraemon on the rear fuselage, promoting the 2017 Doraemon film; the tail keeps the red crane.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/JA622JJalDoraemonJet.jpg/1280px-JA622JJalDoraemonJet.jpg',
         scaleModels: [],
       },
     ],
     detailPhotos: [
       {
-        title: { zh: '左侧机身巨幅“魔法师学徒米奇”手绘特写 (Port Side)', en: 'Sorcerer Mickey Artwork on Port Side' },
-        caption: { zh: '米奇头戴星月蓝帽、身披红色长袍施展魔法的经典形象横跨多扇舷窗，充满童话魅力。', en: 'Iconic Sorcerer Mickey in blue pointed hat and red robe casting magic across the windows.' },
+        title: { zh: 'JA622J 左侧整机', en: 'JA622J Left Side' },
+        caption: { zh: '飞机在滑行道上，机身绘有魔法师米奇和 FANTASIA 字样。', en: 'On the taxiway with Sorcerer Mickey and FANTASIA lettering.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Japan_Airlines_JA622J_Boeing_767-346ER_Dream_Express_Fantasia_80_%28Port_side%29.jpg/1280px-Japan_Airlines_JA622J_Boeing_767-346ER_Dream_Express_Fantasia_80_%28Port_side%29.jpg',
-        tag: { zh: '魔法米奇左侧', en: 'Mickey Port Side' },
+        tag: { zh: '左侧整机', en: 'Left Side' },
       },
       {
-        title: { zh: '右侧机身米奇触摸金色魔法星光特写 (Starboard Side)', en: 'Starboard Mickey Touching Golden Stardust' },
-        caption: { zh: '右侧机身构图不同，呈现米奇沉浸在梦幻星尘中的温馨神态，配有 JAL 经典鹤丸垂尾。', en: 'Starboard view with Mickey touching stardust against classic Tsurumaru red crane fin.' },
+        title: { zh: 'JA622J 右侧整机', en: 'JA622J Right Side' },
+        caption: { zh: '飞机在滑行道上，右侧同样绘有魔法师米奇和 FANTASIA 字样。', en: 'On the taxiway; the right side also shows Sorcerer Mickey and FANTASIA lettering.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Japan_Airlines_JA622J_Boeing_767-346ER_Dream_Express_Fantasia_80_%28Starboard%29.jpg/1280px-Japan_Airlines_JA622J_Boeing_767-346ER_Dream_Express_Fantasia_80_%28Starboard%29.jpg',
-        tag: { zh: '魔法星尘右侧', en: 'Starboard Magic' },
+        tag: { zh: '右侧整机', en: 'Right Side' },
       },
       {
-        title: { zh: 'JA622J 前身哆啦A梦中日友好彩绘机全貌', en: 'JA622J Doraemon Jet Former Livery Profile' },
-        caption: { zh: '同一架 767 先后承担哆啦A梦与迪士尼梦幻快车两代传奇彩绘使命，是日本航空著名彩绘功勋机。', en: 'The same airframe JA622J previously operated as the Doraemon Jet on Tokyo-China routes.' },
+        title: { zh: 'JA622J 哆啦A梦彩绘时期', en: 'JA622J as the Doraemon Jet' },
+        caption: { zh: '飞行中的侧面照，机身后段绘有哆啦A梦，为 2017 年电影宣传彩绘。', en: 'Side view in flight with Doraemon on the rear fuselage, promoting the 2017 film.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/JA622JJalDoraemonJet.jpg/1280px-JA622JJalDoraemonJet.jpg',
-        tag: { zh: '哆啦A梦机身', en: 'Doraemon Jet' },
+        tag: { zh: '哆啦A梦彩绘', en: 'Doraemon Jet' },
       },
     ],
   },
@@ -4336,10 +4204,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2023 - 至今 / Present',
         operatorId: 'tobu_railway',
         isRetired: false,
-        description: {
-          zh: '车身通体涂覆如高贵瓷器般的"胡粉白"，车窗采用日光传统工艺"鹿沼组子"六角几何交错格栅，先头车带有贯通式立体 X 字母LED大灯。',
-          en: 'Porcelain white finish inspired by Toshogu shrine with Kanuma Kumiko lattice windows and dynamic X-shaped LED headlamps.',
-        },
+        description: { zh: '白色车身，先头车侧窗有交错的几何窗框，灯具位于前窗下方。图中为 N101 编组。', en: 'White body with crossing geometric window frames on the end cars; the lamps sit below the windscreen. The photo shows set N101.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Tobu_Series-N100-N101.jpg/1280px-Tobu_Series-N100-N101.jpg',
         scaleModels: [
           {
@@ -4358,22 +4223,22 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: 'N101 编组白瓷车身在日光山麓森林前优雅掠过', en: 'Series N100 Gliding Past Nikko Foothills' },
-        caption: { zh: '如同行走在铁道上的艺术工艺品，白瓷漆面在阳光下温润如玉，先头流线造型极具现代感。', en: 'Gleaming porcelain white body cutting through scenic mountain scenery on the Tobu Nikko Line.' },
+        title: { zh: 'N101 编组行驶在东武日光线', en: 'Set N101 on the Tobu Nikko Line' },
+        caption: { zh: '从斜前方拍摄，列车正在板荷站与北鹿沼站之间行驶。', en: 'Seen from the front quarter between Itaga and Kita-Kanuma.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Tobu_Series-N100-N101.jpg/1280px-Tobu_Series-N100-N101.jpg',
-        tag: { zh: '白瓷车身全貌', en: 'Porcelain White' },
+        tag: { zh: '行驶照', en: 'Running' },
       },
       {
-        title: { zh: '鹿沼组子六角几何镂空格栅车窗特写 (N101F)', en: 'Kanuma Kumiko Hexagonal Lattice Windows' },
-        caption: { zh: '将日光地区传承数百年的传统木工“组子”几何图案转化为现代化铝合金车窗结构，光影交错美轮美奂。', en: 'Kanuma Kumiko geometric lattice transforming natural daylight into intricate shadows.' },
+        title: { zh: 'N101 编组 4 号车侧面', en: 'Car 4 of Set N101' },
+        caption: { zh: '东武日光站的 4 号车，侧面是普通连续车窗。', en: 'Car 4 at Tobu-Nikko with an ordinary band of windows.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Tobu_N100_series_N101-3_T%C5%8Dbu-Nikk%C5%8D_Station_20230812.jpg/1280px-Tobu_N100_series_N101-3_T%C5%8Dbu-Nikk%C5%8D_Station_20230812.jpg',
-        tag: { zh: '鹿沼组子车窗', en: 'Kumiko Windows' },
+        tag: { zh: '4号车侧面', en: 'Car 4' },
       },
       {
-        title: { zh: '东武日光站站台待发前脸 X 型 LED 大灯与驾驶舱套房', en: 'Frontal X-Shaped Matrix LED Headlights' },
-        caption: { zh: '先头车独特的 X 字母前照大灯与全景风挡，车内即为坐拥 180 度正前方震撼景观的驾驶舱套房。', en: 'Distinctive X-shaped LED front styling granting Cockpit Suite passengers uninterrupted track views.' },
+        title: { zh: 'N101 编组停在东武日光站', en: 'Set N101 at Tobu-Nikko' },
+        caption: { zh: '从斜前方拍摄，可见先头车的交错窗框和前窗下方的灯。', en: 'Seen from the front quarter, showing the crossing window frames and the lamps below the windscreen.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Tobu_N100_series_N101F_T%C5%8Dbu-Nikk%C5%8D_Station_20230812.jpg/1280px-Tobu_N100_series_N101F_T%C5%8Dbu-Nikk%C5%8D_Station_20230812.jpg',
-        tag: { zh: 'X型车头前脸', en: 'X Headlight Cab' },
+        tag: { zh: '站台停靠', en: 'At the Platform' },
       },
     ],
   },
@@ -4431,22 +4296,22 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '“铁人28号”重甲骑士机头正面极具压迫感特写', en: 'Armored Knight Frontal Cab Profile' },
-        caption: { zh: '仿佛佩戴中世纪重型头盔的机甲车鼻，前伸的尖锐下巴导流板与深海蓝光泽让人过目难忘。', en: 'Aero cowl styled like a samurai knight helmet with protruding lower spoiler.' },
+        title: { zh: '50701 与 50501 先头车侧面', en: 'Side Views of Cab Cars 50701 and 50501' },
+        caption: { zh: '线扫描相机拍摄的两节先头车侧面，可见椭圆形车窗。', en: 'Line-scan side views of two cab cars showing the oval windows.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Nankai_50000_series_Rapit_cab_cars_Imamiyaebisu_Station_Osaka_line_scan_dllu.jpg/1280px-Nankai_50000_series_Rapit_cab_cars_Imamiyaebisu_Station_Osaka_line_scan_dllu.jpg',
-        tag: { zh: '重甲机头正面', en: 'Armored Nose' },
+        tag: { zh: '先头车侧面', en: 'Cab Car Side Views' },
       },
       {
-        title: { zh: '大阪难波站终点站台待发标准侧影与椭圆形飞机舷窗', en: 'Namba Terminal Profile & Oval Airplane Windows' },
-        caption: { zh: '整列车厢全部采用大型椭圆形航空级客舱窗格，配合拱形车顶，宛如在轨道上飞行的潜艇客机。', en: 'Continuous oval windows evoking aeronautical passenger cabins at Osaka Namba terminal.' },
+        title: { zh: 'Rapi:t 停靠难波站', en: 'Rapi:t at Namba' },
+        caption: { zh: '从站台尽头拍摄，可见车头和候车的旅客。', en: 'Seen from the end of the platform with the nose and waiting passengers.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Nankai_50000_series_Rapit_at_Namba_Station_2017-03-26.jpg/1280px-Nankai_50000_series_Rapit_at_Namba_Station_2017-03-26.jpg',
-        tag: { zh: '椭圆舷窗侧影', en: 'Oval Windows' },
+        tag: { zh: '难波站站台', en: 'Namba Station' },
       },
       {
-        title: { zh: '今宫戎站飞驰通过超低风阻流线车体', en: 'High-Speed Pass at Imamiyaebisu' },
-        caption: { zh: '深海蓝车身在大阪市区高架上呼啸而过，以 120km/h 极速在 29 分钟内直通关西机场。', en: 'Deep blue express speeding across Osaka elevated viaducts en route to Kansai International Airport.' },
+        title: { zh: '50703 与 50203 号车侧面', en: 'Side View of Cars 50703 and 50203' },
+        caption: { zh: '列车经过今宫戎站时用线扫描相机拍摄。', en: 'Captured with a line-scan camera as the train passed Imamiyaebisu.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Nankai_50000_series_Rapit_cars_50703_50203_Imamiyaebisu_Station_Osaka_line_scan_dllu.jpg/1280px-Nankai_50000_series_Rapit_cars_50703_50203_Imamiyaebisu_Station_Osaka_line_scan_dllu.jpg',
-        tag: { zh: '极速破风飞驰', en: 'Flyby Action' },
+        tag: { zh: '侧面扫描图', en: 'Side Scan' },
       },
     ],
   },
@@ -4504,10 +4369,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '北京首都机场 36L 跑道起飞仰角特写 (HU7382)', en: 'B-32MU Takeoff Rotation from Runway 36L at Beijing Capital' },
-        caption: { zh: '海南航空 A330-900 (B-32MU) 执飞北京至海口航班，从 36L 跑道滑跑抬头仰起离地，展现出巨大的机翼升力面积与后掠小翼。', en: 'B-32MU rotating and climbing out from runway 36L on flight HU7382 to Haikou, showing its huge wingspan and Trent 7000 thrust.' },
+        title: { zh: 'B-32MU 从北京首都机场起飞', en: 'B-32MU Climbing from Beijing Capital' },
+        caption: { zh: '执飞 HU7382 前往海口，从 36L 跑道起飞后爬升，起落架正在收起。', en: 'Flight HU7382 to Haikou climbing from runway 36L with the gear retracting.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/B-32MU%40PEK_%2820251118081016%29.jpg/1280px-B-32MU%40PEK_%2820251118081016%29.jpg',
-        tag: { zh: '起飞离地', en: 'Takeoff Rotation' },
+        tag: { zh: '起飞爬升', en: 'Climbing' },
       },
       {
         title: { zh: '夕阳金色光芒中掠过机场建筑低空进近 (HU7281)', en: 'B-32MU Low Final Approach in Golden Sunset Glow' },
@@ -4522,10 +4387,10 @@ const RAW_VEHICLES: Vehicle[] = [
         tag: { zh: '仰爬侧影', en: 'Climbout Profile' },
       },
       {
-        title: { zh: '北京首都机场跑道平稳滑跑中的海航 A330neo 全景', en: 'B-32MU Taxiing on Runway at Beijing Capital' },
-        caption: { zh: '身披大红大黄大鹏金翅鸟祥云彩绘的 A330neo 宽体客机在首都机场跑道与联络道平稳滑行，超大展弦比复合材料弯刀翼梢小翼格外舒展。', en: 'Full runway perspective of B-32MU taxiing smoothly across PEK tarmac with sweeping curved wingtips.' },
+        title: { zh: 'B-32MU 北京首都机场地面侧影', en: 'B-32MU on the Ground at Beijing Capital' },
+        caption: { zh: '执飞 HU7382，位于 36R 跑道附近。', en: 'Flight HU7382 near runway 36R.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/4/4c/B-32MU%40PEK_%2820251209081403%29.jpg',
-        tag: { zh: '地面滑跑', en: 'Runway Taxi' },
+        tag: { zh: '地面滑行', en: 'Taxiing' },
       },
     ],
   },
@@ -4561,10 +4426,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2024 - 至今 / Present',
         operatorId: 'delta_air_lines',
         isRetired: false,
-        description: {
-          zh: '红白蓝动感几何箭头自机头贯穿至垂尾，搭配经典的达美红色三角小翼与 TEAM USA 奥运标志。',
-          en: 'Red, white, and blue aerodynamic geometric vectors extending across the fuselage with Team USA emblem.',
-        },
+        description: { zh: '白色机身印有 TEAM USA 字样，后段为红蓝斜向条纹，尾翼为达美红蓝标志。图中为 N521DN。', en: 'White fuselage with TEAM USA titles, red and blue diagonal stripes toward the rear and Delta\'s red-and-blue tail. The photo shows N521DN.' },
         photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Delta_Airlines_-_Airbus_A350-900_%28Team_USA_Livery%29_N521DN_%2855196187276%29.jpg/1280px-Delta_Airlines_-_Airbus_A350-900_%28Team_USA_Livery%29_N521DN_%2855196187276%29.jpg',
         scaleModels: [
           {
@@ -4589,10 +4451,10 @@ const RAW_VEHICLES: Vehicle[] = [
         tag: { zh: '滑行出港', en: 'Taxiing' },
       },
       {
-        title: { zh: '空客图卢兹工厂交付前首飞仰角爬升特写 (F-WZGU)', en: 'N521DN Maiden Flight Climbout at Airbus Toulouse' },
-        caption: { zh: '飞机在法国图卢兹空客工厂完成喷漆装配后进行交付试飞，双发罗罗遄达 XWB 发动机咆哮仰角爬升。', en: 'Airbus factory flight test at Toulouse with Trent XWB engines powering steep climbout.' },
+        title: { zh: 'F-WZGU 在图卢兹地面', en: 'F-WZGU on the Ground at Toulouse' },
+        caption: { zh: '2024 年 4 月 16 日拍摄，机身为 TEAM USA 彩绘，使用临时注册号 F-WZGU。', en: 'Taken on 16 April 2024 in the TEAM USA livery, with temporary registration F-WZGU.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/F-WZGU_%2853728085285%29.jpg/1280px-F-WZGU_%2853728085285%29.jpg',
-        tag: { zh: '试飞爬升', en: 'Flight Test' },
+        tag: { zh: '图卢兹地面', en: 'Toulouse' },
       },
     ],
   },
@@ -4628,10 +4490,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2019 - 2022',
         operatorId: 'united_airlines',
         isRetired: false,
-        description: {
-          zh: '全球独一无二的双面星战彩绘，一侧幽蓝光剑抵抗军，一侧赤红光剑第一秩序，配星战专属主题客舱头片。',
-          en: 'Split-themed livery with Resistance blue lightsaber on port side and First Order red lightsaber on starboard side.',
-        },
+        description: { zh: '黑色星空机身，印有 UNITED 和 STAR WARS 字样。图中可见的一侧为红色字样和红色光剑。', en: 'Black starfield fuselage with UNITED and STAR WARS titles. The side in the photo has red titles and a red lightsaber.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/b/b0/Star_Wars_Livery_%2849626219723%29.jpg',
         scaleModels: [
           {
@@ -4650,10 +4509,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '旧金山国际机场 SFO 停机坪光剑星空侧影特写', en: 'N36272 Star Wars Tarmac Profile at San Francisco SFO' },
-        caption: { zh: '黑色星空机身停靠旧金山机场停机坪，垂尾直插云霄的蓝色激光剑与 X 翼战机编队涂装震撼夺目。', en: 'Parked on the ramp at SFO showing the black starfield livery, blue lightsaber fin, and X-wing fighter graphics.' },
+        title: { zh: 'N36272 在旧金山机场停机位', en: 'N36272 at a Gate at San Francisco' },
+        caption: { zh: '黑色星空机身，红色 UNITED 字样和红色光剑图案，周围是地勤车辆。', en: 'Black starfield fuselage with red UNITED titles and a red lightsaber, surrounded by ground vehicles.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/b/b0/Star_Wars_Livery_%2849626219723%29.jpg',
-        tag: { zh: '机坪全貌', en: 'Ramp Stand' },
+        tag: { zh: '停机坪', en: 'At the Gate' },
       },
     ],
   },
@@ -4711,10 +4570,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '伦敦希思罗机场 LHR 滑行出港镜面反射特写', en: 'N786AN Mirror-Finish Taxiing at London Heathrow' },
-        caption: { zh: '波音 777-200ER 巨大的机身在滑行道上反射着天空与地面倒影，尽显纯金属航空器的工业质感。', en: 'Reflecting the sky and taxiway markings under natural daylight, showcasing authentic bare metal sheen.' },
+        title: { zh: 'N786AN 进近', en: 'N786AN on Approach' },
+        caption: { zh: '飞行中的侧面照，起落架放下，抛光金属机身。来源没有注明地点。', en: 'Side view in flight with gear down and polished-metal fuselage; the source does not give the location.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/e/e4/N786AN_Boeing_777_American_%287496790382%29.jpg',
-        tag: { zh: '滑行出港', en: 'Taxiing' },
+        tag: { zh: '进近降落', en: 'On Approach' },
       },
     ],
   },
@@ -4772,10 +4631,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '达拉斯爱田机场起飞爬升仰角特写 (N8660A)', en: 'N8660A Takeoff Climbout from Dallas Love Field' },
-        caption: { zh: '西南航空大本营达拉斯爱田机场，Lone Star One 咆哮仰起机头爬升，蓝白红三色在阳光下极具饱和度。', en: 'Climbing out from Dallas Love Field showing the full beauty of the Texas Lone Star flag in bright sunlight.' },
+        title: { zh: 'N8660A 在奥兰多机场地面', en: 'N8660A on the Ground at Orlando' },
+        caption: { zh: '2024 年 3 月 2 日拍摄的整机侧面照，机身为得州州旗图案。', en: 'Full side view taken on 2 March 2024 in the Texas flag livery.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/c/cf/Boeing_737-8H4%28WL%29_%27Lone_Star_One%27_%28N8660A%2C_msn_36654%2C_ln_5273%29_%283-2-2024%29.jpg',
-        tag: { zh: '起飞爬升', en: 'Takeoff Climb' },
+        tag: { zh: '地面滑行', en: 'On the Ground' },
       },
     ],
   },
@@ -4811,10 +4670,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2024 - 至今 / Present',
         operatorId: 'amtrak',
         isRetired: false,
-        description: {
-          zh: '车头锋利劈风线采用深海蓝底色，车侧点缀动感红蓝斜向速度条纹与雪白车身。',
-          en: 'Dynamic midnight blue nose with speed red and blue angled chevrons along a crisp white carriage.',
-        },
+        description: { zh: '车头下部为白色，上部为蓝色，车身为白、灰、蓝色并有红色细线。', en: 'White lower nose with a blue upper section, and white, grey and blue cars with a thin red line.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/f/fb/Avelia_Liberty.jpg',
         scaleModels: [
           {
@@ -4833,10 +4689,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '美铁东北走廊主线高速测试飞驰通过特写', en: 'Avelia Liberty High-Speed Testing on Northeast Corridor' },
-        caption: { zh: '整列 9 节编组列车在麻省波士顿至罗德岛区间飞驰测试，先头动力车流线破风，车侧倾斜系统启动平稳过弯。', en: 'Speeding through Northeast Corridor mainline during high-speed revenue service qualification testing.' },
+        title: { zh: 'Avelia Liberty 测试列车经过特拉华州克莱蒙特', en: 'Avelia Liberty Test Train at Claymont, Delaware' },
+        caption: { zh: '从斜前方拍摄，列车在费城与华盛顿之间测试。', en: 'Seen from the front quarter during a test between Philadelphia and Washington.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/f/fb/Avelia_Liberty.jpg',
-        tag: { zh: '高速测试', en: 'Speed Run' },
+        tag: { zh: '测试行驶', en: 'Test Run' },
       },
     ],
   },
@@ -4867,15 +4723,12 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: 'amtrak-p42dc-phase-v',
-        name: { zh: '美铁 Phase V "蓝银浪花" 经典涂装 (AMTK 46)', en: 'Amtrak Phase V "Shamu / Wave" Classic Livery (AMTK 46)' },
+        name: { zh: '美铁 Phase V "蓝银浪花" 经典涂装', en: 'Amtrak Phase V "Wave" Classic Livery' },
         type: 'standard',
         yearsActive: '2000 - 至今 / Present',
         operatorId: 'amtrak',
         isRetired: false,
-        description: {
-          zh: '车头为午夜蓝大倾角楔形面，车身为经典铂金银配蓝色动感波浪线条。',
-          en: 'Midnight blue sloped cab with platinum mist silver sides and dynamic blue wave stripes.',
-        },
+        description: { zh: '银灰色机车，上部为蓝色，并有红色细线。图中为犹他州的加州西风号远景，看不清车号。', en: 'Silver-grey locomotives with blue upper areas and a thin red line. The photo is a distant view of the California Zephyr in Utah; the numbers are not legible.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/f/f6/Amtrak_California_Zephyr_Green_River_-_Floy%2C_Utah.jpg',
         scaleModels: [
           {
@@ -4894,10 +4747,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '科罗拉多大章克申车站双机重联待发整备全特写 (AMTK 1 & 56)', en: 'Amtrak California Zephyr Engines 1 & 56 at Grand Junction' },
-        caption: { zh: '机车重联牵引加州西风号翻越落基山脉前在大章克申站进行机车检查，单壳车体与车顶百叶排气窗清晰可见。', en: 'California Zephyr twin P42DC locomotives waiting at Grand Junction depot during eastbound run.' },
+        title: { zh: '大章克申站的 1 号与 56 号机车', en: 'Engines 1 and 56 at Grand Junction' },
+        caption: { zh: '2012 年 4 月拍摄，两台 P42DC 牵引东行加州西风号。', en: 'Two P42DC locomotives on the eastbound California Zephyr in April 2012.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/7/70/Amtrak_California_Zephyr_Engines_1_and_56_Eastbound_at_Grand_Junction_-_img1.jpg',
-        tag: { zh: '车站待发', en: 'Depot Stop' },
+        tag: { zh: '车站停靠', en: 'At the Station' },
       },
     ],
   },
@@ -4955,10 +4808,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: 'BNSF 6414 重载干线机车侧前方雄姿特写', en: 'BNSF 6414 Heavy Freight Locomotive Profile' },
-        caption: { zh: 'BNSF ES44AC 重联牵引超长海铁联运集装箱班列，展现厚重的工业力量美学与宽体防撞机鼻结构。', en: 'BNSF ES44AC leading heavy transcontinental freight, highlighting rugged wide cab structure.' },
+        title: { zh: 'BNSF 6414 牵引运煤列车', en: 'BNSF 6414 on a Coal Train' },
+        caption: { zh: 'BNSF 6414 牵引运煤列车，旁边是一台联合太平洋机车。', en: 'BNSF 6414 on a coal train beside a Union Pacific locomotive.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/1/16/BNSF_6414-GE_ES44AC_%2847445791261%29.jpg',
-        tag: { zh: '重载牵引', en: 'Heavy Freight' },
+        tag: { zh: '运煤列车', en: 'Coal Train' },
       },
     ],
   },
@@ -4994,10 +4847,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2005 - 至今 / Present',
         operatorId: 'union_pacific',
         isRetired: false,
-        description: {
-          zh: '机鼻与上车身为经典的空军一号天蓝色，下部为纯白与银灰反光条带，驾驶室侧面印有美国总统印章。',
-          en: 'Authentic Air Force One presidential robin-egg blue, pure white, and silver grey with presidential seal.',
-        },
+        description: { zh: '驾驶室为两种深浅的蓝色，车身后段为灰色，印有 GEORGE BUSH 41 字样，驾驶室侧面有总统印章。', en: 'Cab in two shades of blue with a grey rear body, GEORGE BUSH 41 lettering and the presidential seal below the cab window.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/e/ee/Union_Pacific_4141.jpg',
         scaleModels: [
           {
@@ -5016,10 +4866,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '联合太平洋机车段前空军一号天蓝色机鼻与银白车体特写', en: 'UP 4141 Air Force One Cab and Presidential Livery Profile' },
-        caption: { zh: '机车静止停靠在机车检修线，标志性的空军一号浅天蓝色车鼻与锃亮的银白车身线条在阳光下格外圣洁威严。', en: 'UP 4141 displayed on the maintenance tracks, gleaming in authentic presidential blue, white, and silver.' },
+        title: { zh: 'UP 4141 在布什总统图书馆展出', en: 'UP 4141 at the Bush Presidential Library' },
+        caption: { zh: '2005 年 10 月 22 日拍摄于得州大学城，机车前有围栏。', en: 'Taken on 22 October 2005 in College Station, Texas, behind barriers.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/e/ee/Union_Pacific_4141.jpg',
-        tag: { zh: '机库整备', en: 'Depot View' },
+        tag: { zh: '展出', en: 'On Display' },
       },
     ],
   },
@@ -5050,15 +4900,12 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: 'hxa-c909-standard',
-        name: { zh: '华夏航空“鸽舞祥云”红橙主力涂装 (B-650P)', en: 'China Express "Dove Dance" Red & Orange Livery (B-650P)' },
+        name: { zh: '华夏航空 C909 标准涂装 (B-650P)', en: 'China Express C909 Standard Livery (B-650P)' },
         type: 'standard',
         yearsActive: '2020 - 至今 / Present',
         operatorId: 'china_express',
         isRetired: false,
-        description: {
-          zh: '机身通体珠光白，侧壁勾勒华夏航空标志性的红橙双色律动波浪线，垂直尾翼腾飞金色飞鸽徽标，机身前部喷涂“华夏航空 CHINA EXPRESS”及商飞 C909 标识。',
-          en: 'China Express signature red and orange wave ribbons with golden flying dove tail fin.',
-        },
+        description: { zh: '注意：图中是印尼翎亚航空 (TransNusa) 的 PK-TJA，不是华夏航空的飞机。', en: 'Note: the photo shows TransNusa\'s PK-TJA of Indonesia, not a China Express aircraft.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/b/b7/Comac_ARJ21-700.jpg',
         scaleModels: [
           {
@@ -5077,14 +4924,14 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '商飞尾吊通用电气 CF34-10A 涡扇发动机舱特写', en: 'Rear-Mounted GE CF34-10A Engine Nacelles' },
-        caption: { zh: 'C909 采用后置尾吊双发设计，搭载高推力低噪声 CF34-10A 发动机，大幅降低机翼离地间隙要求与外物吸入风险。', en: 'Rear fuselage twin CF34-10A turbofans reducing foreign object damage risk on regional airstrips.' },
+        title: { zh: 'ARJ21 的 CF34 发动机进气口', en: 'ARJ21 CF34 Engine Intake' },
+        caption: { zh: '发动机短舱进气口近景。来源没有注明是哪家航司的飞机。', en: 'Close view of the engine nacelle intake; the source does not name the operator.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/4/4c/ARJ21%E7%9A%84CF34%E5%BC%95%E6%93%8E.jpg',
-        tag: { zh: '发动机特写', en: 'Engine Detail' },
+        tag: { zh: '发动机进气口', en: 'Engine Intake' },
       },
       {
-        title: { zh: 'C909 舒适型 2+3 五并排宽体支线客舱布局特写', en: 'Spacious 2+3 Five-Abreast Regional Cabin' },
-        caption: { zh: '相比 CRJ 系列狭窄的 2+2“铅笔筒”客舱，C909 机身外径达到 3.14 米，提供堪比窄体干线客机的头部与过道空间。', en: 'Generous 3.14 m fuselage width offering trunk-liner comfort compared to narrow 2+2 regional jets.' },
+        title: { zh: '南航 ARJ21 客舱', en: 'China Southern ARJ21 Cabin' },
+        caption: { zh: '图中是中国南方航空的 ARJ21 客舱，左右为 2+3 座椅布局。', en: 'A China Southern ARJ21 cabin with 2+3 seating.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/b/b2/%E5%8D%97%E8%88%AAARJ21%E8%88%B1%E5%86%85.jpg',
         tag: { zh: '客舱内景', en: 'Cabin Interior' },
       },
@@ -5144,10 +4991,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '法兰克福国际机场起飞大仰角爬升特写 (HL7630)', en: 'HL7630 Takeoff Climbout at Frankfurt FRA' },
-        caption: { zh: '76.3 米超长机身咆哮离地爬升，机翼锯齿状 GEnx 发动机短舱与天蓝色机背在阳光下璀璨夺目。', en: 'Climbing out gracefully with four GEnx engines, showcasing the extended upper deck.' },
+        title: { zh: 'HL7642 洛杉矶机场进近', en: 'HL7642 on Approach to Los Angeles' },
+        caption: { zh: '起落架放下，从棕榈树上方飞过。', en: 'Gear down, passing above palm trees.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/9/9a/Boeing_747-8I_Korean_Air.jpg',
-        tag: { zh: '起飞爬升', en: 'Takeoff Climb' },
+        tag: { zh: '进近降落', en: 'On Approach' },
       },
     ],
   },
@@ -5178,15 +5025,12 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: 'eva-b77w-standard',
-        name: { zh: '长荣航空墨绿罗盘标准涂装 (B-16722)', en: 'EVA Air Dark Green Compass Standard Livery (B-16722)' },
+        name: { zh: '长荣航空绿白标准涂装 (B-16708)', en: 'EVA Air Green & White Standard Livery (B-16708)' },
         type: 'standard',
         yearsActive: '2005 - 至今 / Present',
         operatorId: 'eva_air',
         isRetired: false,
-        description: {
-          zh: '雪白机身配深墨绿色机腹与尾翼，亮橘色条带点缀，垂尾金光闪烁的罗盘航徽象征长荣海空运全球网络。',
-          en: 'Dark racing green belly and tail with orange striping and golden global navigation compass insignia.',
-        },
+        description: { zh: '白色机身、绿色机腹和绿色尾翼，中间有橙色细线，尾翼为罗盘标志。图中为 B-16708。', en: 'White fuselage with a green belly and tail, a thin orange line and the compass logo. The photo shows B-16708.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/f/fa/EVA_Air_Boeing_777-300ER_Prasertwit-1.jpg',
         scaleModels: [
           {
@@ -5205,10 +5049,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '旧金山国际机场滑行道 GE90 发动机与绿腹侧影特写', en: 'EVA Air 777-300ER Taxiing at San Francisco SFO' },
-        caption: { zh: '巨大的 GE90-115B 发动机短舱与墨绿色涂装在加州阳光下格外典雅厚重。', en: 'Taxiing at SFO showcasing the enormous engine nacelles and classic dark green livery.' },
+        title: { zh: 'B-16703 在机坪上', en: 'B-16703 on the Ramp' },
+        caption: { zh: '机头前有牵引车，机身印有 777-300ER 字样。来源没有注明机场。', en: 'A tug is at the nose and the fuselage carries 777-300ER titles. The source does not name the airport.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/6/68/Boeing_777-300ER_%28EVA_Air%29_091.jpg',
-        tag: { zh: '滑行出港', en: 'Taxiing' },
+        tag: { zh: '机坪牵引车', en: 'On the Ramp' },
       },
     ],
   },
@@ -5292,16 +5136,16 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '法兰克福国际机场滑行 "10,000th Airbus" 机身特写', en: 'Singapore Airlines A350-900 10,000th Airbus Taxiing at Frankfurt' },
-        caption: { zh: '法兰克福机场跑道滑行中的 9V-SMF，机身后部醒目的第10,000架空客飞机官方纪念拉花熠熠生辉。', en: '9V-SMF taxiing at Frankfurt Airport showing the distinctive 10,000th Airbus celebratory fuselage markings.' },
+        title: { zh: '9V-SMF 停靠法兰克福机场廊桥', en: '9V-SMF at a Gate at Frankfurt' },
+        caption: { zh: '从机头前方拍摄，廊桥已连接，机身后部的纪念标志看不到。', en: 'Seen from the nose with the jet bridge attached; the commemorative marking is not visible.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/e/e5/9V-SMF_-_Singapore_Airlines_%2210%2C000th_Airbus_Aircraft%22_-_Airbus_A350-941_at_Frankfurt_Airport%2C_October_2022_02.jpg',
-        tag: { zh: '纪念彩绘', en: 'Celebration Livery' },
+        tag: { zh: '廊桥停靠', en: 'At the Gate' },
       },
       {
-        title: { zh: '布里斯班国际机场降落进近机腹与金蓝线条特写', en: 'Singapore Airlines A350-900 on Final Approach at Brisbane' },
-        caption: { zh: '柔和晨光中 A350 碳纤维弯曲翼梢小翼优雅划过天际，展现极致空气动力学与低油耗宁静飞行品质。', en: 'Gracefully descending into Brisbane showing aerodynamic winglets and Rolls-Royce Trent XWB engines.' },
+        title: { zh: '9V-SHF 在布里斯班机场地面', en: '9V-SHF on the Ground at Brisbane' },
+        caption: { zh: '襟翼放下的整机侧面照，飞机在地面。', en: 'Full side view on the ground with flaps extended.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/d/da/Airbus_A350-900_%289V-SHF%29_Singapore_airlines_in_Brisbane_%28BNE%29.jpg',
-        tag: { zh: '进近降落', en: 'Final Approach' },
+        tag: { zh: '地面侧影', en: 'On the Ground' },
       },
     ],
   },
@@ -5332,14 +5176,12 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: 'tha-a359-royal-orchid',
-        name: { zh: '泰航皇家兰花紫金标准涂装 (HS-THB)', en: 'Thai Airways Royal Orchid Purple & Gold Livery (HS-THB)' },
+        name: { zh: '泰航紫金标准涂装', en: 'Thai Airways Purple & Gold Livery' },
         type: 'standard',
         yearsActive: '2016 - 至今 / Present',
         operatorId: 'thai_airways',
         isRetired: false,
-        description: {
-          zh: '白底机身后侧延伸华贵的皇家紫与玫红波浪缎带，垂直尾翼矗立立体紫金兰花航徽。',
-          en: 'Royal purple and magenta satin ribbons with shimmering golden orchid emblem on the tail.' },
+        description: { zh: '白色机身，后段和尾翼为紫色与金色。图中飞机停靠在北京首都机场廊桥，注册号看不清。', en: 'White fuselage with purple and gold toward the rear and on the tail. The photo shows an aircraft at a Beijing Capital gate; its registration is not legible.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/2/2e/Thai_Airways_A350-900_at_Beijing_Capital_International_Airport.jpg',
         scaleModels: [
           {
@@ -5358,10 +5200,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '曼谷素万那普机场停机坪整备特写 (HS-THL)', en: 'Thai Airways A350 Ramp Turnaround at Bangkok BKK' },
-        caption: { zh: '泰航 A350 静止停靠素万那普机场机位，紫金色带与晨曦交织出极具异域风情的东方典雅。', en: 'Resting on the tarmac at Suvarnabhumi, showcasing the iconic royal purple silk paint scheme.' },
+        title: { zh: 'HS-THL 在达卡机场', en: 'HS-THL at Dhaka' },
+        caption: { zh: '飞机在达卡机场湿滑的道面上，背景是机库。', en: 'On a wet surface at Dhaka with hangars behind.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/7/71/HS-THL_-_Thai_Airways_International_-_Airbus_A350-941_-_MSN_185_-_VGHS.jpg',
-        tag: { zh: '机坪整备', en: 'Ramp Stand' },
+        tag: { zh: '湿滑道面', en: 'Wet Surface' },
       },
     ],
   },
@@ -5397,10 +5239,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2007 - 至今 / Present',
         operatorId: 'taiwan_high_speed_rail',
         isRetired: false,
-        description: {
-          zh: '车头锋利劈风线采用明亮橙色与铁灰双色彩带贯穿全列，车侧喷涂 THSR 动感飞翼标志。',
-          en: 'Crisp white trainset with vibrant orange and dark grey waistlines and aerodynamic nose.',
-        },
+        description: { zh: '白色车身配橙色和黑灰色线条。图中列车夜间驶入台中站。', en: 'White body with orange and dark-grey bands. The photo shows a train entering Taichung at night.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/e/e5/Taiwan_High_Speed_Rail_train_854_at_Taichung_HSR_station_March_2026.jpg',
         scaleModels: [
           {
@@ -5419,8 +5258,8 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '台湾高铁 700T 宽适车厢内景与 2+3 人体工学座椅特写', en: 'THSR 700T Passenger Cabin Interior' },
-        caption: { zh: '列车内部采用通透明亮的人体工学宽距座椅与无障碍通道设计，提供极其平稳宁静的 300 公里时速乘坐体验。', en: 'Spacious interior cabin with 2+3 ergonomic seating, providing whisper-quiet 300 km/h ride quality.' },
+        title: { zh: '台湾高铁 700T 客舱内景', en: 'THSR 700T Cabin Interior' },
+        caption: { zh: '从座位视角拍摄的客舱，椅背为蓝绿色花纹。', en: 'The cabin seen from a seat, with teal patterned seat backs.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/1/10/In_a_THSR_700T_Train.jpg',
         tag: { zh: '客舱内景', en: 'Cabin Interior' },
       },
@@ -5453,15 +5292,12 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: 'ktx-sancheon-standard',
-        name: { zh: 'KTX-山川 银蓝速度经典涂装', en: 'KTX-Sancheon Silver & Navy Speed Livery' },
+        name: { zh: 'KTX-山川 蓝白涂装', en: 'KTX-Sancheon Blue & White Livery' },
         type: 'standard',
         yearsActive: '2010 - 至今 / Present',
         operatorId: 'korail',
         isRetired: false,
-        description: {
-          zh: '银色流线型机鼻车体，搭配深邃海军蓝车顶带与动感朱红线条，尽显山川鱼灵动破风之美。',
-          en: 'Silver streamlined nose with midnight navy waist ribbon and crimson accents.',
-        },
+        description: { zh: '白色和浅灰色车身配蓝色块面。图中为 07 号列车。', en: 'White and light-grey body with blue panels. The photo shows trainset 07.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/0/08/KTX-Sancheon.jpg',
         scaleModels: [
           {
@@ -5480,10 +5316,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: 'KTX-山川 先头动力车车钩开闭罩自动对接特写', en: 'KTX-Sancheon Automatic Front Coupler Detail' },
-        caption: { zh: '两列 KTX-山川在行进站前打开机鼻自动车钩罩进行双重联编组运行，满足早晚高峰大客流需求。', en: 'Open nose cone revealing the automatic Scharfenberg coupler used for dual-trainset heavy peak operations.' },
+        title: { zh: 'KTX-山川打开的车头与车钩', en: 'KTX-Sancheon Open Nose and Coupler' },
+        caption: { zh: '近景可见打开的头罩和外露的车钩，没有与其他列车连挂。', en: 'Close view of the open nose cover and coupler; it is not attached to another train.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/8/84/KTX-II_coupler.jpg',
-        tag: { zh: '车钩联动', en: 'Coupler Mechanism' },
+        tag: { zh: '外露车钩', en: 'Exposed Coupler' },
       },
     ],
   },
@@ -5514,15 +5350,12 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: 'whoosh-red-komodo',
-        name: { zh: '雅万高铁 Whoosh 印尼红与科莫多巨蜥纹理涂装', en: 'Whoosh Indonesian Red & Komodo Dragon Livery' },
+        name: { zh: '雅万高铁 Whoosh 红银涂装', en: 'Whoosh Red & Silver Livery' },
         type: 'standard',
         yearsActive: '2023 - 至今 / Present',
         operatorId: 'kcic_whoosh',
         isRetired: false,
-        description: {
-          zh: '纯银色车身搭配印尼国旗红色腰带，车侧喷涂流动的科莫多红色多边形蜡染纹理与 Whoosh 动感字样。',
-          en: 'Pure silver body adorned with Indonesian red stripes, Komodo dragon batik pattern, and dynamic Whoosh insignia.',
-        },
+        description: { zh: '银色车身配红色车头面和红色线条。', en: 'Silver body with a red panel on the nose and red lines.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/f/f1/KCIC400AF_Whoosh_Train.jpg',
         scaleModels: [
           {
@@ -5541,10 +5374,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '列车飞驰穿过万隆芒拉扬火山脚下壮丽全景', en: 'Whoosh Train Speeding Past Mount Manglayang' },
-        caption: { zh: '雅万高铁动车组在西爪哇郁郁葱葱的热带稻田与巍峨的火山背景前高速飞驰通过。', en: 'KCIC400AF bullet train cruising smoothly with scenic Mount Manglayang in the background.' },
+        title: { zh: 'KCIC400AF 停靠站台，远处为芒拉扬山', en: 'KCIC400AF at a Platform with Mount Manglayang' },
+        caption: { zh: '列车停在站台旁，远处是芒拉扬山。', en: 'Standing at a platform with Mount Manglayang in the distance.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/1/1c/KCIC400AF_and_Mount_Manglayang.jpg',
-        tag: { zh: '高铁飞驰', en: 'High Speed Run' },
+        tag: { zh: '站台停靠', en: 'At the Platform' },
       },
     ],
   },
@@ -5580,10 +5413,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2019 - 至今 / Present',
         operatorId: 'indian_railways',
         isRetired: false,
-        description: {
-          zh: '纯白机身配大倾角流线车头，车窗与车侧点缀大面积深邃宝蓝条带，车侧喷涂 Vande Bharat 速度羽翼标。',
-          en: 'Aerodynamic pure white body accented by bold royal blue stripes and dynamic speed ribbons.',
-        },
+        description: { zh: '白色车身，车头两侧和车门为蓝色，侧面有蓝色细线。', en: 'White body with blue nose sides and doors and thin blue lines.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/5/5a/Vande_Bharat_Express_around_Mumbai.jpg',
         scaleModels: [
           {
@@ -5613,10 +5443,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '新德里铁路枢纽先头动力车流线劈风造型特写', en: 'Vande Bharat Express Aerodynamic Nose Profile' },
-        caption: { zh: '列车流线型破风车头采用大角度倾角与贯通式深蓝防眩光驾驶室风挡，展现印度铁路现代风貌。', en: 'Close-up of the aerodynamic front cab with angled windscreen and royal blue chevron markings.' },
+        title: { zh: '梵德巴拉特停靠阿南德维哈尔站', en: 'Vande Bharat at Anand Vihar Terminal' },
+        caption: { zh: '站台上的车厢侧面，车门打开，一人正在清扫站台。', en: 'Car sides at the platform with the doors open while someone sweeps the platform.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/4/43/Vande_Bharat_Express_train.jpg',
-        tag: { zh: '车头特写', en: 'Cab Detail' },
+        tag: { zh: '站台侧面', en: 'At the Platform' },
       },
       {
         title: { zh: '孟买郊区干线飞驰中的范德巴拉特动车组', en: 'Vande Bharat Express Running near Mumbai' },
@@ -5658,10 +5488,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2018 - 至今 / Present',
         operatorId: 'china_airlines',
         isRetired: false,
-        description: {
-          zh: '前机身为华航红梅水墨，后部机身融入空客碳纤维编织几何暗纹，垂直尾翼两侧分别印有红梅与 AIRBUS 标识。',
-          en: 'Unique hybrid livery blending China Airlines plum blossom with Airbus\'s iconic woven carbon-fiber pattern.',
-        },
+        description: { zh: '白色前机身印有 CHINA AIRLINES 和 AIRBUS 字样，后段为蓝色碳纤维编织图案，尾翼为红梅。图中为 B-18918。', en: 'White forward fuselage with CHINA AIRLINES and AIRBUS titles, a blue carbon-weave pattern at the rear and the plum-blossom tail. The photo shows B-18918.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/c/c6/China_Airlines_Airbus_A350-900_B-18918.jpg',
         scaleModels: [
           {
@@ -5684,10 +5511,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2016 - 至今 / Present',
         operatorId: 'china_airlines',
         isRetired: false,
-        description: {
-          zh: '珍珠白机身贯穿浅蔚蓝流线，垂直尾翼喷涂典雅的水墨渐变粉紫红梅，客舱融合柿木纹宋代美学。',
-          en: 'Signature pearl white body with ink-wash plum blossom on the vertical fin and Eastern aesthetics.',
-        },
+        description: { zh: '白色机身配蓝色线条，尾翼为粉红色梅花。图中 B-18905 停靠在阿姆斯特丹机场，只能看到机头一侧。', en: 'White fuselage with blue bands and a pink plum blossom on the tail. The photo shows B-18905 at Amsterdam from the nose side only.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/8/8e/China_Airlines_A350-900_%28B-18905%29_%40_AMS%2C_July_2018.jpg',
         scaleModels: [
           {
@@ -5706,16 +5530,16 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '维也纳国际机场机坪碳纤维机尾与红梅交融特写 (B-18918)', en: 'China Airlines A350 B-18918 at Vienna Airport' },
-        caption: { zh: '飞机停泊在欧洲维也纳机场，机身后半部深蓝色碳纤维编织涂装与前部水墨红梅在阳光下呈现极其强烈的现代科技反差。', en: 'Parked at Vienna showing the transition from plum blossom to high-tech carbon weave pattern.' },
+        title: { zh: '从 B-18918 机舱看机翼（维也纳机场）', en: 'Wing View from B-18918 at Vienna' },
+        caption: { zh: '从机舱内拍摄的翼尖，背景是奥地利航空的波音 777。拍摄于 2019 年 12 月。', en: 'The wingtip from inside the cabin with an Austrian Airlines Boeing 777 behind, December 2019.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/1/14/China_Airlines_Airbus_A350_B-18918_at_Vienna_Airport.jpg',
-        tag: { zh: '机坪特写', en: 'Tarmac Stand' },
+        tag: { zh: '机翼视角', en: 'Wing View' },
       },
       {
-        title: { zh: '阿姆斯特丹史基浦机场跑道降落水墨红梅垂尾特写 (B-18905)', en: 'China Airlines A350 Plum Blossom Landing at Amsterdam' },
-        caption: { zh: '华航 A350 执飞欧洲越洋直达航班降落阿姆斯特丹，后视角度下粉红水墨红梅格外娇艳动人。', en: 'Landing at Amsterdam Schiphol showing the full beauty of the plum blossom tailfin.' },
+        title: { zh: 'B-18905 停靠阿姆斯特丹机场廊桥', en: 'B-18905 at a Gate at Amsterdam' },
+        caption: { zh: '从机头前方拍摄，尾翼的红梅看不到。', en: 'Seen from the nose; the plum-blossom tail is not visible.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/8/8e/China_Airlines_A350-900_%28B-18905%29_%40_AMS%2C_July_2018.jpg',
-        tag: { zh: '进近降落', en: 'Final Approach' },
+        tag: { zh: '廊桥停靠', en: 'At the Gate' },
       },
     ],
   },
@@ -5746,15 +5570,12 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: 'cx-b77w-spirit-of-hk',
-        name: { zh: '国泰航空第三代 "香港精神号" 城市剪影特别彩绘 (B-KPB)', en: 'The Spirit of Hong Kong 3rd Generation Livery (B-KPB)' },
+        name: { zh: '国泰航空 "香港精神号" 特别彩绘 (B-KPB)', en: 'The Spirit of Hong Kong Livery (B-KPB)' },
         type: 'special',
         yearsActive: '2013 - 2017 (典藏彩绘 / Special Livery)',
         operatorId: 'cathay_pacific',
         isRetired: true,
-        description: {
-          zh: '以香港特区区旗洋紫荆红为基调，机身绘有维多利亚港天际线建筑轮廓，以及征集自全港市民的 110 位普通香港人奋斗剪影，承载狮子山精神。',
-          en: 'Featuring the Victoria Harbour skyline and silhouettes of 110 real Hong Kong residents embodying the Spirit of Hong Kong.',
-        },
+        description: { zh: '蓝绿色机身上有一排彩色人物剪影和 The Spirit of Hong Kong 字样。图中为 B-KPB。', en: 'Teal fuselage with a row of colourful human silhouettes and The Spirit of Hong Kong titles. The photo shows B-KPB.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/4/45/B-KPB_The_Spirit_of_Hong_Kong.jpg',
         scaleModels: [
           {
@@ -5799,10 +5620,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: 'B-KPB 香港精神号经典巡航机身彩绘特写', en: 'Cathay Pacific 777-300ER Spirit of Hong Kong Profile' },
-        caption: { zh: '机身侧面清晰展示维多利亚港两岸会展中心、中银大厦等代表性建筑天际线与市民剪影。', en: 'Magnificent side view highlighting Victoria Harbour landmarks and silhouette drawings.' },
+        title: { zh: 'B-KPB 停在伦敦希思罗机场', en: 'B-KPB Parked at London Heathrow' },
+        caption: { zh: '机身上有一排彩色人物剪影，旁边停着地勤车辆。', en: 'Colourful human silhouettes along the fuselage with service vehicles nearby.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/9/99/B-KPB_Boeing_773_Cathay_Pacific_In_The_Spirit_Of_Hong_Kong_Colours_%2812255736396%29.jpg',
-        tag: { zh: '彩绘特写', en: 'Livery Detail' },
+        tag: { zh: '地面停放', en: 'Parked' },
       },
     ],
   },
@@ -5838,10 +5659,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2018 - 至今 / Present',
         operatorId: 'cathay_pacific',
         isRetired: false,
-        description: {
-          zh: '机身采用现代化极简纯白机腹，机身前部饰以国泰翠绿渐变，垂直尾翼绘有挥洒自如的“翘首振翅”白色飞羽标志。',
-          en: 'Contemporary clean white livery with Cathay jade green accent and graceful white brushwing feather emblem.',
-        },
+        description: { zh: '浅色机身印有 CATHAY PACIFIC 字样，深绿色尾翼上是白色翘首振翅标志。图中为 B-LXA。', en: 'Light fuselage with CATHAY PACIFIC titles and the white brushwing on a dark-green tail. The photo shows B-LXA.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/b/b8/Cathay_Pacific_A350-1000XWB_B-LXA.jpg',
         scaleModels: [
           {
@@ -5860,8 +5678,8 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '香港国际机场 (HKG) 降落进近俯冲姿态', en: 'Cathay Pacific A350-1000 Landing Approach at HKG' },
-        caption: { zh: '降落香港国际机场跑道的 B-LXA，修长的机身与弯曲翼梢小翼构成极具现代美感的飞行轮廓。', en: 'B-LXA gliding towards runway touchdown at HKG, showcasing slender fuselage and raked wingtips.' },
+        title: { zh: 'B-LXA 香港国际机场进近', en: 'B-LXA on Approach to Hong Kong' },
+        caption: { zh: '起落架和襟翼放下，背景是山体。', en: 'Gear and flaps down with hills behind.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/7/77/Cathay_Pacific_A350-1000_%28B-LXA%29_%40_HKG%2C_March_2019.jpg',
         tag: { zh: '进近降落', en: 'Final Approach' },
       },
@@ -5899,10 +5717,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2015 - 2017 (典藏彩绘 / Special Livery)',
         operatorId: 'singapore_airlines',
         isRetired: true,
-        description: {
-          zh: '为庆祝新加坡独立50周年，在两架 A380 机身两侧喷涂了长达 67 米、高 8.4 米的巨幅新加坡红白国旗与胡姬花图案，引擎罩喷绘金色 SG50 徽标，极其震撼。',
-          en: 'Spectacular 67-meter long Singapore national flag design across both sides of the double-decker fuselage with SG50 logos on engines.',
-        },
+        description: { zh: '机身两侧绘有新加坡国旗的红底新月和五星，发动机罩上是红色 SG50 徽标。', en: 'Singapore\'s red flag with crescent and five stars on the fuselage, and red SG50 logos on the engines.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/f/f1/Singapore_Airlines_Airbus_A380_in_SG50_livery.jpg',
         scaleModels: [
           {
@@ -5925,10 +5740,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2007 - 至今 / Present',
         operatorId: 'singapore_airlines',
         isRetired: false,
-        description: {
-          zh: '新航半个世纪未变的经典设计在巨无霸 A380 上展现淋漓尽致，深蓝与金黄腰线笔直延伸，垂尾金色 Kris 飞鸟典雅华贵。',
-          en: 'Timeless dark blue and gold cheatline with golden Kris bird emblem across the magnificent A380 double-decker fuselage.',
-        },
+        description: { zh: '标准涂装为蓝金腰线和金色飞鸟尾翼。注意：图中是 SG50 彩绘的 9V-SKI，不是标准涂装的 9V-SKU。', en: 'The standard scheme has blue and gold cheatlines and a golden bird on the tail. Note: the photo shows 9V-SKI in the SG50 livery, not 9V-SKU.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/f/f4/Singapore_Airlines_A380_9V-SKI_at_LSZH_%2820039713823%29.jpg',
         scaleModels: [
           {
@@ -5947,10 +5759,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '9V-SKI "SG50" 巡航红白国旗特写', en: 'Singapore Airlines A380 SG50 Flying Profile' },
-        caption: { zh: '空中巡航姿态下的 SG50 巨幅红白国旗涂装，犹如一幅翱翔天际的国家画卷。', en: 'The massive 67m Singapore flag painted along the double-deck fuselage flying high in the skies.' },
+        title: { zh: 'SG50 彩绘 A380 低空飞过跑道', en: 'SG50 A380 Low over the Runway' },
+        caption: { zh: '起落架放下，机头抬起，飞机刚好在跑道上方。', en: 'Gear down and nose up, just above the runway.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/6/6f/Singapore_Airlines_Airbus_A380_in_SG50_livery_%282%29.jpg',
-        tag: { zh: '巡航姿态', en: 'In Flight' },
+        tag: { zh: '离地低空', en: 'Low over the Runway' },
       },
     ],
   },
@@ -5986,10 +5798,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2018 - 至今 / Present',
         operatorId: 'malaysia_airlines',
         isRetired: false,
-        description: {
-          zh: '机身前部喷绘巨幅马来西亚国旗“辉煌条纹（Jalur Gemilang）”，红色与白色线条如流水般舒展至机腹，黄色新月与14道光芒之星璀璨夺目。',
-          en: 'Adorned with the Malaysian Jalur Gemilang national flag waving dynamically across the front fuselage with yellow crescent moon and star.',
-        },
+        description: { zh: '机身后段为蓝底黄色新月和星，红白条纹向前延伸。图中为 9M-MAC。', en: 'Yellow crescent and star on blue toward the rear, with red and white stripes running forward. The photo shows 9M-MAC.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/7/7c/Malaysia_Airlines_%28Malaysia_Negaraku_Livery%29%2C_9M-MAC%2C_Airbus_A350-941_%2842595667000%29.jpg',
         scaleModels: [
           {
@@ -6034,16 +5843,16 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '伦敦希思罗机场跑道滑行 (9M-MAC 我的祖国彩绘机)', en: 'Malaysia Airlines A350 Negaraku Taxiing at Heathrow' },
-        caption: { zh: '9M-MAC 执飞旗舰 MH1 航班降落伦敦希思罗机场，在机坪滑行中展现无与伦比的国旗彩绘气场。', en: '9M-MAC taxiing after flying the flagship MH1 route to London Heathrow.' },
+        title: { zh: '9M-MAC 伦敦希思罗机场滑行', en: '9M-MAC Taxiing at London Heathrow' },
+        caption: { zh: '2019 年 8 月拍摄，机身为马来西亚国旗图案。', en: 'Taken in August 2019 in the Malaysian flag livery.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/c/ca/Malaysia_Airlines_A350-941_%289M-MAC%29_taxiing_at_London_Heathrow_Airport.jpg',
-        tag: { zh: '机坪滑行', en: 'Taxiing' },
+        tag: { zh: '地面滑行', en: 'Taxiing' },
       },
       {
-        title: { zh: '9M-MAB 标准风筝涂装降落姿态', en: 'Malaysia Airlines A350 Standard Wau Bulan Touchdown' },
-        caption: { zh: '马航 A350-900 标准涂装在跑道接地瞬间，红蓝波浪线条在蓝天下格外醒目。', en: '9M-MAB touching down showing the iconic red and blue Wau Bulan ribbons.' },
+        title: { zh: '9M-MAB 标准涂装低空照', en: '9M-MAB in Standard Livery over the Runway' },
+        caption: { zh: '起落架放下，贴近跑道，背景是英国航空机库。', en: 'Gear down close to the runway with a British Airways hangar behind.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/2/2c/Malaysia_Airlines%2C_9M-MAB%2C_Airbus_A350-941_%2849597228072%29.jpg',
-        tag: { zh: '跑道降落', en: 'Touchdown' },
+        tag: { zh: '跑道上方', en: 'Over the Runway' },
       },
     ],
   },
@@ -6074,15 +5883,12 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: 'airasia-a20n-standard',
-        name: { zh: '亚洲航空标志性红白 "Now Everyone Can Fly" 标准涂装 (9M-AGI)', en: 'AirAsia Iconic Red & White Livery (9M-AGI)' },
+        name: { zh: '亚洲航空红白涂装 (9M-AGI)', en: 'AirAsia Red & White Livery (9M-AGI)' },
         type: 'standard',
         yearsActive: '2016 - 至今 / Present',
         operatorId: 'airasia',
         isRetired: false,
-        description: {
-          zh: '明快亮红垂尾印有手写草书 AirAsia 白色徽标，机身印有标志性红色口号 "Now Everyone Can Fly"，鲨鳍小翼同样喷涂全红。',
-          en: 'Vibrant scarlet tail with script AirAsia logo, fuselage featuring "Now Everyone Can Fly" slogan, and bright red sharklets.',
-        },
+        description: { zh: '白色机头，红色机身和尾翼，机身有白色 airasia.com 字样。图中 9M-AGI 夜间停在珀斯机场。', en: 'White nose with a red fuselage and tail and white airasia.com titles. The photo shows 9M-AGI at Perth at night.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/9/9f/AirAsia_Airbus_A320neo_9M-AGI_Perth_2024_%2801%29.jpg',
         scaleModels: [
           {
@@ -6100,15 +5906,12 @@ const RAW_VEHICLES: Vehicle[] = [
       },
       {
         id: 'airasia-a320-red',
-        name: { zh: '亚洲航空全红机尾纯色涂装 (9M-AHY)', en: 'AirAsia Solid Red Tail & Fuselage Livery (9M-AHY)' },
+        name: { zh: '亚洲航空 BIG Duty Free 广告涂装 (9M-AHY)', en: 'AirAsia BIG Duty Free Advertising Livery (9M-AHY)' },
         type: 'standard',
         yearsActive: '2012 - 至今 / Present',
         operatorId: 'airasia',
         isRetired: false,
-        description: {
-          zh: '醒目的红白主配色，机身圆润线条搭配纯正高饱和度红色涂料，成为全亚洲各大机场最容易辨识的一抹亮红。',
-          en: 'High-visibility red and white color scheme, making AirAsia aircraft instantly recognizable across Asian airports.',
-        },
+        description: { zh: '红色机身印有 www.bigdutyfree.com 广告字样，尾翼为 AirAsia 标志。', en: 'Red fuselage with www.bigdutyfree.com advertising and the AirAsia tail logo.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/5/56/AirAsia_Airbus_A320_9M-AHY_Kuala_Lumpur_2025_%2803%29.jpg',
         scaleModels: [
           {
@@ -6127,10 +5930,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '吉隆坡国际机场 (KLIA2) 滑行起飞', en: 'AirAsia A320neo Taxiing at Kuala Lumpur KLIA2' },
-        caption: { zh: '在亚航大本营吉隆坡国际机场第二航站楼滑行准备起飞的 9M-RAL，阳光下红色鲨鳍小翼分外鲜艳。', en: 'AirAsia A320neo 9M-RAL taxiing for departure at KLIA2 hub in bright sunlight.' },
+        title: { zh: '9M-RAL 夜间停靠吉隆坡机场第二航站楼', en: '9M-RAL Overnight at Kuala Lumpur Terminal 2' },
+        caption: { zh: '夜间停在廊桥旁。', en: 'Parked at a gate at night.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/4/48/AirAsia_Airbus_A320neo_9M-RAL_Kuala_Lumpur_2024_%2801%29.jpg',
-        tag: { zh: '机坪滑行', en: 'Taxiing' },
+        tag: { zh: '夜间停靠', en: 'Night Stop' },
       },
     ],
   },
@@ -6188,10 +5991,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '达卡机场雨后机坪碧水青蓝机身特写 (VN-A896)', en: 'Vietnam Airlines A350 VN-A896 at Dhaka' },
-        caption: { zh: '停靠机坪的越航 A350，机身上倒映着天空色泽，金莲花尾翼在热带阳光下格外夺目。', en: 'Parked at Dhaka tarmac showing the deep turquoise pearlescent luster and golden lotus.' },
+        title: { zh: 'VN-A896 停在达卡机场', en: 'VN-A896 Parked at Dhaka' },
+        caption: { zh: '机身为青蓝色，尾翼为金色莲花，周围有地勤车辆。', en: 'Teal-blue fuselage and golden lotus tail with service vehicles around.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/8/81/VN-A896_-_Vietnam_Airlines_-_Airbus_A350-941_-_VGHS.jpg',
-        tag: { zh: '机坪停泊', en: 'Tarmac' },
+        tag: { zh: '机坪停放', en: 'Parked' },
       },
     ],
   },
@@ -6249,10 +6052,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '东京成田机场跑道降落滑行特写', en: 'Garuda Indonesia 777-300ER Landing at Tokyo Narita' },
-        caption: { zh: '印尼鹰航 777-300ER 降落成田国际机场，清爽的蓝绿渐变在蓝天下极富群岛风情。', en: 'PK-GIA touching down at Narita Airport showing the elegant blue-cyan tail lines.' },
+        title: { zh: 'PK-GIA 东京成田机场滑行', en: 'PK-GIA Taxiing at Tokyo Narita' },
+        caption: { zh: '飞机准备飞往巴厘岛，尾翼为蓝绿渐变。', en: 'Departing for Bali, with a blue-green gradient tail.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/9/90/Garuda_773_PK-GIA_at_NRT_%2816653608527%29.jpg',
-        tag: { zh: '跑道降落', en: 'Landing' },
+        tag: { zh: '滑行', en: 'Taxiing' },
       },
     ],
   },
@@ -6283,15 +6086,12 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: 'sv-b789-standard',
-        name: { zh: '沙特航空经典沙丘金棕与翡翠绿标准涂装 (HZ-ARB)', en: 'Saudia Desert Gold & Palm Green Livery (HZ-ARB)' },
+        name: { zh: '沙特航空米白机身蓝色尾翼涂装 (HZ-ARB)', en: 'Saudia Off-White & Blue Tail Livery (HZ-ARB)' },
         type: 'standard',
         yearsActive: '2016 - 至今 / Present',
         operatorId: 'saudia',
         isRetired: false,
-        description: {
-          zh: '珍珠白机身贯穿金沙棕色流线与绿洲翡翠细线，垂尾印制经典金色双弯刀与椰枣树徽标。',
-          en: 'Desert sand gold and oasis green cheatlines running along fuselage, crowned by the national crest.',
-        },
+        description: { zh: '米白色机身配金色细线，深蓝色尾翼上是金色棕榈和双刀标志。图中为 HZ-ARB。', en: 'Off-white fuselage with a thin gold line and a gold palm and swords on the dark-blue tail. The photo shows HZ-ARB.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/5/5e/Saudia%2C_Boeing_787-9_Dreamliner%2C_HZ-ARB_%2825651976424%29.jpg',
         scaleModels: [
           {
@@ -6310,10 +6110,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '马尼拉机场跑道降落接地特写 (HZ-AR13)', en: 'Saudia Boeing 787 Landing at Manila' },
-        caption: { zh: '沙特航空 787-9 降落接地瞬间机翼微微上扬，展现波音复合材料机翼优美的气动曲线。', en: 'Touchdown at Manila Airport showcasing flexible composite wings flex.' },
+        title: { zh: 'HZ-AR13 夜间停靠马尼拉机场', en: 'HZ-AR13 at Manila at Night' },
+        caption: { zh: '隔着玻璃拍摄，飞机停在廊桥旁。', en: 'Photographed through a window with the aircraft at a gate.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/9/93/Saudia_Boeing_787_HZ-AR13_Manila_2025_%2801%29.jpg',
-        tag: { zh: '接地特写', en: 'Touchdown' },
+        tag: { zh: '夜间停靠', en: 'Night Stop' },
       },
     ],
   },
@@ -6370,15 +6170,12 @@ const RAW_VEHICLES: Vehicle[] = [
       },
       {
         id: 'ek-a388-expo2020',
-        name: { zh: '2020迪拜世博会 "Expo 2020 Dubai" 亮橙活力特别彩绘 (A6-EEC)', en: 'Expo 2020 Dubai Opportunity Orange Livery (A6-EEC)' },
+        name: { zh: '2020迪拜世博会彩色特别彩绘', en: 'Dubai Expo 2020 Multicolour Livery' },
         type: 'special',
         yearsActive: '2017 - 2022 (典藏彩绘 / Special Livery)',
         operatorId: 'emirates',
         isRetired: true,
-        description: {
-          zh: '整架巨无霸机身披上充满活力的迪拜世博会亮橙色彩绘，融合未来科技圆形纹路与 Expo 2020 Dubai 官方徽标，向全球传递世博盛会精神。',
-          en: 'Vibrant orange themed special livery promoting Expo 2020 Dubai Opportunity theme with geometric motifs across fuselage.',
-        },
+        description: { zh: '蓝、粉、绿、橙等多色机身印有 DUBAI EXPO 字样。图片是透过舷窗拍摄的，注册号看不到。', en: 'Multicolour fuselage in blue, pink, green and orange with DUBAI EXPO titles. Taken through a cabin window; the registration is not visible.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/b/bb/Emirates_Expo_2020_A380.jpg',
         scaleModels: [
           {
@@ -6397,10 +6194,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: 'A6-EEC 迪拜世博会彩绘机巡航特写', en: 'Emirates A380 Expo 2020 In Flight' },
-        caption: { zh: '执飞长途洲际航线巡航中的 A6-EEC，亮橙色世博会拉花在万米高空格外醒目。', en: 'A6-EEC cruising at high altitude showcasing the spectacular orange Expo 2020 livery.' },
+        title: { zh: 'A6-EEC 停靠伦敦希思罗机场', en: 'A6-EEC at a Gate at London Heathrow' },
+        caption: { zh: '标准涂装，机身前部加有 EXPO 2020 字样。', en: 'Standard livery with added EXPO 2020 titles near the nose.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/c/cc/A6-EEC_Airbus_A380_Emirates_With_%22Expo_2020_Dubai_UAE%22_Titles_%2812249370764%29.jpg',
-        tag: { zh: '空中巡航', en: 'Cruising' },
+        tag: { zh: '廊桥停靠', en: 'At the Gate' },
       },
     ],
   },
@@ -6436,10 +6233,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2014 - 至今 / Present',
         operatorId: 'etihad_airways',
         isRetired: false,
-        description: {
-          zh: '垂尾与后机身布满深浅交织的金棕色与沙色多面体三角形网格，机身标注典雅的金色阿提哈德英文与阿拉伯书法。',
-          en: 'Sophisticated geometric pattern of triangles across the tail and rear fuselage in desert gold, sand, and bronze tones.',
-        },
+        description: { zh: '尾翼和后机身为金、棕、米色多面体图案。图中的 A6-BLH 机身还加有其他彩绘图案，不是纯标准涂装。', en: 'Gold, brown and beige facets on the tail and rear fuselage. A6-BLH in the photo also carries extra artwork, so it is not the plain standard livery.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/8/8d/Etihad_Boeing_787-9_Dreamliner_A6-BLH.jpg',
         scaleModels: [
           {
@@ -6462,10 +6256,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2021 - 至今 / Present',
         operatorId: 'etihad_airways',
         isRetired: false,
-        description: {
-          zh: '为庆祝阿联酋建国50周年金禧盛典，在旗舰机身上喷涂了流线型 "50 Years" 金色与黑色阿拉伯数字纪念拉花。',
-          en: 'Special "50 Years" celebratory gold and black ribbons marking the UAE golden jubilee.',
-        },
+        description: { zh: '机身后段有金色 "50" 图案和彩色线条。注意：图中的 A6-XWB 是空客 A350-1000，不是波音 787-9。', en: 'A gold "50" with coloured lines on the rear fuselage. Note: A6-XWB is an Airbus A350-1000, not a Boeing 787-9.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/b/b7/Etihad_Airways_%2850_Years_Livery%29%2C_A6-XWB%2C_Airbus_A350-1041.jpg',
         scaleModels: [
           {
@@ -6484,10 +6275,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '阿提哈德航空旗舰宽体进近降落俯冲姿态', en: 'Etihad Airways Widebody Final Approach' },
-        caption: { zh: '进近降落中的阿提哈德飞机，金色与沙色多面体在光线折射下呈现出独特的立体质感。', en: 'Landing approach showing the multi-faceted light reflections on the tail geometric tiles.' },
+        title: { zh: '阿提哈德 A350-1000 (A6-XWF)', en: 'Etihad A350-1000 (A6-XWF)' },
+        caption: { zh: '注意：图中是空客 A350-1000，不是波音 787-9，飞机在地面。', en: 'Note: this is an Airbus A350-1000 on the ground, not a Boeing 787-9.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/c/cc/Etihad_Airways%2C_A6-XWF%2C_Airbus_A350-1041.jpg',
-        tag: { zh: '进近姿态', en: 'Approach' },
+        tag: { zh: 'A350-1000', en: 'A350-1000' },
       },
     ],
   },
@@ -6523,10 +6314,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2018 - 至今 / Present',
         operatorId: 'qatar_airways',
         isRetired: false,
-        description: {
-          zh: '垂尾喷涂高贵的深栗勃艮第红底色与阿拉伯大羚羊头角徽标，珍珠浅灰机身衬以沉稳优雅的暗红 QATAR 英文大字。',
-          en: 'Deep maroon burgundy vertical fin with majestic Arabian Oryx head crest, matched with pearl-grey fuselage.',
-        },
+        description: { zh: '浅灰色机身印有酒红色 QATAR 字样，浅灰色尾翼上是酒红色羚羊头。图中为 A7-ANC。', en: 'Light-grey fuselage with burgundy QATAR titles and a burgundy oryx on a light-grey tail. The photo shows A7-ANC.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/8/84/Qatar_Airways_A350-1000_%28A7-ANC%29_%40_FRA%2C_Oct_2018.jpg',
         scaleModels: [
           {
@@ -6545,10 +6333,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '法兰克福机场跑道起飞墨镜侠风挡特写', en: 'Qatar Airways A350-1000 Takeoff Profile' },
-        caption: { zh: '卡航首架 A350-1000 拔地而起，黑色碳纤维墨镜侠风挡与气动翼梢在阳光下格外犀利。', en: 'A7-ANC climbing into the sky showing its iconic raccoon cockpit mask.' },
+        title: { zh: '卡塔尔航空 A350-1000 (A7-ANA) 进近', en: 'Qatar Airways A350-1000 (A7-ANA) on Approach' },
+        caption: { zh: '起落架和襟翼放下的整机侧面照，来源没有注明地点。', en: 'Full side view with gear and flaps down; the source does not give the location.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/9/96/Qatar_Airways_Airbus_A350-1000.jpg',
-        tag: { zh: '起飞离地', en: 'Climbing' },
+        tag: { zh: '进近降落', en: 'On Approach' },
       },
     ],
   },
@@ -6606,10 +6394,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '中老铁路开通首发列车停靠万象站', en: 'Lane Xang Train at Vientiane Station Inaugural Run' },
-        caption: { zh: '中老铁路全线通车运营首发仪式，流线型“澜沧号”静候在万象站站台，开启老挝铁路新篇章。', en: 'Lane Xang train resting on the platform of Vientiane Station during the historic opening ceremony.' },
+        title: { zh: '“澜沧号”停靠万象站', en: 'Lane Xang Train at Vientiane' },
+        caption: { zh: '车厢侧面近景，可见中文和老挝文的“澜沧号”字样。', en: 'Close view of the car side with the train\'s name in Chinese and Lao.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/6/67/Laos-China-Railway.jpg',
-        tag: { zh: '通车首发', en: 'Inaugural Run' },
+        tag: { zh: '万象站', en: 'Vientiane' },
       },
     ],
   },
@@ -6701,15 +6489,12 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: 'sa-talgo350-haramain',
-        name: { zh: '哈拉曼沙漠高铁白金银流线型标准涂装 ("沙漠之鹰")', en: 'Haramain Desert Eagle White & Gold Livery' },
+        name: { zh: '哈拉曼高铁白色标准涂装', en: 'Haramain White Livery' },
         type: 'standard',
         yearsActive: '2018 - 至今 / Present',
         operatorId: 'saudi_railway_sar',
         isRetired: false,
-        description: {
-          zh: '尊贵的珍珠纯白车身镶嵌香槟金与高贵银色流线腰带，两端标志性的 Talgo 350“鸭嘴兽”气动车头极具视觉冲击力。',
-          en: 'Opulent pearl white train with champagne gold and silver dynamic waistbands and duckbill nose cone.',
-        },
+        description: { zh: '白色车身，侧面有绿色、金色和灰色弧线。', en: 'White body with green, gold and grey curved lines along the side.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/3/31/Talgo_350_SRO.jpg',
         scaleModels: [
           {
@@ -6728,10 +6513,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '沙特哈拉曼高铁鸭嘴动力机车侧面特写', en: 'Talgo 350 SRO Locomotive Nose Profile' },
-        caption: { zh: '专门针对热带沙漠强沙尘与超高温严苛工况设计的鸭嘴流线型车头，兼具极致气动与防砂防护。', en: 'Aerodynamic duckbill locomotive nose engineered specifically for extreme Arabian desert environments.' },
+        title: { zh: '哈拉曼高铁 Talgo 350 动力车', en: 'Haramain Talgo 350 Power Car' },
+        caption: { zh: '动力车侧前方照，可见长车鼻和绿金色弧线。', en: 'Front-quarter view of the power car with its long nose and green-gold lines.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/3/31/Talgo_350_SRO.jpg',
-        tag: { zh: '车头特写', en: 'Locomotive' },
+        tag: { zh: '动力车侧面', en: 'Power Car' },
       },
     ],
   },
@@ -6767,10 +6552,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2006 - 至今 / Present',
         operatorId: 'starflyer',
         isRetired: false,
-        description: {
-          zh: '高反光度黑色烤漆机体搭配白色翼尖小翼，机尾印制极简白点彗星与“S”形品牌徽记，冷峻现代。',
-          en: 'Obsidian gloss black fuselage with contrasting white wingtips and minimalist modern tail logo.',
-        },
+        description: { zh: '机身上部和尾翼为黑色，下部为白色，尾翼有白色 SF 花体标志。图中为 JA01MC。', en: 'Black upper fuselage and tail, white lower fuselage and a white script SF logo. The photo shows JA01MC.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/b/be/Starflyer-ja01mc.jpg',
         scaleModels: [
           {
@@ -6789,10 +6571,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '羽田机场机坪纯黑机身光影特写 (JA03MC)', en: 'StarFlyer A320 Tarmac Profile' },
-        caption: { zh: '静候在停机坪上的星悦 A320，黑色高光机身如黑曜石般折射出机场晨曦。', en: 'JA03MC resting at Haneda tarmac with sleek black reflective fuselage.' },
+        title: { zh: 'JA03MC 羽田机场地面', en: 'JA03MC on the Ground at Haneda' },
+        caption: { zh: '从第二航站楼观景台拍摄的整机侧面照，背景是海面。', en: 'Full side view from the Terminal 2 observation deck with the sea behind.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/b/b6/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%95%E3%83%A9%E3%82%A4%E3%83%A4%E3%83%BC_AIRBUS_A320_JA03MC.jpg',
-        tag: { zh: '机坪光影', en: 'Tarmac' },
+        tag: { zh: '滑行道', en: 'On the Taxiway' },
       },
     ],
   },
@@ -6823,15 +6605,12 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: 'miat-787-standard',
-        name: { zh: '蒙古民航苍穹长生天蓝与风马神驹标准涂装 (EI-MGL)', en: 'MIAT Blue Sky & Wind Horse Livery (EI-MGL)' },
+        name: { zh: '蒙古民航蓝色尾翼与金黄图案涂装 (EI-MGL)', en: 'MIAT Blue Tail & Golden-Yellow Livery (EI-MGL)' },
         type: 'standard',
         yearsActive: '2023 - 至今 / Present',
         operatorId: 'miat_mongolian',
         isRetired: false,
-        description: {
-          zh: '珍珠白机身贯穿蒙古深蓝长生天腰线，垂直尾翼喷绘金色双翼飞马“Hiimori”徽章，充满大草原的辽阔气魄。',
-          en: 'Pearl white body with deep Mongolian sky blue cheatline and golden winged horse crest on tail.',
-        },
+        description: { zh: '白色机身前部有金黄色图案，蓝色尾翼上是金黄色圆形和马头标志。图中为 EI-MGL。', en: 'White fuselage with a golden-yellow motif at the front and a horse-head in a yellow disc on the blue tail. The photo shows EI-MGL.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/3/3c/MIAT_Mongolian_Airlines_Boeing_787-9_EI-MGL.jpg',
         scaleModels: [
           {
@@ -6850,10 +6629,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '法兰克福国际机场跑道降落滑行特写', en: 'MIAT Boeing 787-9 Landing at Frankfurt' },
-        caption: { zh: '执飞洲际长途航线降落法兰克福的 EI-MGL，机尾金色天马在欧洲晴空下格外显眼。', en: 'EI-MGL touching down at Frankfurt on intercontinental service from Ulaanbaatar.' },
+        title: { zh: 'EI-MGL 法兰克福机场准备离港', en: 'EI-MGL Before Departure at Frankfurt' },
+        caption: { zh: '2023 年 8 月 16 日拍摄，准备执飞 OM138 前往乌兰巴托。', en: 'Taken on 16 August 2023 before flight OM138 to Ulaanbaatar.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/a/ab/MIAT_Mongolian_Airlines_Boeing_787-9_FRA_16082023.jpg',
-        tag: { zh: '接地滑行', en: 'Landing' },
+        tag: { zh: '准备离港', en: 'Before Departure' },
       },
     ],
   },
@@ -6884,15 +6663,12 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: 'bki-a320-samui',
-        name: { zh: '曼谷航空苏梅岛阳光海浪波纹标准彩绘 (HS-PPJ)', en: 'Bangkok Airways Tropical Waves Livery (HS-PPJ)' },
+        name: { zh: '曼谷航空蓝白波纹涂装 (HS-PPJ)', en: 'Bangkok Airways Blue Wave Livery (HS-PPJ)' },
         type: 'standard',
         yearsActive: '2008 - 至今 / Present',
         operatorId: 'bangkok_airways',
         isRetired: false,
-        description: {
-          zh: '明快的粉紫、天蓝与墨绿热带海浪波纹贯穿全机，垂尾印有抽象的东方吉祥海鸟展翅图案。',
-          en: 'Tropical ocean waves in cyan, magenta, and blue rolling across the fuselage with soaring bird crest.',
-        },
+        description: { zh: '白色机身后段有深浅蓝色波纹，尾翼为红蓝色弧形标志。图中为 HS-PPJ。', en: 'White fuselage with dark- and light-blue waves toward the rear and a red-and-blue curved tail logo. The photo shows HS-PPJ.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/5/55/Bangkok_Airways%2C_HS-PPJ%2C_Airbus_A320-232_%2846939324164%29.jpg',
         scaleModels: [
           {
@@ -6911,10 +6687,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '曼谷航空海岛彩绘机起飞离地特写', en: 'Bangkok Airways A320 Takeoff' },
-        caption: { zh: '腾空而起的曼谷航空 A320，热带海浪图案在阳光照射下洋溢着度假愉悦。', en: 'A320 climbing into tropical sky showcasing cheerful colorful scheme.' },
+        title: { zh: 'HS-PPJ 空中侧影', en: 'HS-PPJ in the Air' },
+        caption: { zh: '起落架放下的侧面照，来源没有注明地点和起降阶段。', en: 'Side view with gear down; the source does not state the location or phase of flight.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/5/55/Bangkok_Airways%2C_HS-PPJ%2C_Airbus_A320-232_%2846939324164%29.jpg',
-        tag: { zh: '起飞离地', en: 'Takeoff' },
+        tag: { zh: '起落架放下', en: 'Gear Down' },
       },
     ],
   },
@@ -6950,10 +6726,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2013 - 至今 / Present',
         operatorId: 'royal_brunei',
         isRetired: false,
-        description: {
-          zh: '珍珠白机身点缀暖黄与棕褐色流线细带，垂直尾翼印有醒目的黄色 RB 皇家字母徽章，高雅沉静。',
-          en: 'Elegant cream and yellow cheatlines running gracefully to the iconic yellow RB crest on vertical tail.',
-        },
+        description: { zh: '白色机身，下部为深色，黄色尾翼上是黑色皇冠与 RB 标志。图中为 V8-DLA。', en: 'White fuselage with a dark underside and a black crown and RB emblem on the yellow tail. The photo shows V8-DLA.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/c/ce/Royal_Brunei_Airlines%2C_V8-DLA%2C_Boeing_787-8_Dreamliner.jpg',
         scaleModels: [
           {
@@ -6972,10 +6745,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '伦敦希思罗机场停机坪 V8-DLD 特写', en: 'Royal Brunei 787 Parked at Heathrow' },
-        caption: { zh: '执飞旗舰航线抵达伦敦希思罗机场的文莱 787，展现小巧而奢华的东南亚苏丹王国风韵。', en: 'V8-DLD resting at Heathrow terminal after intercontinental flight from Bandar Seri Begawan.' },
+        title: { zh: 'V8-DLD 停在伦敦希思罗机场', en: 'V8-DLD Parked at London Heathrow' },
+        caption: { zh: '2019 年 10 月 31 日隔着围网拍摄。', en: 'Taken through a fence on 31 October 2019.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/5/57/Royal_Brunei_Airlines_%28V8-DLD%29_at_parked_at_Heathrow.jpg',
-        tag: { zh: '机坪停靠', en: 'Tarmac' },
+        tag: { zh: '隔网拍摄', en: 'Through a Fence' },
       },
     ],
   },
@@ -7011,10 +6784,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2012 - 至今 / Present',
         operatorId: 'air_india',
         isRetired: false,
-        description: {
-          zh: '洁白机身以朱红与灿金细线环绕，每个舷窗四周喷绘传统红白相间的印度古宫殿拱门花纹，独一无二。',
-          en: 'Signature red palace arch frames surrounding every passenger window, accompanied by the Konark sun wheel tail logo.',
-        },
+        description: { zh: '白色机身，舷窗周围为红色拱窗图案，尾翼为红橙色太阳轮图案。图中为 VT-ANB。', en: 'White fuselage with red arch motifs around the windows and a red-and-orange sun-wheel tail. The photo shows VT-ANB.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/2/20/Air_India_787-8_%28VT-ANB%29.jpg',
         scaleModels: [
           {
@@ -7033,10 +6803,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '东京成田机场跑道降落侧面特写', en: 'Air India 787 Landing at Narita' },
-        caption: { zh: 'VT-ANB 降落东京成田机场，机窗上一字排开的印度传统宫殿窗棂在日光下极为醒目。', en: 'VT-ANB on touchdown showing the remarkable palace window livery pattern.' },
+        title: { zh: 'VT-ANB 东京成田机场空中侧影', en: 'VT-ANB in the Air at Tokyo Narita' },
+        caption: { zh: '起落架放下，舷窗周围可见红色拱窗图案。', en: 'Gear down, with red arch motifs around the windows.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/f/f9/Air_India_Boeing_787-8_VT-ANB_NRT_%2815922475860%29.jpg',
-        tag: { zh: '跑道降落', en: 'Landing' },
+        tag: { zh: '进近降落', en: 'On Approach' },
       },
     ],
   },
@@ -7072,10 +6842,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2014 - 至今 / Present',
         operatorId: 'srilankan_airlines',
         isRetired: false,
-        description: {
-          zh: '垂尾印有红黄蓝绿四色绚丽开屏孔雀，洁白机身配以深邃蔚蓝海浪线条与金色尾翎点缀。',
-          en: 'Vibrant peacock plume crest on the vertical tail with dark navy and teal ocean dynamic ribbons.',
-        },
+        description: { zh: '标准涂装的尾翼为彩色孔雀图案。注意：图中的 4R-ALT 是 A330-200，不是 A330-300，从正前方看不到尾翼图案。', en: 'The standard scheme has a colourful peacock on the tail. Note: 4R-ALT in the photo is an A330-200, not an A330-300, and the tail artwork is hidden from the front.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/3/34/Front_Sri_Lankan_A330_4R-ALT_Chennai_Jul25_R16_07941.jpg',
         scaleModels: [
           {
@@ -7094,10 +6861,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '金奈国际机场滑行侧面孔雀机尾特写', en: 'SriLankan A330-300 Taxiing Profile' },
-        caption: { zh: '在南亚阳光下滑行起飞的 4R-ALT，五彩孔雀羽翼在蓝天映衬下光彩夺目。', en: '4R-ALT taxiing under bright sunlight showing its rich Ceylon heritage.' },
+        title: { zh: 'A330-200 (4R-ALT) 金奈机场推出', en: 'A330-200 (4R-ALT) Pushback at Chennai' },
+        caption: { zh: '从正前方拍摄，牵引车正在推飞机。注意：这是 A330-200，不是 A330-300。', en: 'Head-on view with a tug at the nose. Note: this is an A330-200, not an A330-300.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/3/34/Front_Sri_Lankan_A330_4R-ALT_Chennai_Jul25_R16_07941.jpg',
-        tag: { zh: '机坪滑行', en: 'Taxiing' },
+        tag: { zh: '推出', en: 'Pushback' },
       },
     ],
   },
@@ -7128,15 +6895,12 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: 'tma-dhc6-sunshine',
-        name: { zh: '马尔代夫水上飞机经典艳红金黄骄阳涂装', en: 'TMA Tropical Sunshine Red & Yellow Livery' },
+        name: { zh: '马尔代夫水上飞机红白涂装', en: 'Trans Maldivian Airways Red & White Livery' },
         type: 'standard',
         yearsActive: '1998 - 至今 / Present',
         operatorId: 'trans_maldivian',
         isRetired: false,
-        description: {
-          zh: '高饱和度暖黄色机身镶嵌鲜红斑块与天蓝流线，双浮筒配有登机舷梯，在碧海蓝天中极具辨识度。',
-          en: 'High-visibility tropical red, yellow and blue livery with twin water floats tailored for oceanic lagoon landings.',
-        },
+        description: { zh: '白色机身配红色条带，红色尾翼上是灰色圆形 tma 标志，机身下装有双浮筒。', en: 'White fuselage with a red band, a grey round tma logo on the red tail and twin floats.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/3/35/DHC-6_Twin_Otter_floatplanes_%28Trans_Maldivian_Airways%29.JPG',
         scaleModels: [
           {
@@ -7155,10 +6919,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '马累国际机场水上机坪群机停泊壮景', en: 'Trans Maldivian Seaplanes at Male Water Docks' },
-        caption: { zh: '停泊在马累水上机码头的红黄双水獭机群，犹如浮在印度洋绿松石潟湖上的轻舟。', en: 'Fleet of Twin Otters docked at Male seaplane terminal ready for atoll transfer.' },
+        title: { zh: '马累机场水上码头的双水獭机群', en: 'Twin Otters at the Malé Seaplane Dock' },
+        caption: { zh: '多架红白色双水獭停在码头旁。', en: 'Several red-and-white Twin Otters at the dock.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/3/35/DHC-6_Twin_Otter_floatplanes_%28Trans_Maldivian_Airways%29.JPG',
-        tag: { zh: '水上停泊', en: 'Water Dock' },
+        tag: { zh: '水上停泊', en: 'At the Dock' },
       },
     ],
   },
@@ -7194,10 +6958,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2004 - 至今 / Present',
         operatorId: 'drukair',
         isRetired: false,
-        description: {
-          zh: '以不丹国旗金黄（象征世俗王权）与亮橙（象征藏传佛教精神）为底色，垂尾绘有手握珠宝腾空飞跃的纯白雷龙。',
-          en: 'Bhutan national flag yellow and orange diagonal fields with the majestic white dragon clutching jewels on the tail.',
-        },
+        description: { zh: '白色机身，深蓝色机腹，黄橙两色尾翼上是白色雷龙。图中为 A5-RGG。', en: 'White fuselage with a dark-blue belly and a white dragon on the yellow-and-orange tail. The photo shows A5-RGG.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/d/d9/A5-RGG_-_Airbus_A319-115_-_Drukair_-_VGHS.jpg',
         scaleModels: [
           {
@@ -7216,10 +6977,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '帕罗机场雪峰峡谷间停泊特写', en: 'Drukair A319 at Paro Valley Airport' },
-        caption: { zh: '停泊在帕罗机场的不丹 A319，身后是层峦叠嶂的喜马拉雅崇山峻岭与传统藏式宗堡建筑。', en: 'A5-RGG resting against the breathtaking backdrop of Himalayan valley mountains.' },
+        title: { zh: 'A5-RGG 左侧发动机与机身（帕罗机场）', en: 'A5-RGG Left Engine and Fuselage at Paro' },
+        caption: { zh: '从侧后方拍摄，背景是不丹风格的航站楼和长有树木的山坡。', en: 'Seen from the rear quarter with the Bhutanese-style terminal and wooded hills behind.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/5/53/Drukair_-_A5-RGG_-_Airbus_A319_-_Left_Engine_plus_Body_-_Paro_Airport.jpg',
-        tag: { zh: '高原峡谷', en: 'Himalayas' },
+        tag: { zh: '帕罗机场', en: 'Paro' },
       },
     ],
   },
@@ -7255,10 +7016,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2015 - 至今 / Present',
         operatorId: 'oman_air',
         isRetired: false,
-        description: {
-          zh: '珍珠白机身流淌深邃绿松石青蓝波纹，垂直尾翼印有金色漩涡状阿拉伯乳香烟气徽标，奢华低调。',
-          en: 'Turquoise ocean blue cheatlines with swirling golden incense smoke emblem on vertical fin.',
-        },
+        description: { zh: '白色机身后段和机腹为蓝绿色，配白、金色弧线，尾翼为蓝绿底白色标志。图中为 A4O-SF。', en: 'White fuselage with a turquoise rear and belly, white and gold curves and a white emblem on the turquoise tail. The photo shows A4O-SF.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/7/7b/Oman_Air_%28A4O-SF%29_Boeing_787-9_Dreamliner_%2839294%29.jpg',
         scaleModels: [
           {
@@ -7277,10 +7035,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '阿曼航空波音 787-9 降落滑行特写', en: 'Oman Air Boeing 787-9 Profile' },
-        caption: { zh: 'A4O-SF 在欧洲枢纽跑道滑行，绿松石与纯白机身在阳光下显现阿拉伯海湾独特的高贵质感。', en: 'A4O-SF taxiing showing the rich turquoise wave design.' },
+        title: { zh: 'A4O-SF 空中照', en: 'A4O-SF in the Air' },
+        caption: { zh: '起落架放下，可见蓝绿色机腹。来源没有注明地点。', en: 'Gear down, showing the turquoise belly; the source does not give the location.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/7/7b/Oman_Air_%28A4O-SF%29_Boeing_787-9_Dreamliner_%2839294%29.jpg',
-        tag: { zh: '滑行起飞', en: 'Taxi' },
+        tag: { zh: '起落架放下', en: 'Gear Down' },
       },
     ],
   },
@@ -7316,10 +7074,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2015 - 至今 / Present',
         operatorId: 'ktmb',
         isRetired: false,
-        description: {
-          zh: '银灰金属质感底色，车头点缀亮丽的金黄色护目镜线条与深蓝侧带，车窗采用全通式墨镜防晒玻璃设计。',
-          en: 'Sleek aerodynamic silver and grey body accented with bright yellow goggles mask and KTM blue waistband.',
-        },
+        description: { zh: '灰蓝色车身，车头为黄色。图中为华都牙也附近的远景。', en: 'Grey-blue body with a yellow front. The photo is a distant view at Batu Gajah.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/a/a3/ETS_201_KTM_Class_93_Batu_Gajah.jpg',
         scaleModels: [
           {
@@ -7338,10 +7093,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '马来西亚霹雳州华都牙也站进站特写', en: 'ETS Class 93 Arriving at Batu Gajah' },
-        caption: { zh: '由吉隆坡疾驰而来的 ETS 201 缓缓停靠站台，展现现代米轨高速动车组流畅的气动线条。', en: 'ETS 201 arriving at Batu Gajah station along the electrified double track.' },
+        title: { zh: 'ETS Class 93 在华都牙也', en: 'ETS Class 93 at Batu Gajah' },
+        caption: { zh: '从远处拍摄，列车在厂房和油罐车前方的线路上。来源对编组号有 201 和 202 两种写法。', en: 'Seen from a distance in front of sheds and tank wagons. The source gives both 201 and 202 as the set number.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/a/a3/ETS_201_KTM_Class_93_Batu_Gajah.jpg',
-        tag: { zh: '列车站台', en: 'Station' },
+        tag: { zh: '场站远景', en: 'Yard View' },
       },
     ],
   },
@@ -7372,15 +7127,12 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: 'vnr-d19e-tri-color',
-        name: { zh: '越南铁路红白蓝三色统一特快涂装 (D19E-916)', en: 'Vietnam Railways Classic Red, White & Blue Livery' },
+        name: { zh: '越南铁路蓝紫红涂装 (D19E-968)', en: 'Vietnam Railways Blue & Purple-Red Livery (D19E-968)' },
         type: 'standard',
         yearsActive: '2002 - 至今 / Present',
         operatorId: 'vietnam_railways',
         isRetired: false,
-        description: {
-          zh: '前脸为醒目的热带亮黄色警示线条，车身侧面贯穿深海蓝与正红双腰线，车头嵌有金色越南铁路 VNR 飞轮徽章。',
-          en: 'Distinctive tropical yellow nose with red and blue side stripes and Vietnam Railways winged logo.',
-        },
+        description: { zh: '上部蓝色、下部紫红色，中间有白线，底部有黄线，车头为灰白色。图中为岘港的 D19E-968。', en: 'Blue above and purple-red below with white and yellow lines and a pale-grey front. The photo shows D19E-968 in Da Nang.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/4/45/D19E-968_Da_Nang.jpg',
         scaleModels: [
           {
@@ -7399,10 +7151,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: 'D19E-936 机车牵引旅客列车前脸特写', en: 'Vietnam Railways D19E-936 Locomotive Nose' },
-        caption: { zh: 'D19E-936 机车车头醒目的黄色防撞条与红白蓝越铁制式涂装，展现坚固耐用的工业美感。', en: 'Close up of D19E-936 showing rugged front nose design and VNR crest.' },
+        title: { zh: 'D19E-963 通过道口', en: 'D19E-963 at a Level Crossing' },
+        caption: { zh: '从侧面拍摄的机车，车号牌为 D19E-963（来源标题写作 936）。', en: 'Side view of the locomotive; its number plate reads D19E-963, although the source title says 936.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/4/42/Vietnam_Railways_D19E_-_936.jpg',
-        tag: { zh: '机车前脸', en: 'Locomotive' },
+        tag: { zh: '道口通过', en: 'At a Crossing' },
       },
     ],
   },
@@ -7438,10 +7190,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2012 - 至今 / Present',
         operatorId: 'kai_indonesia',
         isRetired: false,
-        description: {
-          zh: '白色车身饰以醒目的深蓝与鲜橙两色交织波浪条纹，双端方形驾驶室配大视野防眩风挡。',
-          en: 'White body with bold dark navy and vibrant orange dynamic ribbons across both cab sides.',
-        },
+        description: { zh: '白色车身，中部有橙色块面，两端有蓝橙色线条标志。图中为 CC206 13 31。', en: 'White body with an orange centre section and blue-and-orange line logos at the ends. The photo shows CC206 13 31.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/1/11/Purwokerto_Indonesia_Train-at-Purwokerto-Station-01.jpg',
         scaleModels: [
           {
@@ -7499,10 +7248,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2012 - 至今 / Present',
         operatorId: 'sri_lanka_railways',
         isRetired: false,
-        description: {
-          zh: '整列车身喷涂纯正浓郁的海蓝色，窗线嵌以纯白与金黄细带，两端圆润机车头在茶山云海中犹如一道蓝色清流。',
-          en: 'All-over vibrant oceanic blue body with crisp white and gold side stripes, iconic across Ceylon tea hills.',
-        },
+        description: { zh: '蓝色车身，车头为黑色。图中为 S12 925。', en: 'Blue body with a black front. The photo shows S12 925.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/e/e4/Class_S12.jpg',
         scaleModels: [
           {
@@ -7521,10 +7267,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '高山茶园埃拉 (Ella) 附近九拱桥飞驰绝景', en: 'Sri Lanka Blue Train crossing Demodara Viaduct' },
-        caption: { zh: '蓝色 Class S12 列车穿越殖民时代百年英式石砌九拱桥，云雾缭绕于锡兰红茶梯田，如画卷般诗意。', en: 'Class S12 gliding majestically across Demodara Nine Arch Bridge amid lush tea hills.' },
+        title: { zh: 'S12 931 通过埃拉附近的九拱桥', en: 'S12 931 on the Nine Arch Bridge near Ella' },
+        caption: { zh: '从高处远拍的列车，周围是绿色山林。', en: 'The train from above, surrounded by green hills.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/6/62/SL_Demodara_near_Ella_asv2020-01_img02.jpg',
-        tag: { zh: '九拱桥绝景', en: 'Nine Arch Bridge' },
+        tag: { zh: '九拱桥', en: 'Nine Arch Bridge' },
       },
     ],
   },
@@ -7560,10 +7306,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2003 - 至今 / Present',
         operatorId: 'kazakhstan_railways_ktz',
         isRetired: false,
-        description: {
-          zh: '银白不锈钢车身搭配哈萨克斯坦国旗特有的天蓝色腰带与金黄色雄鹰太阳图腾线条，低重心矮车体极具动感。',
-          en: 'Steppe sky blue dynamic ribbon along silver stainless steel body with golden sun and eagle accents.',
-        },
+        description: { zh: '灰白色车身，端部和下部为蓝色，配橙黄色斜带。', en: 'Pale-grey body with blue ends and lower sides and an orange-yellow diagonal band.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/f/f7/Talgo_200_Tulpar%2C_Almaty_%28P1180169%29.jpg',
         scaleModels: [
           {
@@ -7582,10 +7325,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '阿拉木图 2 号火车站停靠的图尔根号车组', en: 'Tulpar-Talgo Train at Almaty-2 Station' },
-        caption: { zh: '停靠在阿拉木图车站站台的 Tulpar-Talgo 列车，低矮的流线型车厢在中亚宽轨铁道线上格外突出。', en: 'Tulpar-Talgo resting at Almaty terminal after traversing the vast Kazakh steppe.' },
+        title: { zh: 'Tulpar-Talgo 端部车厢在阿拉木图 2 号站', en: 'Tulpar-Talgo End Car at Almaty-2' },
+        caption: { zh: '停在站场线路上，可见蓝色端部和橙黄色斜带。', en: 'Standing on station tracks, showing the blue end and orange-yellow band.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/f/f7/Talgo_200_Tulpar%2C_Almaty_%28P1180169%29.jpg',
-        tag: { zh: '车站月台', en: 'Platform' },
+        tag: { zh: '端部车厢', en: 'End Car' },
       },
     ],
   },
@@ -7616,15 +7359,12 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: 'joy-air-ma60-standard',
-        name: { zh: '幸福航空经典红黄双色喜庆飘带涂装', en: 'Joy Air Red & Golden Ribbon Standard Livery' },
+        name: { zh: '幸福航空中央人民广播电台主题涂装', en: 'Joy Air China National Radio Livery' },
         type: 'standard',
         yearsActive: '2008 - 至今 / Present',
         operatorId: 'joy_air',
         isRetired: false,
-        description: {
-          zh: '纯白机身搭配象征吉祥如意的红黄双色流线型飘带，垂直尾翼喷涂祥云彩带幸福航空红白航徽。',
-          en: 'Pure white fuselage adorned with festive red and yellow flowing ribbon waves and auspicious cloud tail fin.',
-        },
+        description: { zh: '白色机身配红色下部和红色尾翼，印有 CNR 和“中央人民广播电台”字样，尾翼有“70年”标志。', en: 'White fuselage with red lower sides and tail, CNR and China National Radio titles and a "70 years" mark.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/4/44/Joy_Air_Xian_MA-60_at_Hefei_Airport.jpg',
         scaleModels: [
           {
@@ -7643,16 +7383,16 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '合肥新桥国际机场停机坪上的幸福航空新舟60真机', en: 'Joy Air MA-60 at Hefei Xinqiao International Airport' },
-        caption: { zh: '幸福航空新舟60真机停靠于合肥机场停机坪准备迎接旅客，高单翼与两具普惠PW127J涡桨发动机结构清晰。', en: 'Joy Air MA-60 airliner in real active service at Hefei Airport, showing high-wing turboprop structure.' },
+        title: { zh: '幸福航空新舟60 在合肥新桥机场', en: 'Joy Air MA60 at Hefei Xinqiao' },
+        caption: { zh: '红白色的中央人民广播电台主题涂装，飞机在地面。', en: 'On the ground in the red-and-white China National Radio livery.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/4/44/Joy_Air_Xian_MA-60_at_Hefei_Airport.jpg',
-        tag: { zh: '停机坪实拍', en: 'Apron' },
+        tag: { zh: '合肥机场', en: 'Hefei' },
       },
       {
-        title: { zh: '西安咸阳国际机场停机坪上的 B-3452 号真机', en: 'Joy Air MA-60 B-3452 at Xi\'an Xianyang Airport' },
-        caption: { zh: '幸福航空新舟60（注册号 B-3452）在西安咸阳国际机场站坪进行过站维护与旅客登机，真实展现国产涡桨客机硬朗机身。', en: 'B-3452 serviced on the tarmac at Xi\'an Xianyang Airport, displaying red and yellow ribbon livery.' },
+        title: { zh: 'B-3452 在西安咸阳机场', en: 'B-3452 at Xi\'an Xianyang' },
+        caption: { zh: '雾霾中的整机侧面照，蓝色尾翼。', en: 'Full side view in haze with a blue tail.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/b/bb/B-3452_Yunshuji_Y7_-_MA60_Joy_Air_%287338337180%29.jpg',
-        tag: { zh: '过站维护', en: 'Maintenance' },
+        tag: { zh: '地面侧影', en: 'On the Ground' },
       },
       {
         title: { zh: '郑州新郑机场空域五边进近空降中的 B-3476 号真机', en: 'B-3476 on Final Approach into Zhengzhou CGO' },
@@ -7689,15 +7429,12 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: 'uni-air-atr72-green-orange',
-        name: { zh: '立荣航空长荣墨绿与活力橙经典涂装 (B-17003)', en: 'UNI Air Evergreen Green & Orange Livery (B-17003)' },
+        name: { zh: '立荣航空绿白涂装 (B-17003)', en: 'UNI Air Green & White Livery (B-17003)' },
         type: 'standard',
         yearsActive: '2012 - 至今 / Present',
         operatorId: 'uni_air',
         isRetired: false,
-        description: {
-          zh: '经典长荣墨绿底色，机侧贯穿跃动的亮橙色飞扬线条，垂直尾翼印有立荣航空绿橙罗盘航徽。',
-          en: 'Signature evergreen green fuselage with dynamic orange swoosh line and UNI Air compass tail logo.',
-        },
+        description: { zh: '白色机身，后段和尾翼为绿色。图中 B-17003 在台北松山机场，后方是长荣航空客机。', en: 'White fuselage with a green rear and tail. The photo shows B-17003 at Taipei Songshan with an EVA Air jet behind.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/2/20/UNI_Air_ATR_72-600_B-17003_landing_at_Taipei_Songshan_April_2026.jpg',
         scaleModels: [
           {
@@ -7716,10 +7453,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '台北松山机场 10 跑道进近降落特写 (B-17003)', en: 'UNI Air ATR 72-600 on Final Approach at Taipei Songshan' },
-        caption: { zh: '立荣航空 ATR 72-600 客机对准台北松山机场跑道平稳接地，六叶螺旋桨与墨绿机腹线条分明。', en: 'B-17003 touching down smoothly at Taipei Songshan Airport, showing its six-blade propeller blades and green livery.' },
+        title: { zh: 'B-17003 降落台北松山机场', en: 'B-17003 Landing at Taipei Songshan' },
+        caption: { zh: '从高处远拍，后方是长荣航空客机和市区楼房。', en: 'A distant view from above with an EVA Air jet and city buildings behind.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/2/20/UNI_Air_ATR_72-600_B-17003_landing_at_Taipei_Songshan_April_2026.jpg',
-        tag: { zh: '跑道接地', en: 'Touchdown' },
+        tag: { zh: '松山机场远景', en: 'Songshan' },
       },
     ],
   },
@@ -7777,10 +7514,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '全日空 Dash 8 Q400 地面滑行姿态特写', en: 'ANA Wings Dash 8 Q400 Taxiing on Apron' },
-        caption: { zh: '细长优雅的机身搭配高单翼布局与两具巨大复合材料六叶螺旋桨引擎，身披 ANA 蓝白经典涂装。', en: 'JA846A taxiing smoothly, showing its high-wing architecture and six-bladed composite props.' },
+        title: { zh: 'JA846A 大阪伊丹机场起飞', en: 'JA846A Taking Off from Osaka Itami' },
+        caption: { zh: '2007 年 4 月 29 日拍摄，飞机刚刚离地。', en: 'Taken on 29 April 2007 as the aircraft lifts off.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/6/62/All_Nippon_Airways_-_ANA_%28Air_Nippon_Network%29_Bombardier_DHC-8-402_Q400_JA846A.jpg',
-        tag: { zh: '机身侧视', en: 'Side View' },
+        tag: { zh: '离地', en: 'Lift-Off' },
       },
     ],
   },
@@ -7811,15 +7548,12 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: 'klm-77w-orange-pride',
-        name: { zh: '荷兰国家队与奥运荣耀橙蓝渐变涂装 (PH-BVA)', en: 'Orange Pride Gradient National Flag Livery (PH-BVA)' },
+        name: { zh: '橙色荣耀 (Orange Pride) 橙蓝渐变涂装 (PH-BVA)', en: 'Orange Pride Orange-to-Blue Livery (PH-BVA)' },
         type: 'special',
         yearsActive: '2016 - 至今 / Present',
         operatorId: 'klm',
         isRetired: false,
-        description: {
-          zh: '前机身喷涂烈焰亮橙色，向后渐变晕染过渡为 KLM 经典皇家天蓝，腰线嵌入红白蓝荷兰三色国旗旗带。',
-          en: 'Fiery national orange at the nose smoothly fading into KLM sky blue, accented by the Dutch tricolor ribbon.',
-        },
+        description: { zh: '前机身为橙色，向后渐变为 KLM 蓝色，尾翼为白底蓝色 KLM 标志。图中为 PH-BVA。', en: 'Orange forward fuselage fading into KLM blue, with the blue KLM logo on a white tail. The photo shows PH-BVA.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/d/db/PH-BVA_KLM_Royal_Dutch_Airlines_%22Orange_Pride%22_%2829069382963%29_%282%29.jpg',
         scaleModels: [
           {
@@ -7838,10 +7572,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '橙色荣耀在阿姆斯特丹史基浦机场起飞爬升', en: 'Orange Pride Climbing Out of Amsterdam Schiphol' },
-        caption: { zh: 'PH-BVA 昂首升空，由橙至蓝渐变机腹与巨型 GE90 引擎在天空中极具视觉冲击力。', en: 'PH-BVA banking into the sky after takeoff, showcasing its orange nose and colossal GE90 engines.' },
+        title: { zh: 'PH-BVA 接地', en: 'PH-BVA Touching Down' },
+        caption: { zh: '主轮接地冒出烟雾，背景机库有 EVERGREEN 字样。来源没有注明机场。', en: 'Smoke from the main wheels at touchdown; a hangar behind is marked EVERGREEN. The source does not name the airport.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/f/f8/PH-BVA_%2836213764603%29.jpg',
-        tag: { zh: '昂首爬升', en: 'Climbing' },
+        tag: { zh: '接地', en: 'Touchdown' },
       },
     ],
   },
@@ -7877,10 +7611,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2005 - 至今 / Present',
         operatorId: 'meitetsu',
         isRetired: false,
-        description: {
-          zh: '前脸与车身采用纯白高光漆底，驾驶室风挡与侧面车窗饰以深邃宝蓝与天蓝双色条带，车侧喷涂 μ-SKY 银色标识。',
-          en: 'Pure white body accented by deep ocean blue and sky blue ribbons, with sleek silver μ-SKY logos.',
-        },
+        description: { zh: '白色车身配蓝色块面，车头为黑色，中间是印有 centrair 字样的银色门。图中为 2001 号。', en: 'White body with blue panels and a black front with a silver centrair door. The photo shows car 2001.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/f/f3/Nagoya_Railway_2000.jpg',
         scaleModels: [
           {
@@ -7899,10 +7630,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '名铁 2000系（2003F）干线快速飞驰特写', en: 'Meitetsu Series 2000 (2003F) Running on Mainline' },
-        caption: { zh: '纯白低风阻车头点缀宝蓝窗带，两组 4 节重联穿行于爱知县平原铁道。', en: 'Series 2000 EMU gliding across Aichi prefecture on its express run to Centrair.' },
+        title: { zh: '2003F “蓝色 μ-SKY”行驶照', en: '2003F "Blue μ-SKY" Running' },
+        caption: { zh: '整列为蓝色涂装，车头贴有名铁 130 周年标志，拍摄于名和至聚乐园之间。', en: 'In all-blue livery with a Meitetsu 130th anniversary mark, between Nawa and Shurakuen.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/4/44/%E5%90%8D%E9%89%842000%E7%B3%BB%E9%9B%BB%E8%BB%8A%EF%BC%882003F%EF%BC%89_%E3%83%96%E3%83%AB%E3%83%BC%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B9%E3%82%AB%E3%82%A4.jpg',
-        tag: { zh: '快速飞驰', en: 'Running' },
+        tag: { zh: '蓝色 μ-SKY', en: 'Blue μ-SKY' },
       },
     ],
   },
@@ -7933,15 +7664,12 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: 'air-china-748-flag-livery',
-        name: { zh: '国航经典红蓝双腰线与国旗金凤凰旗舰涂装 (B-2479)', en: 'Air China Classic Red-Blue Waistband & National Flag Livery (B-2479)' },
+        name: { zh: '国航蓝色腰线与国旗标准涂装 (B-2479)', en: 'Air China Blue Cheatline & Flag Livery (B-2479)' },
         type: 'standard',
         yearsActive: '2014 - 至今 / Present',
         operatorId: 'air_china',
         isRetired: false,
-        description: {
-          zh: '白色机身贯穿经典蓝红双色双腰线，驾驶舱舷窗下喷涂五星红旗，尾翼为吉祥如意红底金凤凰祥瑞航徽。',
-          en: 'Timeless white fuselage with classic blue and red pinstripes, PRC national flag, and the golden VIP Phoenix tail.',
-        },
+        description: { zh: '白色机身配蓝色腰线，前部有五星红旗。图中 B-2479 在跑道上，尾翼不在画面内。', en: 'White fuselage with blue cheatlines and the national flag near the front. The photo shows B-2479 on a runway; the tail is outside the frame.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/d/d6/Boeing_747-89L_-_B-2479_from_Chinese_government_during_take_off_at_LFBT_airport.jpg',
         scaleModels: [
           {
@@ -7960,10 +7688,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '国航 747-8I (B-2479) 喀山机场停机坪停靠特写', en: 'Air China B-2479 Parked at Kazan Airport' },
-        caption: { zh: '身披凤凰金标与国旗的国宾机队旗舰优雅停泊于国际空港站坪，四台巨型 GEnx 引擎气势磅礴。', en: 'B-2479 resting majestically on the tarmac in Kazan, showcasing its stretched upper deck.' },
+        title: { zh: 'B-2479 在喀山机场', en: 'B-2479 at Kazan' },
+        caption: { zh: '2024 年金砖峰会期间拍摄的整机侧面照，尾翼为红色凤凰标志。', en: 'Full side view taken during the 2024 BRICS summit, with the red phoenix on the tail.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/c/cb/Air_China_Boeing_747-8_%28B-2479%29_in_Kazan.jpg',
-        tag: { zh: '停机坪站坪', en: 'Tarmac' },
+        tag: { zh: '喀山机场', en: 'Kazan' },
       },
     ],
   },
@@ -7999,10 +7727,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2018 - 至今 / Present',
         operatorId: 'china_eastern',
         isRetired: false,
-        description: {
-          zh: '极简主义纯白机身搭配黑框“墨镜侠”挡风玻璃，机尾为红蓝色燕子展翅高飞圆标航徽。',
-          en: 'Clean minimalist white livery with iconic carbon sunglasses cockpit and the red-and-blue swallow tail fin.',
-        },
+        description: { zh: '白色机身，黑框驾驶舱风挡，尾翼为红蓝色燕子标志。图中为 B-304D。', en: 'White fuselage with a black cockpit mask and a red-and-blue swallow on the tail. The photo shows B-304D.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/8/84/B-304D%40PEK_%2820181217131157%29.jpg',
         scaleModels: [
           {
@@ -8021,8 +7746,8 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '北京首都国际机场 (PEK) 滑行中的 B-304D 首架机', en: 'B-304D Taxiing at Beijing Capital International Airport' },
-        caption: { zh: '全新交付初期的东航 A350-900 在首都机场滑行道平稳滑行，墨镜侠驾驶舱与 Trent XWB 引擎细节纤毫毕现。', en: 'China Eastern\'s first A350-900 B-304D captured during taxiing at PEK with immaculate white finish.' },
+        title: { zh: 'B-304D 北京首都机场滑行', en: 'B-304D Taxiing at Beijing Capital' },
+        caption: { zh: '2018 年 12 月 17 日拍摄，执飞前往上海虹桥的航班。', en: 'Taken on 17 December 2018 on a flight to Shanghai Hongqiao.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/8/84/B-304D%40PEK_%2820181217131157%29.jpg',
         tag: { zh: '地面滑行', en: 'Taxiing' },
       },
@@ -8082,10 +7807,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '上海迪士尼米奇米妮彩绘客机在停机坪整装待发', en: 'China Eastern Disney A330 on the Tarmac' },
-        caption: { zh: '机身彩绘上可爱的米奇与米妮笑容灿烂，底色由东航白自然晕染入迪士尼蔚蓝天际。', en: 'B-6507 shining on the tarmac, showcasing its vivid Disney illustrations.' },
+        title: { zh: 'B-6507 上海迪士尼彩绘机地面侧影', en: 'B-6507 Shanghai Disney Resort Livery on the Ground' },
+        caption: { zh: '蓝色机身前部绘有米奇和米妮，后部为城堡图案。', en: 'Blue fuselage with Mickey and Minnie at the front and the castle at the rear.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/a/ad/China_Eastern_Airlines_%28Shanghai_Disney_Resort_livery%29%2C_B-6507%2C_Airbus_A330-343_%2847637319401%29.jpg',
-        tag: { zh: '彩绘特写', en: 'Livery Detail' },
+        tag: { zh: '整机侧面', en: 'Side View' },
       },
     ],
   },
@@ -8121,10 +7846,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2013 - 至今 / Present',
         operatorId: 'eva_air',
         isRetired: false,
-        description: {
-          zh: '白色机身铺陈 19 位三丽鸥明星角色手拉手欢聚图案，机尾融合长荣墨绿罗盘标与彩绘星辰。',
-          en: 'Whimsical depiction of 19 Sanrio characters holding hands along the 73-meter fuselage, paired with EVA Air green tail.',
-        },
+        description: { zh: '注意：图中的 B-16701 是星空联盟涂装，白色机身、黑色尾翼，不是 Hello Kitty 彩绘。', en: 'Note: B-16701 in the photo wears the white Star Alliance livery with a black tail, not the Hello Kitty livery.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/b/ba/Eva_Air_Boeing_777-300ER_B-16701_%2850859896286%29.jpg',
         scaleModels: [
           {
@@ -8143,10 +7865,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: 'Hello Kitty 牵手机在桃园国际机场滑行特写', en: 'Hello Kitty Hand-in-Hand Taxiing at Taoyuan' },
-        caption: { zh: '巨型双发 777-300ER 机身两舷栩栩如生的三丽鸥全明星牵手彩绘，与长荣墨绿机尾交相辉映。', en: 'B-16701 gleaming under the sunlight, showcasing the beloved characters holding hands.' },
+        title: { zh: 'B-16701 星空联盟涂装', en: 'B-16701 in Star Alliance Livery' },
+        caption: { zh: '注意：图中是星空联盟涂装，不是 Hello Kitty 彩绘。来源没有注明机场。', en: 'Note: this is the Star Alliance livery, not the Hello Kitty one. The source does not name the airport.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/b/ba/Eva_Air_Boeing_777-300ER_B-16701_%2850859896286%29.jpg',
-        tag: { zh: '机身彩绘', en: 'Livery Detail' },
+        tag: { zh: '星空联盟涂装', en: 'Star Alliance' },
       },
     ],
   },
@@ -8204,10 +7926,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: 'E6系 Z14 编组在东北本线高速飞驰特写', en: 'Series E6 Z14 Running on Tohoku Shinkansen' },
-        caption: { zh: '鲜红车顶与犀利车头划过绿野，展现日本迷你新干线顶级工业美学与空气动力学成果。', en: 'Series E6 Z14 speeding along the tracks with vibrant red canopy slicing through the air.' },
+        title: { zh: 'E6 系 Z14 编组驶入大宫站', en: 'E6 Set Z14 Entering Omiya' },
+        caption: { zh: '担当小町 6 号前往东京，车头和车顶为红色。', en: 'Working Komachi 6 to Tokyo, with a red nose and roof.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/8/87/Series-E6_Z14_Komachi.jpg',
-        tag: { zh: '高速飞驰', en: 'High Speed' },
+        tag: { zh: '进站', en: 'Arriving' },
       },
     ],
   },
@@ -8265,10 +7987,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '285系日出特急双层车体破晓清晨疾驰', en: 'Series 285 Sunrise Express Gliding at Dawn' },
-        caption: { zh: '红黄暖色涂装与双层圆拱车窗在晨光中穿行，车头标志性的金光日出圆形徽章格外醒目。', en: 'Series 285 running smoothly along the coastline at dawn, glowing with sunrise colors.' },
+        title: { zh: '285 系日出濑户行驶在予赞线', en: 'Series 285 Sunrise Seto on the Yosan Line' },
+        caption: { zh: '拍摄于国分至端冈之间，车头有 SUNRISE EXPRESS 标志。', en: 'Taken between Kokubu and Hashioka, with the SUNRISE EXPRESS mark on the front.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/3/39/JRW_Series_285_Sunrise_Seto.jpg',
-        tag: { zh: '清晨飞驰', en: 'At Dawn' },
+        tag: { zh: '予赞线', en: 'Yosan Line' },
       },
     ],
   },
@@ -8304,10 +8026,7 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2002 - 至今 / Present',
         operatorId: 'china_railway',
         isRetired: false,
-        description: {
-          zh: '整车身披热烈的深红色（枣红色），车身两侧点缀两道纯白反光提速飘带，车头悬挂金黄色金属中国铁路路徽。',
-          en: 'Vibrant jujube red body with pure white speed lines, golden CR emblem on the aerodynamic sloped cab.',
-        },
+        description: { zh: '车身下部和车头为红色，上部两侧为白色。图中为深圳的 SS9 0158。', en: 'Red front and lower body with white upper sides. The photo shows SS9 0158 in Shenzhen.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/5/57/China_Railways_SS9G_0158.jpg',
         scaleModels: [
           {
@@ -8326,10 +8045,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: 'SS9G 0158 号机车牵引特快客车编组出站', en: 'SS9G 0158 Departing Station with Express Train' },
-        caption: { zh: '标志性大红枣车头在干线上平稳进路，圆润流线倾角与车头中国铁路路徽彰显准高速时代风采。', en: 'SS9G 0158 cruising along the mainline with passenger cars, showcasing its rounded aerodynamic nose.' },
+        title: { zh: 'SS9 0158 号机车在深圳', en: 'SS9 0158 in Shenzhen' },
+        caption: { zh: '画面中只有机车，没有牵引客车。', en: 'Only the locomotive is in the frame, with no coaches.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/5/57/China_Railways_SS9G_0158.jpg',
-        tag: { zh: '机车出站', en: 'Departure' },
+        tag: { zh: '单机', en: 'Light Engine' },
       },
     ],
   },
@@ -8360,15 +8079,12 @@ const RAW_VEHICLES: Vehicle[] = [
     liveries: [
       {
         id: 'df11g-crimson-red',
-        name: { zh: '中国铁路直达特快跨世纪大红双机重联涂装', en: 'China Railway Z-Express Crimson Red Double-Unit Livery' },
+        name: { zh: '东风 11G 蓝白涂装', en: 'DF11G Blue & White Livery' },
         type: 'standard',
         yearsActive: '2003 - 至今 / Present',
         operatorId: 'china_railway',
         isRetired: false,
-        description: {
-          zh: '整车通体喷涂深邃热烈的高光大红色，车侧点缀白色条带，流线圆润的驾驶室车头宛如灵动的大猪头造型。',
-          en: 'High-gloss crimson red body with dynamic white stripes, featuring the signature rounded aerodynamic cab.',
-        },
+        description: { zh: '蓝白相间的车身，车头正面为黑色，双机重联。图中为 DF11G 0029。', en: 'Blue-and-white body with a black front, running as a coupled pair. The photo shows DF11G 0029.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/6/66/DF11G_0029%40NXH_%2820180518095705%29.jpg',
         scaleModels: [
           {
@@ -8387,10 +8103,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: 'DF11G 0029 号双机重联机车南星桥车站运转特写', en: 'DF11G 0029 Double-Unit at Nanxingqiao Station' },
-        caption: { zh: '圆弧饱满的先头驾驶室与红色车身搭配双侧白条带，双机联挂牵引尽显重载准高速风范。', en: 'DF11G 0029 resting at Nanxingqiao depot, displaying its streamlined red snout and heavy haul presence.' },
+        title: { zh: 'DF11G 0029 牵引 Z205 次', en: 'DF11G 0029 on Train Z205' },
+        caption: { zh: '蓝白涂装的双机重联机车牵引客车前往天津。', en: 'A blue-and-white coupled pair hauling train Z205 to Tianjin.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/6/66/DF11G_0029%40NXH_%2820180518095705%29.jpg',
-        tag: { zh: '双机重联', en: 'Double-Unit' },
+        tag: { zh: '牵引客车', en: 'With a Train' },
       },
     ],
   },

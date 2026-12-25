@@ -21,6 +21,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The maiden flight prototype of China first mainline commercial airliner. Equipped with a long nose test boom and trailing cone telemetry sensors to validate flutter, stall recovery, and crosswind envelopes.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/8/8b/COMAC_B-001A_May_2017.jpg',
+    photoCaption: { zh: '图为 C919 原型机 B-001A，上海浦东机场', en: 'C919 prototype B-001A at Shanghai Pudong' },
     liveryName: { zh: '中国商飞蓝绿流线首飞涂装 (尾翼带 C919 专属大标识)', en: 'COMAC Original Blue-Green House First-Flight Livery' },
     currentStatus: { zh: '中国飞行试验研究院科研试飞与工程验证中', en: 'Active in CFTE engineering & research flight testing' },
   },
@@ -36,6 +37,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The first flight prototype of the A350 XWB, featuring 53% composite airframe and Rolls-Royce Trent XWB turbofans, showcasing the sleek side profile and sunglasses cockpit.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/3/3f/Airbus_A350-941_F-WWCF_MSN002_ILA_Berlin_2016_17.jpg',
+    photoCaption: { zh: '图为 2 号机 F-WWCF (MSN002) 在 2016 年柏林航展，不是首架 F-WXWB', en: 'Second aircraft F-WWCF (MSN002) at ILA Berlin 2016, not the first F-WXWB' },
     liveryName: { zh: '空中客车碳纤维复合材料 (Carbon Fibre) 科技原厂涂装 (机身侧面特写)', en: 'Airbus Carbon Fiber House Demonstration Livery (Side Profile)' },
     currentStatus: { zh: '空中客车集团专属飞行试验平台与航展展示机', en: 'Active Airbus flight test and demonstration platform' },
   },
@@ -51,6 +53,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The prototype of the stretched A350-1000, testing the six-wheel main landing gear bogies, Trent XWB-97 engines, and maximum rejected takeoff braking energy.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/d/d7/Airbus_A350-1000_F-WMIL_4.jpg',
+    photoCaption: { zh: '图为 A350-1000 首架 F-WMIL 在 2019 年巴黎航展', en: 'First A350-1000 F-WMIL at the 2019 Paris Air Show' },
     liveryName: { zh: '空中客车 A350-1000 原厂蓝灰科技涂装', en: 'Airbus A350-1000 House Flight Test Livery' },
     currentStatus: { zh: '空中客车集团飞行试验现役平台', en: 'Airbus Flight Test Bed in Service' },
   },
@@ -66,6 +69,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The maiden flight prototype of the double-deck superjumbo. Shows the complete aircraft profile with its four massive turbofans, 79.75-meter wingspan, and 560-ton maximum takeoff airframe.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/7/7a/Airbus_A380_prototype_F-WWOW_-_Hamburg_Airport_2007.jpg',
+    photoCaption: { zh: '图为首架 A380 F-WWOW，2007 年汉堡机场开放日', en: 'First A380 F-WWOW at Hamburg Airport in 2007' },
     liveryName: { zh: '空中客车 A380 原厂蓝白首发展示涂装 (整机全貌带机身 A380 字母)', en: 'Airbus House Colors Full Aircraft First-Flight Demonstrator' },
     currentStatus: { zh: '空客技术开发中心现役 (作为 100% SAF 可持续航空燃料与氢能试验机)', en: 'Active with Airbus as 100% SAF and ZEROe hydrogen testbed' },
   },
@@ -81,6 +85,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The revolutionary prototype with over 50% composite airframe. Introduced bleedless all-electric environmental architecture and raked wingtips.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/0/03/Boeing_787-8_Dreamliner_-_Prototype_N787BA_preserved_in_Nagoya_%28Flight_of_Dreams%29.jpg',
+    photoCaption: { zh: '图为 1 号机 N787BA，陈列于名古屋 Flight of Dreams', en: 'First 787 N787BA on display at Flight of Dreams, Nagoya' },
     liveryName: { zh: '波音民机集团原厂 787 Dreamliner 蓝白渐变首发涂装', en: 'Boeing Commercial Airplanes 787 Dreamliner House Livery' },
     currentStatus: { zh: '日本名古屋中部国际机场 "Flight of Dreams" 航空博物馆永久典藏', en: 'Preserved at Flight of Dreams Museum, Chubu Centrair Airport, Nagoya' },
   },
@@ -96,6 +101,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The first airliner 100% digitally designed using CATIA 3D computing. Powered by giant turbofans enabling ETOPS-180 transoceanic flight.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/d/df/Boeing_Boeing_777-200%3B_N7771%40GVA%3B09.09.1995_%286084007364%29.jpg',
+    photoCaption: { zh: '图为 777 首架 N7771，1995 年 9 月日内瓦', en: 'First 777 N7771 at Geneva, September 1995' },
     liveryName: { zh: '波音 777 经典原厂彩虹条带首飞试飞涂装', en: 'Boeing 777 Original Rainbow Stripe First Flight Livery' },
     currentStatus: { zh: '曾服役于国泰航空 (B-HNL)，退役后由美国亚利桑那皮马航空航天博物馆珍藏', en: 'Served with Cathay Pacific as B-HNL; preserved at Pima Air & Space Museum, AZ' },
   },
@@ -111,6 +117,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The prototype that revolutionized long-haul aviation with a two-crew glass cockpit, 6-foot winglets, and unprecedented intercontinental range.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/2/2a/N661US_2_B747-451_Northwest_Airlines_NRT_21MAY03_%288439823437%29.jpg',
+    photoCaption: { zh: '图为首架 747-400，后来注册为 N661US、涂西北航空涂装，2003 年成田', en: 'The first 747-400, later N661US with Northwest Airlines, at Narita in 2003' },
     liveryName: { zh: '波音原厂 747-400 红白蓝测试涂装 / 西北航空涂装', en: 'Boeing 747-400 House Test Colors / Northwest Livery' },
     currentStatus: { zh: '美国亚特兰大达美航空飞行博物馆 (Delta Flight Museum) 永久典藏', en: 'Preserved at Delta Flight Museum, Atlanta, GA' },
   },
@@ -126,6 +133,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The ultimate evolution of the Queen of the Skies, with a 76.3m fuselage and GEnx chevron turbofans.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/b/b9/Boeing_747-8_Intercontinental_-_N6067E_%287987027290%29.jpg',
+    photoCaption: { zh: '图为 747-8I N6067E，埃弗里特工厂停机坪', en: '747-8I N6067E at the Everett factory' },
     liveryName: { zh: '波音 "Sunrise" 晨曦金红双色特别首发涂装', en: 'Boeing "Sunrise" Red-Orange Demonstration Livery' },
     currentStatus: { zh: '完成型号适航合格证试飞后交付改装', en: 'Converted after completing FAA flight test certification' },
   },
@@ -141,6 +149,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The legendary Mach 2 airliner prototype. Validated ogival delta wings, drooping nose visor, and Olympus 593 afterburning supercruise.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/9/94/Concorde_Air_France_Musee_du_Bourget_P1020006.JPG',
+    photoCaption: { zh: '图中前方飞机带法国航空标志，不像 001 号原型机；机号未能确认', en: 'The foreground aircraft carries Air France titles and does not appear to be prototype 001; its identity is unconfirmed' },
     liveryName: { zh: '英法联合研发协和 001 原厂试飞涂装', en: 'Aérospatiale / BAC Concorde 001 Flight Test Livery' },
     currentStatus: { zh: "法国巴黎勒布尔歇航空航天博物馆 (Musée de l'Air et de l'Espace) 永久典藏", en: "Preserved at Musée de l'Air et de l'Espace, Paris Le Bourget" },
   },
@@ -156,7 +165,8 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'Pioneered digital fly-by-wire controls and sidesticks in commercial aviation, defining Airbus cockpit commonality.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/5/5a/F-WWAI_A320-131_Airbus_Industrie%28prototype%29_FAB_SEP88_%2813753510323%29.jpg',
-    liveryName: { zh: '空中客车工业集团 A320 原厂红白首飞涂装', en: 'Airbus Industrie Original A320 First-Flight Livery' },
+    photoCaption: { zh: '图为首架 A320 F-WWAI，1988 年 9 月范堡罗航展', en: 'First A320 F-WWAI at Farnborough, September 1988' },
+    liveryName: { zh: '白色机身，尾部为深蓝、橙、红色条带（图中状态）', en: 'White with dark-blue, orange and red tail bands (as photographed)' },
     currentStatus: { zh: '长期作为空客航电与系统革新先导飞行验证机', en: 'Airbus avionics and fly-by-wire test platform' },
   },
 
@@ -171,6 +181,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The foundation of Airbus twin-engine widebody dominance, sharing wings and glass cockpit commonality with the A340.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/c/cf/Airbus_A330-302_cn_181_F-WWKA_16Jun95_%28RJF%29.jpg',
+    photoCaption: { zh: '图为 A330-300 F-WWKA (MSN181)，1995 年 6 月，不是首架 MSN012', en: 'A330-300 F-WWKA (MSN181) in June 1995, not the first aircraft MSN012' },
     liveryName: { zh: '空中客车 A330 原厂蓝白首飞试飞涂装', en: 'Airbus Original House First Flight Livery' },
     currentStatus: { zh: '完成多项发动机认证试飞后改装封存', en: 'Preserved / Retired after certification campaigns' },
   },
@@ -186,6 +197,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The maiden prototype for the 737 Next Generation series, testing the redesigned high-aspect wing and digital avionics.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/9/9d/Gear_Actuation-Boeing-737-800_EL-AL_approaching_VIE-DSC_3259w.jpg',
+    photoCaption: { zh: '图为以色列航空 737-800 (4X-EKO)，维也纳，不是原型机', en: 'El Al 737-800 (4X-EKO) at Vienna, not the prototype' },
     liveryName: { zh: '波音 737-800 Next-Gen 适航工程测试涂装', en: 'Boeing 737 Next-Generation Rollout Flight Test Livery' },
     currentStatus: { zh: '波音飞行测试与工程验证机', en: 'Flight test and engineering testbed' },
   },
@@ -201,6 +213,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The first widebody twinjet with full EFIS glass cockpit, pioneering cross-crew qualification with the 757 and transoceanic ETOPS flights.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/f/f1/Boeing_Company%3B_Boeing_767-200%3B_N767BA%2C_September_1981_DVU_%285288029647%29.jpg',
+    photoCaption: { zh: '图为 767 首架 N767BA，1981 年 9 月', en: 'First 767 N767BA, September 1981' },
     liveryName: { zh: '波音原厂 767 经典首发红白蓝三色试飞涂装', en: 'Boeing 767 Original Red-White-Blue Rollout Livery' },
     currentStatus: { zh: '完成型号审定取证与 ETOPS 适航拓展试飞后退役', en: 'Retired after extensive flight test certification' },
   },
@@ -216,6 +229,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'China first FAA-standard regional jet prototype. Completed pioneering icing, crosswind, and stall airworthiness campaigns.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/1/1f/COMAC_ARJ21-700_Xiangfeng.jpg',
+    photoCaption: { zh: '图为 104 架机 B-1110L，珠海，不是 101 架机', en: 'Aircraft 104 (B-1110L) at Zhuhai, not aircraft 101' },
     liveryName: { zh: '中国商飞蓝白红三色 "翔凤" 首飞原厂涂装', en: 'COMAC Original "Xiangfeng" Maiden Flight Livery' },
     currentStatus: { zh: '中国飞行试验研究院 (阎良) 作为功勋功绩科研机永久典藏', en: 'Preserved at CFTE Yanliang as historic test aircraft' },
   },
@@ -231,6 +245,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The stretch prototype of the CRJ family, seating 86 passengers. Fitted with uprated GE CF34-8C5 turbofans and leading-edge slats for high-altitude airfield operations.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/0/04/Bombardier_CRJ-900_by_Lufthansa_CityLine.jpg',
+    photoCaption: { zh: '图为汉莎城市航空 CRJ-900 在布拉格降落，不是原型机', en: 'Lufthansa CityLine CRJ-900 landing at Prague, not the prototype' },
     liveryName: { zh: '庞巴迪原厂流线机体工程认证涂装', en: 'Bombardier Regional Jet Flight Test Colors' },
     currentStatus: { zh: '完成型号科研试飞后退役', en: 'Retired from Bombardier Flight Test Center' },
   },
@@ -246,6 +261,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The foundational prototype that established Embraer as the world 3rd largest aircraft manufacturer. Powered by rear Rolls-Royce AE 3007 turbofans.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/4/4f/PT-ZJA_%2827259101058%29.jpg',
+    photoCaption: { zh: '图为 PT-ZJA，拍摄时机身标有 ERJ-135 字样', en: 'PT-ZJA, carrying ERJ-135 titles when photographed' },
     liveryName: { zh: '巴航工业原厂白底蓝带首飞试飞涂装 (PT-ZJA 真实机身实拍)', en: 'Embraer House Maiden Flight Colors (PT-ZJA Actual Aircraft)' },
     currentStatus: { zh: '巴西航空工业公司历史技术典藏', en: 'Embraer Historic Testbed Collection' },
   },
@@ -261,6 +277,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The maiden prototype of China flagship turboprop regional airliner, powered by PW127J engines with modern avionics.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/b/b1/B-3476_at_CGO_20190426.jpg',
+    photoCaption: { zh: '图为幸福航空 B-3476，2019 年 4 月郑州', en: 'Joy Air B-3476 at Zhengzhou, April 2019' },
     liveryName: { zh: '幸福航空经典蓝白祥云客运涂装 (真机实拍)', en: 'Joy Air Blue-White Lotus Regional Livery' },
     currentStatus: { zh: '幸福航空公司现役主力支线机队', en: 'Active in regional commercial service with Joy Air' },
   },
@@ -276,7 +293,8 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'Validated the modernized glass cockpit with 5 LCD displays and PW127M engines for efficient regional feeder operations.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/7/77/ATR_72-600_ATR_house_colors_F-WWEY_-_MSN_98_retusche.jpg',
-    liveryName: { zh: 'ATR 官方原厂绿色科技展示涂装', en: 'ATR Official House Demonstration Livery' },
+    photoCaption: { zh: '图为 ATR 72-600 F-WWEY，图卢兹', en: 'ATR 72-600 F-WWEY at Toulouse' },
+    liveryName: { zh: '白色机身配蓝色条带（图中状态）', en: 'White with blue bands (as photographed)' },
     currentStatus: { zh: 'ATR 工业集团飞行开发部持续运营中', en: 'Active ATR development flight testbed' },
   },
 
@@ -291,6 +309,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The high-speed (360 knots) turboprop prototype, pioneering Active Noise and Vibration Suppression (ANVS).'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/1/11/Dash_8_Q400.jpg',
+    photoCaption: { zh: '图为法国民防局 Q400 F-ZBMI，不是首飞原型机', en: 'French Sécurité Civile Q400 F-ZBMI, not the prototype' },
     liveryName: { zh: '德哈维兰 / 庞巴迪原厂红蓝首飞涂装', en: 'Bombardier House Rollout Livery' },
     currentStatus: { zh: '完成型号审定后作为工程验证平台', en: 'Engineering test platform' },
   },
@@ -306,6 +325,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The legendary STOL utility bush plane prototype, capable of operating from ice caps, sandbars, and water floats.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/b/be/Winair_DHC-6_Twin_Otter_%40_SXM.jpg',
+    photoCaption: { zh: '图为 Winair 双水獭 PJ-WIQ，圣马丁岛，不是首架原型机', en: 'Winair Twin Otter PJ-WIQ at Sint Maarten, not the prototype' },
     liveryName: { zh: '德哈维兰加拿大经典红白原厂涂装', en: 'de Havilland Canada Classic Factory Colors' },
     currentStatus: { zh: '加拿大航空航天遗产中心典藏', en: 'Preserved in Canadian Aviation Heritage' },
   },
@@ -325,6 +345,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The absolute pioneer of world high-speed rail. Validated cab signaling, continuous welded rails, and 250 km/h aerodynamics.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/9/9e/Class_1000_Shinkansen_Photograph.png',
+    photoCaption: { zh: '图为 1000 形试验车', en: 'Class 1000 test train' },
     liveryName: { zh: '国铁经典蓝白双色鸭宫样车涂装 (带红标车头徽章)', en: 'JNR Blue-and-White Kamomiya Prototype Livery' },
     currentStatus: { zh: '完成历史使命后部分车厢改装为 922形 黄医生并永久典藏', en: 'Preserved at JR Central Railway Museum' },
   },
@@ -340,6 +361,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The cradle of 500 Series jet-fighter nose aerodynamics and micro-pressure wave suppression.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/9/9c/JRWest-500-901_%28WIN350-1%29.jpg',
+    photoCaption: { zh: '图为 WIN350 先头车 500-901，保存于米原', en: 'WIN350 lead car 500-901 preserved at Maibara' },
     liveryName: { zh: 'WIN350 浅紫罗兰与银灰高速试验专属涂装', en: 'WIN350 Violet and Silver Speed Test Livery' },
     currentStatus: { zh: '先头车 500-901 永久保存于 JR西日本博多总合车辆所', en: 'Lead car 500-901 preserved at Hakata Depot' },
   },
@@ -355,6 +377,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'Famous for deployable cat-ear aerodynamic emergency brakes and long nose streamlining for E5.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/f/fb/FASTECH_360-S.JPG',
+    photoCaption: { zh: '图为 FASTECH 360 S，仙台', en: 'FASTECH 360 S at Sendai' },
     liveryName: { zh: 'FASTECH 360 翡翠绿与苹果白双色高速试验涂装', en: 'FASTECH 360 Emerald Green & White Test Livery' },
     currentStatus: { zh: '测试数据完全转化至 E5 系量产后解体保存先头模型', en: 'Engineering legacy fully integrated into Series E5' },
   },
@@ -370,13 +393,14 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'Pioneered full SiC traction modules and onboard lithium emergency battery traction.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/e/ee/Series_N700S_J0_in_Tokyo_Station.jpg',
+    photoCaption: { zh: '图为 N700S 确认试验车 J0 编组，东京站', en: 'N700S test set J0 at Tokyo Station' },
     liveryName: { zh: 'N700S 经典白蓝条纹带金色 "S" 专属标志', en: 'N700S White-Blue Stripe with Golden "S" Emblem' },
     currentStatus: { zh: 'JR东海持续作为夜间高速试验与新技术实证车', en: 'Active night test train with JR Central' },
   },
 
   // 复兴号智能动车组 CR400BF-Z / CR400BF (蓝海豚)
   'cr400bf-z': {
-    name: { zh: '中国标准动车组 CR400BF-0503 "金凤/蓝海豚" 技术验证样车', en: 'China Standard EMU Prototype CR400BF-0503' },
+    name: { zh: '中国标准动车组 CR400BF-0503 "金凤凰" 技术验证样车', en: 'China Standard EMU Prototype CR400BF-0503' },
     codeNumber: 'CR400BF-0503 (原名 CRH-0503)',
     firstDate: { zh: '2015年6月30日 (中车长客下线) / 2016年7月15日交会试验跑出 420 km/h', en: 'June 30, 2015 Rollout / 420 km/h Passing Test in July 2016' },
     testLocation: { zh: '中国铁道科学研究院国家铁道试验中心 (环铁) / 郑徐高铁试验段', en: 'CARA Beijing Loop / Zhengzhou-Xuzhou HSR' },
@@ -385,13 +409,14 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The historic indigenous standard EMU prototype. Achieved world-record 420 km/h passing test (relative 840 km/h) on Zhengxu HSR.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/7/79/CR400BF-0503%40BJN_%2820200828122722%29.jpg',
+    photoCaption: { zh: '图为 CR400BF-0503，2020 年北京南站', en: 'CR400BF-0503 at Beijing South in 2020' },
     liveryName: { zh: '中国标准动车组原厂金黄海豚流线测试涂装', en: 'China Standard EMU Original Dolphin Gold Test Livery' },
     currentStatus: { zh: '现配属中国铁路北京局集团，执行常态化载客运营', en: 'In revenue passenger service with China Railway Beijing Bureau' },
   },
 
   // 复兴号 CR400AF-Z / CR400AF / KCIC400AF (金凤凰)
   'cr400af-z-fuxing': {
-    name: { zh: '中国标准动车组 CR400AF-0207 "金凤凰" 先导首发样车', en: 'China Standard EMU Prototype CR400AF-0207 (Golden Phoenix)' },
+    name: { zh: '中国标准动车组 CR400AF-0207 "蓝海豚" 先导首发样车', en: 'China Standard EMU Prototype CR400AF-0207 (Golden Phoenix)' },
     codeNumber: 'CR400AF-0207 (原名 CRH-0207)',
     firstDate: { zh: '2015年6月30日 (中车青岛四方下线) / 2016年7月15日双向 420 km/h 交会', en: 'June 30, 2015 Rollout / 420 km/h Passing Test in July 2016' },
     testLocation: { zh: '中车青岛四方厂 / 北京铁科院环铁 / 大西客专综合试验段', en: 'CRRC Qingdao Sifang / CARA Beijing Loop / Daxi HSR' },
@@ -400,7 +425,8 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The original prototype for China standard EMU platform. 12% aerodynamic drag reduction, forming the blueprint for CR400AF and Whoosh.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/6/69/CR400AF-0207_at_Lianyuqiao_%2820260625140719%29.jpg',
-    liveryName: { zh: '中国标准动车组 "金凤凰" 灵动流线先导涂装', en: 'China Standard EMU "Golden Phoenix" Prototype Livery' },
+    photoCaption: { zh: '图为 CR400AF-0207，从石家庄开往北京西', en: 'CR400AF-0207 running from Shijiazhuang to Beijing West' },
+    liveryName: { zh: '银色车身配红色腰线', en: 'Silver with a red stripe' },
     currentStatus: { zh: '现配属中国铁路北京局集团，执行京沪高铁干线载客任务', en: 'In revenue passenger service on Beijing-Shanghai HSR' },
   },
 
@@ -415,6 +441,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The iconic test train that reached 486.1 km/h on Beijing-Shanghai HSR, establishing China high-speed railway engineering leadership.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/d/de/Two_380A%27s_and_a_SYJZ0001_%2820151204165022%29.jpg',
+    photoCaption: { zh: '图为 CRH380A-2820、2822 与 SYJZ 0001 检测车，不是 CRH380A-0001', en: 'CRH380A-2820 and 2822 with car SYJZ 0001, not CRH380A-0001' },
     liveryName: { zh: '和谐号白底蓝杠带先导综合试验车金黄腰线涂装', en: 'Harmony White-Blue with Golden Inspection Trim' },
     currentStatus: { zh: '改建为综合检测列车 (CIT001) 持续服役于铁路线路巡检', en: 'In service as high-speed comprehensive track inspection train' },
   },
@@ -430,7 +457,8 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'Held the speed record for Chinese locomotives for years, reaching 240 km/h in 1998. Now preserved at China Railway Museum.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/d/d9/SS8-0001_at_Guangzhou_Locomotive_Repair_Depot_20260404.jpg',
-    liveryName: { zh: '株机原厂红白双色准高速客运经典涂装', en: 'CRRC Zhuzhou Original Red-White Speed Livery' },
+    photoCaption: { zh: '图为 SS8-0001，广州机车检修段', en: 'SS8-0001 at a Guangzhou locomotive depot' },
+    liveryName: { zh: '天蓝白涂装（图中状态）', en: 'Sky blue and white (as photographed)' },
     currentStatus: { zh: '退役后移交北京中国铁道博物馆东郊馆永久馆藏', en: 'Preserved at China Railway Museum (Dongjiao), Beijing' },
   },
 
@@ -445,6 +473,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The premier passenger diesel locomotive built for China major railway speed-up campaigns, featuring the 16V240ZJD diesel engine.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/5/5f/China_Railways_DF4D_3028_20090728.jpg',
+    photoCaption: { zh: '图为 DF4D-3028，不是 0001 号', en: 'DF4D-3028, not number 0001' },
     liveryName: { zh: '大连厂经典红白相间 "花东风" 涂装', en: 'Dalian Classic Red-and-White "Flora Dongfeng" Livery' },
     currentStatus: { zh: '沈阳铁路局机务段典藏', en: 'Preserved in Shenyang Railway Bureau' },
   },
@@ -460,6 +489,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The lead locomotive of the world largest articulated steam locomotives (4-8-8-4), built to haul 3,600-ton freight over the Wasatch Range.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/3/35/Union_Pacific_Big_Boy_4000_1941.JPG',
+    photoCaption: { zh: '图为 UP 4000，1941 年', en: 'UP 4000 in 1941' },
     liveryName: { zh: '联合太平洋经典哑光石墨黑蒸汽机车涂装', en: 'Union Pacific Classic Graphite Black Steam Livery' },
     currentStatus: { zh: '现陈列于宾夕法尼亚州斯克兰顿斯廷敦国家历史名胜', en: 'Preserved at Steamtown National Historic Site, Scranton, PA' },
   },
@@ -475,6 +505,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The world-record holder (603 km/h) for manned rail transport using niobium-titanium superconducting magnets.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/1/13/JR_Central_SCMaglev_L0_Series_Shinkansen_201408081006.jpg',
+    photoCaption: { zh: '图为 L0 系 7 节编组，2014 年 8 月山梨试验线', en: 'A 7-car L0 set on the Yamanashi Test Track, August 2014' },
     liveryName: { zh: '中央新干线纯白车身配青蓝色超流线涂装', en: 'Chuo Shinkansen Pure White with Cyan Aero-Streak Livery' },
     currentStatus: { zh: '山梨磁浮试验线常态化载人试车与科研中', en: 'Active testing on Yamanashi Maglev Test Line' },
   },
@@ -490,6 +521,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The pioneering push-pull standard EMU prototype, modernizing China non-high-speed trunk rail networks.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/0/00/FXD1-J0280%40HLC_%2820240115093352%29.jpg',
+    photoCaption: { zh: '图为量产车 FXD1-J0280，2024 年 1 月，不是先导试验车', en: 'Production unit FXD1-J0280 in January 2024, not a prototype' },
     liveryName: { zh: '国槐绿配黄色双腰线经典提速涂装', en: 'Locust Green with Double Yellow Waistlines' },
     currentStatus: { zh: '持续承担普速电气化提速客车任务', en: 'In service on national electrified lines' },
   },
@@ -505,6 +537,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The grandfather of all high-speed inspection trains, ensuring Tokaido Shinkansen unmatched safety track record.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/3/34/Type923-T4.jpg',
+    photoCaption: { zh: '图为 923 形 T4 编组，不是 922 形 T1 编组', en: 'Class 923 set T4, not Class 922 set T1' },
     liveryName: { zh: '明亮鲜黄带青蓝腰线的 Doctor Yellow 标志性涂装', en: 'Signature Bright Yellow with Blue Waist Stripe' },
     currentStatus: { zh: '922形退役后由 923形 接棒，部分车厢陈列于铁道博物馆', en: 'Succeeded by Class 923; preserved at JR SCMAGLEV and Railway Park' },
   },
@@ -520,7 +553,8 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The direct engineering prototype for the Shanghai Maglev Line, validating 8mm magnetic gap levitation at 430 km/h.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/c/c6/Transrapid_08.jpg',
-    liveryName: { zh: '德国埃姆斯兰特白色带红黑流线科技涂装 (磁浮列车实拍)', en: 'Emsland TVE White with Red-Black Accent Livery (Trainset Photo)' },
+    photoCaption: { zh: '图为 Transrapid 08，德国埃姆斯兰试验线', en: 'Transrapid 08 on the Emsland test track, Germany' },
+    liveryName: { zh: '白色车身配红色线条（图中状态）', en: 'White with a red stripe (as photographed)' },
     currentStatus: { zh: '德国埃姆斯兰特磁浮试验中心永久典藏', en: 'Preserved at TVE Lathen Visitor Center, Germany' },
   },
 
@@ -535,6 +569,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'China flagship 600 km/h ground transport prototype, bridging the speed gap between high-speed rail and aviation.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/0/0d/%E4%B8%AD%E5%9B%BD%E6%97%B6%E9%80%9F600%E5%85%AC%E9%87%8C%E9%AB%98%E9%80%9F%E7%A3%81%E6%B5%AE%E4%BA%A4%E9%80%9A%E7%B3%BB%E7%BB%9F%E4%B8%8B%E7%BA%BF.jpg',
+    photoCaption: { zh: '图为时速 600 公里高速磁浮列车的视频截图', en: 'Video still of the 600 km/h maglev train' },
     liveryName: { zh: '深邃群青蓝配碳纤维黑与极光蓝腰线原厂下线涂装', en: 'Ultramarine Blue with Carbon Black & Aurora Cyan Official Rollout Livery' },
     currentStatus: { zh: '国家高速列车青岛技术创新中心科研试车中', en: 'Active test vehicle at National High Speed Train Center' },
   },
@@ -550,6 +585,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'Prototype trainset built for the 1994 opening of Kansai International Airport, featuring refined Japanese aesthetic design.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/e/e7/Series281_Hanwa_Line.jpg',
+    photoCaption: { zh: '图为 281 系驶入阪和线车站，编组号未能确认', en: 'A 281 Series train entering a Hanwa Line station; the set number is unconfirmed' },
     liveryName: { zh: '关西机场特急白底宇宙灰与天蓝腰线原厂涂装', en: 'Haruka Original White with Cosmo Grey and Sky Blue Livery' },
     currentStatus: { zh: '吹田总合车辆所日根野支所现役', en: 'In active service with Suita General Depot' },
   },
@@ -565,6 +601,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The pioneer of JR Kyushu panoramic sightseeing trains, featuring an elevated driver cab with a front observation lounge.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/1/1c/JRK_Kiha183-1000_Aso-Boy%21.jpg',
+    photoCaption: { zh: '图为现在的“阿苏男孩”涂装，不是早期涂装', en: 'The current Aso Boy livery, not the original one' },
     liveryName: { zh: '初代 "荷兰村特急" 白红蓝三色欧风先驱涂装', en: 'Original Holland Village Express Tri-color Livery' },
     currentStatus: { zh: '熊本车辆中心现役 (阿苏男孩！定期巡游)', en: 'Active with Kumamoto Depot' },
   },
@@ -580,6 +617,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'Japan first stainless-steel tilting EMU, designed by Eiji Mitooka, increasing curve speeds by 30 km/h.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/d/d3/JR_Kyushu_883_Series_EMU_883-7.jpg',
+    photoCaption: { zh: '图为 883 系进站，来源标注车号 883-7，不是 AO-1 编组', en: 'An 883 Series train, labelled 883-7 by the source, not set AO-1' },
     liveryName: { zh: '日立原厂金属深蓝与黄色活动前鼻盖机械试车涂装', en: 'Original Metallic Deep Blue with Yellow Nose Hatch' },
     currentStatus: { zh: '大分车辆中心现役', en: 'Active with Oita Depot' },
   },
@@ -595,6 +633,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The genesis of Japan luxury resort train boom, featuring high-decker passenger saloons with wood and brass interiors.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/9/96/Kuha71-Kagoshima-Line.jpg',
+    photoCaption: { zh: '图为 KiHa 71 系，鹿儿岛本线折尾至阵原之间', en: 'KiHa 71 between Orio and Jinnoharu on the Kagoshima Main Line' },
     liveryName: { zh: '经典墨绿深邃高原森呼吸金带专属原厂涂装', en: 'Classic Deep Forest Green with Gold Pinstripes' },
     currentStatus: { zh: '直方车辆中心现役', en: 'Active with Nogata Depot' },
   },
@@ -610,6 +649,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The ultra-luxury cruise train benchmark. Features a customized DF200-7000 locomotive and 14 bespoke handcrafted suites.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/b/bc/Seven_Stars_in_Kyushu_at_Aso_Station_20131103.jpg',
+    photoCaption: { zh: '图为 DF200-7000 与七星号，2013 年 11 月阿苏站', en: 'DF200-7000 with the Seven Stars at Aso Station, November 2013' },
     liveryName: { zh: '独创 "古代漆" (Royal Wine Red) 极致镜面金属烤漆配纯金七星徽章', en: 'Exclusive "Ancient Lacquer" Royal Wine Red with Solid Gold Emblems' },
     currentStatus: { zh: '熊本/小仓车辆段专属维护运营中', en: 'In active ultra-luxury cruise service' },
   },
@@ -625,6 +665,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'Features 1000mm-tall panoramic windows and active electro-pneumatic suspension for effortless ride comfort.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/a/aa/Odakyu_70000_series_GSE_Haruhino_Station_20180208.jpg',
+    photoCaption: { zh: '图为 70051 编组试运行，2018 年 2 月', en: 'Set 70051 on a test run, February 2018' },
     liveryName: { zh: '玫瑰亮红 (Rose Vermilion) 搭配月光银车顶原厂试跑涂装', en: 'Rose Vermilion with Moonlight Silver Roof' },
     currentStatus: { zh: '海老名检车区现役', en: 'Active with Ebina Depot' },
   },
@@ -640,6 +681,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'Award-winning luxury tourist EMU featuring genuine leather massaging seats and double-decker cafe cars.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/a/ab/Kintetsu_50000_Shimakaze_%2822695502042%29.jpg',
+    photoCaption: { zh: '图为 50000 系岛风号，2015 年 11 月，编组号未能确认', en: 'A 50000 Series Shimakaze in November 2015; the set number is unconfirmed' },
     liveryName: { zh: '水晶晴空海蓝配珍珠白带金线涂装', en: 'Crystal Sky Blue and Pearl White with Gold Pinstripes' },
     currentStatus: { zh: '富吉检车区现役', en: 'Active with Tomiyoshi Depot' },
   },
@@ -655,6 +697,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'Second-generation airport express prototype with full active suspension and multi-language passenger displays.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/8/88/Series-E259-NE014_NEX.jpg',
+    photoCaption: { zh: '图为 NE014 编组，不是 NE001', en: 'Set NE014, not NE001' },
     liveryName: { zh: '北极白配飞扬红与宇宙黑三色经典涂装', en: 'Arctic White, Flying Red, and Cosmos Black Tri-Color Livery' },
     currentStatus: { zh: '镰仓车辆中心现役', en: 'Active with Kamakura Depot' },
   },
@@ -670,6 +713,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'North America fastest rail prototype. Features Tiltronix active tilting and articulated wheelsets for 220 mph speeds.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/f/fb/Avelia_Liberty.jpg',
+    photoCaption: { zh: '图为 Avelia Liberty 测试列车，特拉华州克莱蒙特，列车编号未能确认', en: 'An Avelia Liberty test train at Claymont, Delaware; the set number is unconfirmed' },
     liveryName: { zh: '美铁新世代灰蓝科技涂装 (车身带动感波浪线条)', en: 'Amtrak Modern Slate Blue & Navy Streamline Livery' },
     currentStatus: { zh: '美铁东北走廊干线调试试车中', en: 'Active dynamic testing on the Northeast Corridor' },
   },
@@ -685,6 +729,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'Revolutionary aerodynamic passenger diesel with a monocoque body 14 inches lower than predecessor F40PH.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/f/f6/Amtrak_California_Zephyr_Green_River_-_Floy%2C_Utah.jpg',
+    photoCaption: { zh: '图为犹他州的加州西风号远景，不是原型机车', en: 'A distant view of the California Zephyr in Utah, not the prototype' },
     liveryName: { zh: '美铁 Phase III 经典红白蓝三色涂装', en: 'Amtrak Phase III Red, White & Blue Genesis Livery' },
     currentStatus: { zh: '美铁全美长途列车机务段现役', en: 'In active mainline passenger service' },
   },
@@ -700,6 +745,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'A M investment that revolutionized heavy haul, cutting emissions by 40% with the GEVO-12 engine.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/4/48/BNSF_5871-GE_ES44AC_%2840484291303%29.jpg',
+    photoCaption: { zh: '图为 BNSF 5871，不是原型机车', en: 'BNSF 5871, not the prototype' },
     liveryName: { zh: 'GE Evolution Series 原厂蓝银科技试验涂装', en: 'GE Evolution Series Blue-Silver Demonstrator Livery' },
     currentStatus: { zh: '北美一级铁路重载干线现役', en: 'In heavy-haul mainline service' },
   },
@@ -715,6 +761,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The pinnacle of EMD AC heavy-haul technology, producing 850 kN tractive effort for endless unit trains.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/e/ee/Union_Pacific_4141.jpg',
+    photoCaption: { zh: '图为 UP 4141，不是 GM70 样车', en: 'UP 4141, not the GM70 demonstrator' },
     liveryName: { zh: 'EMD 官方海军蓝配银白厂方演示涂装', en: 'EMD Factory Blue & Silver Demonstrator Colors' },
     currentStatus: { zh: 'UP 4141 功勋机车现永久珍藏于乔治·布什总统图书馆', en: 'UP 4141 preserved at George H.W. Bush Presidential Library' },
   },
@@ -730,6 +777,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The historic first export of Japanese Shinkansen technology, customized with UIC crashworthiness and subtropical climate AC systems.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/5/5d/Close-up_of_the_THSR_TR01_700T_train.jpg',
+    photoCaption: { zh: '图为 TR01 编组第 12 节车厢车门处', en: 'Door area of car 12, set TR01' },
     liveryName: { zh: '白底亮橘色流线带深灰车顶的高铁先导涂装', en: 'THSR Pearl White with Vibrant Orange Aero Stripes' },
     currentStatus: { zh: '台湾高铁公司现役常态化运营车组', en: 'Active in revenue commercial service with THSR' },
   },
@@ -745,7 +793,8 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The foundation of indigenous Korean high-speed rail, achieving 352.4 km/h and paving the way for KTX-Sancheon.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/e/ea/HSR_350x_Hanvit_Uiwang_20150722.jpg',
-    liveryName: { zh: 'Hanbit 350 银白带流线蓝条纹国家科技试验涂装', en: 'Hanbit 350 Silver-White & Blue National Project Livery' },
+    photoCaption: { zh: '图为 HSR-350x 试验列车，保存于义王', en: 'HSR-350x test train preserved at Uiwang' },
+    liveryName: { zh: '灰白车身配红色（图中状态）', en: 'Grey-white and red (as photographed)' },
     currentStatus: { zh: '现永久展示于韩国义王市铁道博物馆', en: 'Preserved at Uiwang Railway Museum, South Korea' },
   },
 
@@ -760,6 +809,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The flagship of Make in India, designed in just 18 months as India first indigenous semi-high-speed EMU (180 km/h).'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/5/5a/Vande_Bharat_Express_around_Mumbai.jpg',
+    photoCaption: { zh: '图为孟买附近的梵德巴拉特列车，不能确认是首列样车', en: 'A Vande Bharat train near Mumbai, not confirmed as the first trainset' },
     liveryName: { zh: '白底深蓝饰带带橘色防撞警示条原厂首发涂装', en: 'White with Deep Blue and Orange Accent Trim' },
     currentStatus: { zh: '执飞新德里至瓦拉纳西常态化商业客运', en: 'Active in passenger service between New Delhi & Varanasi' },
   },
@@ -775,6 +825,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'Central Asia first high-speed train. Features Talgo passive tilting and independently rotating wheels for 250 km/h on legacy tracks.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/2/21/Hi-speed_trains_Afrosiyab_%28Uzbekistan%29.JPG',
+    photoCaption: { zh: '图为乌兹别克斯坦的 Afrosiyob 列车，不是西班牙 130 系原型车', en: 'An Afrosiyob train in Uzbekistan, not the Spanish Class 130 prototype' },
     liveryName: { zh: '乌兹别克斯坦国旗白蓝绿三色配金色 Afrosiyob 标识涂装', en: 'Uzbekistan White-Blue-Green Tricolor with Gold Afrosiyob Crest' },
     currentStatus: { zh: '塔什干乌铁机务段现役', en: 'Active with Uzbekistan Railways' },
   },
@@ -790,6 +841,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The desert high-speed champion prototype, engineered to withstand 50°C heat and sandstorms across Arabian deserts.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/3/31/Talgo_350_SRO.jpg',
+    photoCaption: { zh: '图为沙特哈拉曼高铁 Talgo 350，不是西班牙 102-001', en: 'A Haramain Talgo 350 in Saudi Arabia, not Spanish unit 102-001' },
     liveryName: { zh: '沙漠银白车身配高贵灰条纹与阿拉伯书法金色标识', en: 'Desert Pearl White with Arabic Calligraphy Accent' },
     currentStatus: { zh: '沙特麦加-麦地那高铁全线现役运营', en: 'Active on Haramain High Speed Railway' },
   },
@@ -805,6 +857,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'World fastest meter-gauge train prototype, operating at 160 km/h with custom narrow-gauge bogies.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/4/4e/ETS_201_KTMB_Class_93_Port_Klang_Pre-Comission.jpg',
+    photoCaption: { zh: '图为 ETS 201 投运前在巴生港', en: 'ETS 201 at Port Klang before entering service' },
     liveryName: { zh: '马来亚铁道流线银黄黑三色官方涂装', en: 'KTMB Silver-Yellow-Black Streamline Livery' },
     currentStatus: { zh: '吉隆坡机务段现役', en: 'Active with KTMB' },
   },
@@ -820,6 +873,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'Historic export locomotive built by CRRC Ziyang with Caterpillar 3512B engine, revitalizing the North-South spine.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/0/08/D19E-905_%28SIK_03-054979%29.jpg',
+    photoCaption: { zh: '图为 D19E-905，不是首台 D19E-901', en: 'D19E-905, not the first unit D19E-901' },
     liveryName: { zh: '越南铁路经典深蓝与鲜红条带配五角星先导涂装', en: 'Vietnam Railways Blue-Red with Golden Star Livery' },
     currentStatus: { zh: '河内机务段现役主力', en: 'Active with Hanoi Locomotive Depot' },
   },
@@ -835,6 +889,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'Customized twin-cab diesel built by GE for Indonesia 1067mm gauge, hauling scenic express across Java.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/7/7e/Lokomotif_CC206_15_07.jpg',
+    photoCaption: { zh: '图为 CC206 15 07 国庆主题涂装，不是首台样车', en: 'CC206 15 07 in Independence Day livery, not the first unit' },
     liveryName: { zh: '印尼铁路经典白底橘红条带配 "KAI" 标识原厂涂装', en: 'KAI White with Orange Stripes & Modern Logo' },
     currentStatus: { zh: '万隆机务段现役', en: 'Active with Bandung Locomotive Depot' },
   },
@@ -850,6 +905,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'Engineered by CRRC Sifang to conquer 33‰ mountain grades and sea-spray salt air along the Galle coast.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/e/e4/Class_S12.jpg',
+    photoCaption: { zh: '图为 S12 925，不是首列 917', en: 'S12 925, not the first set 917' },
     liveryName: { zh: '经典锡兰印度洋深蓝配灰白与红条原厂涂装', en: 'Ceylon Ocean Deep Blue with Grey and Red Accent Stripes' },
     currentStatus: { zh: '科伦坡德马拉戈达机务段现役', en: 'Active with Dematagoda Depot, Colombo' },
   },
@@ -865,6 +921,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'Built to cross frozen Eurasian steppes at 200 km/h, insulated against -50°C Siberian winters.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/f/f7/Talgo_200_Tulpar%2C_Almaty_%28P1180169%29.jpg',
+    photoCaption: { zh: '图为阿拉木图 2 号站的 Tulpar-Talgo，不能确认是 1 号列车', en: 'A Tulpar-Talgo at Almaty-2, not confirmed as the first trainset' },
     liveryName: { zh: '哈萨克天蓝与纯白双色草原苍鹰飞翔涂装', en: 'Kazakh Sky Blue and White Steppe Eagle Livery' },
     currentStatus: { zh: '哈萨克斯坦国家铁路现役主力', en: 'Active with Kazakhstan Temir Zholy' },
   },
@@ -880,6 +937,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'Pioneered 320 km/h coupled operation with E5 while squeezing into mini-shinkansen narrower clearances.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/8/87/Series-E6_Z14_Komachi.jpg',
+    photoCaption: { zh: '图为量产车 Z14 编组，不是 S11 试验编组', en: 'Production set Z14, not test set S11' },
     liveryName: { zh: '“茜红”车顶配飞云白与银铃灰奥羽名花专属涂装', en: 'Akane Crimson Roof with Hiun White and Silver Grey' },
     currentStatus: { zh: '秋田综合车辆中心现役', en: 'Active with Akita Depot' },
   },
@@ -895,6 +953,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'Japan last scheduled overnight sleeper EMU, co-designed with Sekisui House with warm wooden private cabins.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/3/39/JRW_Series_285_Sunrise_Seto.jpg',
+    photoCaption: { zh: '图为日出濑户，予赞线，编组号未能确认', en: 'Sunrise Seto on the Yosan Line; the set number is unconfirmed' },
     liveryName: { zh: '晨曦朝霞深红与朝露金双层温馨原厂涂装', en: 'Morning Glow Deep Red and Sunrise Gold Two-Tone' },
     currentStatus: { zh: '出云支所与大垣车辆区现役', en: 'Active in night sleeper service' },
   },
@@ -910,7 +969,8 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The dedicated passenger electric locomotive designed for China trunk speedups. Equipped with Bo-Bo-Bo wheel arrangement and 4,800 kW output.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/4/49/SS9_0001%40BJI_%2820200809115707%29.jpg',
-    liveryName: { zh: '株机原厂红白双色准高速客运机车涂装', en: 'CRRC Zhuzhou Original Red-White Livery' },
+    photoCaption: { zh: '图为 SS9-0001，2020 年 8 月北京', en: 'SS9-0001 in Beijing, August 2020' },
+    liveryName: { zh: '青绿、灰、橙色涂装（图中状态）', en: 'Teal, grey and orange (as photographed)' },
     currentStatus: { zh: '配属中国铁路北京局集团，北京机务段典藏', en: 'Preserved at Beijing Locomotive Depot' },
   },
 
@@ -925,7 +985,8 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'The vanguard double-unit locomotive designed for non-stop "Z-series" expresses, delivering 7,220 kW and pioneering direct hotel power.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/b/b3/DF11G_0002-0001_with_Z226%40NXH_%2820251014073113%29.jpg',
-    liveryName: { zh: '中国铁路直达特快高光鲜红双机重联原厂涂装', en: 'China Railway Z-Express High-Gloss Crimson Red Livery' },
+    photoCaption: { zh: '图为 DF11G 0002-0001 牵引 Z226 次，2025 年 10 月', en: 'DF11G 0002-0001 on train Z226, October 2025' },
+    liveryName: { zh: '蓝白涂装（图中状态）', en: 'Blue and white (as photographed)' },
     currentStatus: { zh: '配属中国铁路上海局集团杭州机务段，执飞干线客运', en: 'In revenue passenger service with Shanghai Railway Bureau' },
   },
 
@@ -940,6 +1001,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'Flagship sightseeing EMU incorporating Kanuma Kumiko woodcraft geometric window frames.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/d/d4/Tobu_Series-N100-N101.jpg',
+    photoCaption: { zh: '图为 N101 编组，东武日光线', en: 'Set N101 on the Tobu Nikko Line' },
     liveryName: { zh: '高雅白瓷 (White Porcelain) 涂装', en: 'White Porcelain with Kumiko Craft Accents' },
     currentStatus: { zh: '南栗桥车辆管区现役', en: 'Active with Minami-Kurihashi Depot' },
   },
@@ -955,6 +1017,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'Avant-garde retro-futuristic airport express with oval aircraft-styled windows.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/8/87/Nankai_50000_series_Rapit_at_Namba_Station_2017-03-12.jpg',
+    photoCaption: { zh: '图为难波站的 Rapi:t，编组号未能确认', en: 'A Rapi:t at Namba; the set number is unconfirmed' },
     liveryName: { zh: '深蓝海军色 (Deep Navy Blue) 专属涂装', en: 'Deep Navy Blue Metallic Livery' },
     currentStatus: { zh: '住之江检车区现役', en: 'Active with Suminoe Depot' },
   },
@@ -970,6 +1033,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'Chubu Centrair Airport express featuring 1.5-degree pneumatic carbody tilting.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/f/f3/Nagoya_Railway_2000.jpg',
+    photoCaption: { zh: '图为 2000 系 2001 号车', en: 'Series 2000 car 2001' },
     liveryName: { zh: '蓝天与白云双色空港涂装', en: 'Blue Sky and Ocean White Airport Livery' },
     currentStatus: { zh: '舞木检查场现役', en: 'Active with Mugi Depot' },
   },
@@ -985,6 +1049,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'Southeast Asia first 350 km/h high-speed rail prototype, engineered for tropical rainforest climate with high corrosion resistance.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/c/c0/Front_Carriage_of_Whoosh_High-speed_Train%2C_with_Whoosh_Decal.jpg',
+    photoCaption: { zh: '图为 KCIC400AF 2207，巴达拉朗站，不是 2201', en: 'KCIC400AF 2207 at Padalarang, not 2201' },
     liveryName: { zh: '印尼国旗红银双色流线配 Whoosh 动感飞翼涂装', en: 'Indonesian Red & Silver Streamline with Whoosh Wings Livery' },
     currentStatus: { zh: '印尼雅万高铁全线商业常态化运营中', en: 'In active high-speed revenue service between Jakarta and Bandung' },
   },
@@ -1000,6 +1065,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       en: 'Flagship international EMU built for the Boten-Vientiane line, tailored for mountainous tropical terrain at 160 km/h.'
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/4/4d/2021-12-03_China-Laos-Eisenbahn.jpg',
+    photoCaption: { zh: '图为“澜沧号”，2021 年 12 月通车时，编号未能确认', en: 'The Lane Xang train at the December 2021 opening; its number is unconfirmed' },
     liveryName: { zh: '老挝国旗红白蓝三色“国旗之美”专属涂装', en: 'Lao National Flag Tricolor (Red, White & Blue) Livery' },
     currentStatus: { zh: '万象站至磨丁站跨国干线常态化客运主力', en: 'In active revenue service on the Laos-China Railway' },
   },
