@@ -130,7 +130,6 @@ export const IMAGE_CREDITS: Record<string, [number, string, string, string]> = {
   "Class_1000_Shinkansen_Photograph.png": [2130,"Dodnas","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0"],
   "Class_S12.jpg": [640,"Lanil Marasinghe","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0"],
   "Close-up_of_the_THSR_TR01_700T_train.jpg": [5456,"Tbatb","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0"],
-  "Comac_ARJ21-700.jpg": [4889,"Yosafat.bagus","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0"],
   "Concorde_Air_France_Musee_du_Bourget_P1020006.JPG": [3733,"Pline","CC BY-SA 3.0","http://creativecommons.org/licenses/by-sa/3.0/"],
   "Coupled_Fuxing_CR400AF_(53996957175).jpg": [4624,"Astrid [aroma]","CC0","http://creativecommons.org/publicdomain/zero/1.0/deed.en"],
   "D19E-905_(SIK_03-054979).jpg": [3072,"ETH-Bibliothek Zürich, Bildarchiv / Fotograf: Bärtschi, Hans-Peter / SIK_03-054979 / CC BY-SA 4.0","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0"],

@@ -8,9 +8,9 @@ const BASE =
 export const StatusBadge: React.FC<{ vehicle: Vehicle }> = ({ vehicle }) => {
   if (vehicle.status === 'retired') {
     return (
-      <span className={`${BASE} bg-rose-950/80 text-rose-300 border-rose-500/30`}>
+      <span title={vehicle.statusLabel?.en} className={`${BASE} bg-rose-950/80 text-rose-300 border-rose-500/30`}>
         <History className="w-3 h-3 text-rose-400" aria-hidden="true" />
-        已退役 ({vehicle.retiredYear})
+        {vehicle.statusLabel?.zh ?? `已退役 (${vehicle.retiredYear})`}
       </span>
     );
   }

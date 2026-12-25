@@ -503,9 +503,11 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
                                     {m.scale}
                                   </span>
                                 </div>
-                                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-indigo-950/90 text-indigo-300 border border-indigo-700/80 backdrop-blur-sm">
-                                  {isModelPhoto(m.imageUrl) ? '展出模型（非本商品）' : '真机/真车参考图'}
-                                </span>
+                                {(m.imageUrl || activeLivery.photoUrl) && (
+                                  <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-indigo-950/90 text-indigo-300 border border-indigo-700/80 backdrop-blur-sm">
+                                    {isModelPhoto(m.imageUrl) ? '展出模型（非本商品）' : '真机/真车参考图'}
+                                  </span>
+                                )}
                               </div>
                               <PhotoNote url={m.imageUrl || activeLivery.photoUrl} className="absolute bottom-2 left-2 right-2" />
                             </div>

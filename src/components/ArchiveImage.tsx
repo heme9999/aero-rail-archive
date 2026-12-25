@@ -14,6 +14,19 @@ interface ArchiveImageProps {
 export const ArchiveImage: React.FC<ArchiveImageProps> = ({ url, alt, sizes, className, eager }) => {
   const [failedUrl, setFailedUrl] = useState<string | null>(null);
 
+  if (!url) {
+    return (
+      <div
+        role="img"
+        aria-label={`${alt}：暂无照片 / No photo yet`}
+        className={`${className ?? ''} flex flex-col items-center justify-center gap-1.5 bg-slate-900 text-slate-400 text-xs`}
+      >
+        <ImageOff className="w-6 h-6" aria-hidden="true" />
+        <span aria-hidden="true">暂无照片 / No photo yet</span>
+      </div>
+    );
+  }
+
   if (failedUrl === url) {
     return (
       <div className={`${className ?? ''} min-h-10 flex flex-col items-center justify-center gap-1.5 bg-slate-900 text-slate-400 text-xs`}>

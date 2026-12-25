@@ -398,9 +398,9 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
     currentStatus: { zh: 'JR东海持续作为夜间高速试验与新技术实证车', en: 'Active night test train with JR Central' },
   },
 
-  // 复兴号智能动车组 CR400BF-Z / CR400BF (蓝海豚)
+  // 复兴号智能动车组 CR400BF-Z / CR400BF (金凤凰)
   'cr400bf-z': {
-    name: { zh: '中国标准动车组 CR400BF-0503 "金凤凰" 技术验证样车', en: 'China Standard EMU Prototype CR400BF-0503' },
+    name: { zh: '中国标准动车组 CR400BF-0503 "金凤凰" 技术验证样车', en: 'China Standard EMU Prototype CR400BF-0503 "Golden Phoenix"' },
     codeNumber: 'CR400BF-0503 (原名 CRH-0503)',
     firstDate: { zh: '2015年6月30日 (中车长客下线) / 2016年7月15日交会试验跑出 420 km/h', en: 'June 30, 2015 Rollout / 420 km/h Passing Test in July 2016' },
     testLocation: { zh: '中国铁道科学研究院国家铁道试验中心 (环铁) / 郑徐高铁试验段', en: 'CARA Beijing Loop / Zhengzhou-Xuzhou HSR' },
@@ -410,13 +410,13 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
     },
     photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/7/79/CR400BF-0503%40BJN_%2820200828122722%29.jpg',
     photoCaption: { zh: '图为 CR400BF-0503，2020 年北京南站', en: 'CR400BF-0503 at Beijing South in 2020' },
-    liveryName: { zh: '中国标准动车组原厂金黄海豚流线测试涂装', en: 'China Standard EMU Original Dolphin Gold Test Livery' },
+    liveryName: { zh: '样车时期为白色车身，驾驶室前窗两侧有金色色块', en: 'As a prototype: white body with gold panels beside the cab windscreen' },
     currentStatus: { zh: '现配属中国铁路北京局集团，执行常态化载客运营', en: 'In revenue passenger service with China Railway Beijing Bureau' },
   },
 
-  // 复兴号 CR400AF-Z / CR400AF / KCIC400AF (金凤凰)
+  // 复兴号 CR400AF-Z / CR400AF / KCIC400AF (蓝海豚)
   'cr400af-z-fuxing': {
-    name: { zh: '中国标准动车组 CR400AF-0207 "蓝海豚" 先导首发样车', en: 'China Standard EMU Prototype CR400AF-0207 (Golden Phoenix)' },
+    name: { zh: '中国标准动车组 CR400AF-0207 "蓝海豚" 先导首发样车', en: 'China Standard EMU Prototype CR400AF-0207 "Blue Dolphin"' },
     codeNumber: 'CR400AF-0207 (原名 CRH-0207)',
     firstDate: { zh: '2015年6月30日 (中车青岛四方下线) / 2016年7月15日双向 420 km/h 交会', en: 'June 30, 2015 Rollout / 420 km/h Passing Test in July 2016' },
     testLocation: { zh: '中车青岛四方厂 / 北京铁科院环铁 / 大西客专综合试验段', en: 'CRRC Qingdao Sifang / CARA Beijing Loop / Daxi HSR' },

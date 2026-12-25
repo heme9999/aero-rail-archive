@@ -2188,18 +2188,18 @@ const RAW_VEHICLES: Vehicle[] = [
       length: '211.5 m (8编组标准列)',
     },
     overview: {
-      zh: '中国拥有完全自主知识产权的新一代智能高速列车，CR400BF 采用“金凤凰”低阻力仿生流线车头与 5G 智能网联车厢，代表当代世界高铁商业运行的最高速度。',
-      en: 'Chinas next-generation smart high-speed trainset with 100% independent intellectual property, featuring the "Golden Phoenix" bionic aerodynamic nose and 350 km/h commercial cruising speed.',
+      zh: '中国拥有完全自主知识产权的新一代智能高速列车，CR400BF-Z 采用重新设计的流线型车头和“龙凤呈祥”涂装，并支持 5G 数据传输，代表当代世界高铁商业运行的最高速度。',
+      en: 'China\'s next-generation smart high-speed trainset with 100% independent intellectual property, with a redesigned streamlined nose, the "Dragon and Phoenix" livery, 5G data transmission and 350 km/h commercial cruising speed.',
     },
     heroImage: 'https://upload.wikimedia.org/wikipedia/commons/4/45/CR400BF-Z-3142%40BJN_%2820240619082153%29.jpg',
     liveries: [
       {
         id: 'cr400-golden-phoenix',
-        name: { zh: '复兴号标准量产 "金凤凰" 智能流线涂装', en: 'Fuxing Standard "Golden Phoenix" Livery' },
+        name: { zh: '复兴号智能型“龙凤呈祥”涂装', en: 'Fuxing Intelligent "Dragon and Phoenix" Livery' },
         type: 'standard',
         yearsActive: '2021 - 至今 / Present',
         operatorId: 'china_railway',
-        description: { zh: '银色车身配红色和金黄色飘带。图中为 CR400BF-Z-3142，2024 年 6 月 19 日摄于北京南站。', en: 'Silver body with red and golden-yellow ribbons. The photo shows CR400BF-Z-3142 at Beijing South on 19 June 2024.' },
+        description: { zh: '银灰色车身配红、黄色“凤尾”飘带。图中为 CR400BF-Z-3142，2024 年 6 月 19 日摄于北京南站。', en: 'Silver-grey body with red and yellow "phoenix tail" ribbons. The photo shows CR400BF-Z-3142 at Beijing South on 19 June 2024.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/4/45/CR400BF-Z-3142%40BJN_%2820240619082153%29.jpg',
         isRetired: false,
         scaleModels: [
@@ -2225,10 +2225,10 @@ const RAW_VEHICLES: Vehicle[] = [
         tag: { zh: '头车侧面', en: 'Lead Car, Side View' },
       },
       {
-        title: { zh: 'CR400BF-Z-3118 深圳北站智能型龙凤呈祥车体侧影', en: 'CR400BF-Z-3118 Smart Intelligent Livery at Shenzhenbei' },
-        caption: { zh: '智能型专属飘带涂装，红黄双色渐变腰带象征国泰民安与高铁智能互联。', en: 'Smart-type flowing ribbons livery combining golden yellow and vibrant red stripes.' },
+        title: { zh: 'CR400BF-Z-3118 深圳北站“龙凤呈祥”涂装侧面', en: 'CR400BF-Z-3118 in Dragon and Phoenix Livery at Shenzhen North' },
+        caption: { zh: '“龙凤呈祥”涂装：银灰色车身，红、黄色飘带沿车身起伏。', en: 'The Dragon and Phoenix livery: red and yellow ribbons flowing along a silver-grey body.' },
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CR400BF-Z-3118_at_Shenzhenbei_Railway_Station_20250701.jpg/1280px-CR400BF-Z-3118_at_Shenzhenbei_Railway_Station_20250701.jpg',
-        tag: { zh: '智能型飘带涂装', en: 'Smart Livery Ribbon' },
+        tag: { zh: '龙凤呈祥涂装', en: 'Dragon and Phoenix' },
       },
       {
         title: { zh: 'CR400BF-Z-0312 与 0311 在北京重联运行', en: 'CR400BF-Z-0312 and 0311 Coupled in Beijing' },
@@ -4896,7 +4896,7 @@ const RAW_VEHICLES: Vehicle[] = [
       zh: '中国商飞研制生产的双发喷气式支线客机（原名 ARJ21-700“翔凤”，2024年珠海航展正式更名为 C909）。华夏航空作为中国支线航空领军企业，于2020年11月正式接收首架飞机（注册号 B-650P，喷涂华夏航空鸽舞祥云红橙涂装），并签署了多达100架商飞客机的战略采购协议。C909 专为中国西部高温高原机场与复杂航路设计，机身采用宽适的 2+3 五并排座椅布局（宽达 3.14 米，显著优于 CRJ 的 2+2 狭长机身），装备两台通用电气 CF34-10A 涡扇发动机，已成为连接中国中小城市航空网络的国产主力支线脊梁。',
       en: 'COMAC C909 (originally ARJ21-700 Xiangfeng, officially rebranded as C909 at the 2024 Zhuhai Airshow). China Express Airlines took delivery of its first aircraft (B-650P) in November 2020 and signed a strategic purchase agreement for up to 100 COMAC jets. Designed specifically for plateau airports and extreme climates, the C909 features a spacious 3.14-meter-wide 2+3 seating cross-section (notably wider than CRJ\'s 2+2 pencil cabin) and twin rear-mounted GE CF34-10A turbofans.',
     },
-    heroImage: 'https://upload.wikimedia.org/wikipedia/commons/b/b7/Comac_ARJ21-700.jpg',
+    heroImage: '',
     liveries: [
       {
         id: 'hxa-c909-standard',
@@ -4905,8 +4905,8 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2020 - 至今 / Present',
         operatorId: 'china_express',
         isRetired: false,
-        description: { zh: '注意：图中是印尼翎亚航空 (TransNusa) 的 PK-TJA，不是华夏航空的飞机。', en: 'Note: the photo shows TransNusa\'s PK-TJA of Indonesia, not a China Express aircraft.' },
-        photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/b/b7/Comac_ARJ21-700.jpg',
+        description: { zh: '暂时没有可用的华夏航空 C909 照片。', en: 'No photo of a China Express C909 is available yet.' },
+        photoUrl: '',
         scaleModels: [
           {
             id: 'comac-hxa-c909-100',
@@ -4916,7 +4916,7 @@ const RAW_VEHICLES: Vehicle[] = [
             material: { zh: '树脂实心机身 + 镀铬金属支架 + 实木底座', en: 'Solid Resin Display Model with Chrome Stand' },
             releaseYear: 2021,
             status: 'available',
-            imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/b/b7/Comac_ARJ21-700.jpg',
+            imageUrl: '',
             notes: { zh: '中国商飞官方监制交付纪念展厅模型，精准再现 C909 饱满机头弧线、超临界机翼及尾吊 CF34 吊舱', en: 'Official COMAC 1:100 desktop display model celebrating the delivery of China Express regional fleet.' },
           },
         ],
@@ -7815,15 +7815,17 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
   },
 
-  // 102. 长荣航空 波音 777-300ER "Hello Kitty 牵手机 (Sanrio)" 宽体客机 (中国台湾 / B-16701)
+  // 102. 长荣航空 波音 777-300ER "Hello Kitty 牵手机 (Sanrio)" 宽体客机 (中国台湾 / B-16703)
   {
     id: 'eva-air-b777-300er-hello-kitty',
     category: 'aviation',
-    modelName: { zh: '长荣航空 波音 777-300ER "Hello Kitty 牵手机 (Sanrio)" 宽体客机', en: 'EVA Air Boeing 777-300ER "Hello Kitty Hand-in-Hand" Livery' },
+    modelName: { zh: '长荣航空 波音 777-300ER "Hello Kitty 牵手机 (Sanrio)" 宽体客机', en: 'EVA Air Boeing 777-300ER "Hello Kitty Hand in Hand" Livery' },
     code: 'B77W-EVA-KITTY',
     manufacturer: { zh: '波音公司 (Boeing)', en: 'Boeing' },
-    status: 'active',
+    status: 'retired',
     firstServiceYear: 2013,
+    retiredYear: 2021,
+    statusLabel: { zh: '彩绘已停用 (2021)', en: 'Livery retired in 2021' },
     country: { zh: '中国台湾', en: 'Taiwan, China' },
     countryCode: 'TW',
     operatorIds: ['eva_air'],
@@ -7834,19 +7836,19 @@ const RAW_VEHICLES: Vehicle[] = [
       length: '73.90 m (翼展 Wingspan: 64.80 m)',
     },
     overview: {
-      zh: '全球航空业最具号召力的跨界联名文化传奇！长荣航空自 2005 年起与日本三丽鸥（Sanrio）联名打造 Hello Kitty 系列彩绘机。其中波音 777-300ER（B-16701）喷涂的“牵手机（Hand-in-Hand）”号，整机两侧长达数十米的机身上绘制了 Hello Kitty、美乐蒂、布丁狗、酷企鹅等 19 位三丽鸥全明星角色手拉手跨越地球的温馨画面，传达世界友谊无国界的美好理念。',
-      en: 'The world-famous EVA Air & Sanrio crossover masterpiece ("Hand-in-Hand"). Featuring Hello Kitty, My Melody, Pompompurin, Badtz-Maru, and 19 Sanrio characters holding hands around the world.',
+      zh: '长荣航空与日本三丽鸥（Sanrio）自 2005 年起合作推出 Hello Kitty 彩绘机。“牵手机（Hand in Hand）”是首架采用波音 777-300ER 的 Hello Kitty 彩绘机，注册号 B-16703，2013 年 9 月启用。机身绘有 Hello Kitty、丹尼尔与美乐蒂、布丁狗、酷企鹅等三丽鸥角色手牵手的图案。该彩绘已于 2021 年 5 月停用，飞机改回长荣标准涂装。',
+      en: 'EVA Air and Sanrio have worked together on Hello Kitty jets since 2005. "Hand in Hand" was the first of them on a Boeing 777-300ER: registration B-16703, introduced in September 2013. Hello Kitty, Dear Daniel, My Melody, Pompompurin, Badtz-Maru and other Sanrio characters hold hands along the fuselage. The livery ended in May 2021, when the aircraft was repainted in EVA Air\'s standard colours.',
     },
     heroImage: 'https://upload.wikimedia.org/wikipedia/commons/1/13/EVA_Airways_%28Hello_Kitty_Sanrio_Family_livery%29%2C_Boeing_777-300ER%2C_B-16703_-_TPE_%2836358191660%29.jpg',
     liveries: [
       {
         id: 'eva-77w-hand-in-hand',
-        name: { zh: '三丽鸥全明星牵手跨越地球特别彩绘 (B-16703)', en: 'Sanrio Family Hand-in-Hand Special Livery (B-16703)' },
+        name: { zh: 'Hello Kitty “牵手机”彩绘 (B-16703)', en: 'Hello Kitty "Hand in Hand" Livery (B-16703)' },
         type: 'special',
-        yearsActive: '2013 - 至今 / Present',
+        yearsActive: '2013 - 2021',
         operatorId: 'eva_air',
-        isRetired: false,
-        description: { zh: '白色机身绘有手牵手的 Hello Kitty 等三丽鸥角色，尾翼为长荣绿色。图中为 B-16703，2017 年 8 月在台湾桃园机场地面。', en: 'Hello Kitty and other Sanrio characters hand in hand on a white fuselage, with the green EVA tail. The photo shows B-16703 on the ground at Taiwan Taoyuan in August 2017.' },
+        isRetired: true,
+        description: { zh: '白色机身绘有手牵手的 Hello Kitty 等三丽鸥角色，尾翼为长荣绿色。图中为 B-16703，2017 年 8 月在台湾桃园机场地面。该彩绘已于 2021 年 5 月停用。', en: 'Hello Kitty and other Sanrio characters hand in hand on a white fuselage, with the green EVA tail. The photo shows B-16703 on the ground at Taiwan Taoyuan in August 2017. The livery was retired in May 2021.' },
         photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/1/13/EVA_Airways_%28Hello_Kitty_Sanrio_Family_livery%29%2C_Boeing_777-300ER%2C_B-16703_-_TPE_%2836358191660%29.jpg',
         scaleModels: [
           {
@@ -7858,7 +7860,7 @@ const RAW_VEHICLES: Vehicle[] = [
             releaseYear: 2014,
             status: 'available',
             imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/1/13/EVA_Airways_%28Hello_Kitty_Sanrio_Family_livery%29%2C_Boeing_777-300ER%2C_B-16703_-_TPE_%2836358191660%29.jpg',
-            notes: { zh: '模玩界极具纪念价值的 Kitty 系列经典收藏，精细呈现每个三丽鸥角色的表情与细节', en: 'Famous 1:400 diecast model replicating EVA Air\'s flagship Sanrio jet.' },
+            notes: { zh: '模玩界极具纪念价值的 Kitty 系列经典收藏，复刻长荣三丽鸥彩绘机', en: 'Famous 1:400 diecast model of EVA Air\'s Sanrio jet.' },
           },
         ],
       },

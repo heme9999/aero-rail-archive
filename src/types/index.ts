@@ -27,7 +27,7 @@ export interface ScaleModelItem {
   material: LocalizedString; // "合金 Diecast", "工程塑料 ABS"
   releaseYear: number;
   status: 'available' | 'discontinued' | 'limited';
-  imageUrl: string;
+  imageUrl: string; // 空字符串 = 暂无照片
   notes?: LocalizedString;
 }
 
@@ -39,7 +39,7 @@ export interface Livery {
   operatorId: string;
   description: LocalizedString;
   sideProfileSvgUrl?: string;
-  photoUrl: string;
+  photoUrl: string; // 空字符串 = 暂无照片
   isRetired: boolean;
   scaleModels: ScaleModelItem[];
 }
@@ -72,6 +72,7 @@ export interface Vehicle {
   status: VehicleStatus;
   firstServiceYear: number;
   retiredYear?: number;
+  statusLabel?: LocalizedString; // 退役的是涂装而不是机型时，替换“已退役”字样
   country: LocalizedString;
   countryCode: string;
   operatorIds: string[];
@@ -83,7 +84,7 @@ export interface Vehicle {
   };
   overview: LocalizedString;
   museumLocation?: LocalizedString; // Where visitors can see retired units
-  heroImage: string;
+  heroImage: string; // 空字符串 = 暂无照片
   liveries: Livery[];
   detailPhotos: DetailPhoto[];
   prototype?: PrototypeInfo;

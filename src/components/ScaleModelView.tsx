@@ -194,10 +194,12 @@ export const ScaleModelView: React.FC<ScaleModelViewProps> = ({
                     </span>
                   </div>
                   {/* Collector Diecast Badge */}
-                  <span className="text-[10px] font-mono font-semibold px-2 py-0.5 rounded-full bg-indigo-950/90 text-indigo-300 border border-indigo-700/80 backdrop-blur-sm shadow-sm flex items-center space-x-1">
-                    <Sparkles className="w-3 h-3 text-indigo-400" />
-                    <span>{isModelPhoto(item.model.imageUrl) ? '展出模型（非本商品）' : '真机/真车参考图'}</span>
-                  </span>
+                  {(item.model.imageUrl || item.livery.photoUrl) && (
+                    <span className="text-[10px] font-mono font-semibold px-2 py-0.5 rounded-full bg-indigo-950/90 text-indigo-300 border border-indigo-700/80 backdrop-blur-sm shadow-sm flex items-center space-x-1">
+                      <Sparkles className="w-3 h-3 text-indigo-400" />
+                      <span>{isModelPhoto(item.model.imageUrl) ? '展出模型（非本商品）' : '真机/真车参考图'}</span>
+                    </span>
+                  )}
                 </div>
 
                 <PhotoNote
