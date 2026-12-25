@@ -1816,7 +1816,7 @@ const RAW_VEHICLES: Vehicle[] = [
       zh: '法国勒布尔歇航空航天博物馆 (Le Bourget) / 美国纽约无畏号海空博物馆 / 英国布里斯托航空航天馆',
       en: 'Air and Space Museum Le Bourget (Paris) / Intrepid Museum (New York) / Aerospace Bristol (UK)',
     },
-    heroImage: 'https://upload.wikimedia.org/wikipedia/commons/e/eb/British_Airways_Concorde_G-BOAC_03.jpg',
+    heroImage: 'https://upload.wikimedia.org/wikipedia/commons/d/d1/G-BOAC_2_BAC-SNIAS_Concorde_102_British_Aws%28last_flt%29_MAN_31OCT03_%2810731832873%29.jpg',
     liveries: [
       {
         id: 'concorde-ba-union',
@@ -1824,8 +1824,8 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'standard',
         yearsActive: '1997 - 2003',
         operatorId: 'british_airways',
-        description: { zh: '查塔姆涂装的尾翼为飘逸的米字旗图案。注意：图中的 G-BOAC 是更早的 Landor 涂装，尾翼为深蓝色并带有纹章。', en: 'The Chatham scheme has a flowing Union Flag tail. Note: the photo shows G-BOAC in the earlier Landor livery, with a dark-blue tail and crest.' },
-        photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/e/eb/British_Airways_Concorde_G-BOAC_03.jpg',
+        description: { zh: '查塔姆涂装的尾翼为飘逸的米字旗图案。图中为 G-BOAC，2003 年 10 月 31 日完成最后一次飞行，抵达曼彻斯特机场。', en: 'The Chatham scheme has a flowing Union Flag tail. The photo shows G-BOAC at Manchester on 31 October 2003, after its final flight.' },
+        photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/d/d1/G-BOAC_2_BAC-SNIAS_Concorde_102_British_Aws%28last_flt%29_MAN_31OCT03_%2810731832873%29.jpg',
         isRetired: true,
         scaleModels: [
           {
@@ -1836,7 +1836,7 @@ const RAW_VEHICLES: Vehicle[] = [
             material: { zh: '纯合金 (Diecast)', en: 'Diecast Metal' },
             releaseYear: 2021,
             status: 'limited',
-            imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/e/eb/British_Airways_Concorde_G-BOAC_03.jpg',
+            imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/d/d1/G-BOAC_2_BAC-SNIAS_Concorde_102_British_Aws%28last_flt%29_MAN_31OCT03_%2810731832873%29.jpg',
             notes: { zh: '可下垂机鼻活动部件、全金属轮毂橡胶轮胎', en: 'Functional articulating droop nose, metal hubs with rubber tires' },
           },
         ],
@@ -1844,10 +1844,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: 'G-BOAC 起飞爬升', en: 'G-BOAC Climbing' },
-        caption: { zh: '爬升中的整机照，飞机为 Landor 涂装，尾翼深蓝色并带有纹章。', en: 'Full view while climbing, in Landor livery with a dark-blue tail and crest.' },
-        url: 'https://upload.wikimedia.org/wikipedia/commons/e/eb/British_Airways_Concorde_G-BOAC_03.jpg',
-        tag: { zh: '爬升', en: 'Climbing' },
+        title: { zh: 'G-BOAC 最后一次降落曼彻斯特', en: 'G-BOAC Landing at Manchester for the Last Time' },
+        caption: { zh: '2003 年 10 月 31 日，G-BOAC 在曼彻斯特机场完成最后一次降落，主轮着地，尾翼为查塔姆米字旗涂装。', en: 'G-BOAC makes its last landing at Manchester on 31 October 2003, main wheels down, with the Chatham Union Flag tail.' },
+        url: 'https://upload.wikimedia.org/wikipedia/commons/8/8d/G-BOAC_1_BAC-SNIAS_Concorde_102_British_Aws%28last_flt%29_MAN_31OCT03_%2810731626666%29.jpg',
+        tag: { zh: '着陆', en: 'Landing' },
       },
       {
         title: { zh: '协和客机主轮着地、机头抬起', en: 'Concorde on Its Main Wheels, Nose High' },
@@ -2191,7 +2191,7 @@ const RAW_VEHICLES: Vehicle[] = [
       zh: '中国拥有完全自主知识产权的新一代智能高速列车，CR400BF 采用“金凤凰”低阻力仿生流线车头与 5G 智能网联车厢，代表当代世界高铁商业运行的最高速度。',
       en: 'Chinas next-generation smart high-speed trainset with 100% independent intellectual property, featuring the "Golden Phoenix" bionic aerodynamic nose and 350 km/h commercial cruising speed.',
     },
-    heroImage: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/20241102_CR400BF-5021%40G6353.jpg/1280px-20241102_CR400BF-5021%40G6353.jpg',
+    heroImage: 'https://upload.wikimedia.org/wikipedia/commons/4/45/CR400BF-Z-3142%40BJN_%2820240619082153%29.jpg',
     liveries: [
       {
         id: 'cr400-golden-phoenix',
@@ -2199,8 +2199,8 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'standard',
         yearsActive: '2021 - 至今 / Present',
         operatorId: 'china_railway',
-        description: { zh: '注意：图中是标准型 CR400BF-5021，不是智能型 CR400BF-Z。银色车身配金黄色色带。', en: 'Note: the photo shows standard-type CR400BF-5021, not a CR400BF-Z. Silver body with golden-yellow bands.' },
-        photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/20241102_CR400BF-5021%40G6353.jpg/1280px-20241102_CR400BF-5021%40G6353.jpg',
+        description: { zh: '银色车身配红色和金黄色飘带。图中为 CR400BF-Z-3142，2024 年 6 月 19 日摄于北京南站。', en: 'Silver body with red and golden-yellow ribbons. The photo shows CR400BF-Z-3142 at Beijing South on 19 June 2024.' },
+        photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/4/45/CR400BF-Z-3142%40BJN_%2820240619082153%29.jpg',
         isRetired: false,
         scaleModels: [
           {
@@ -2211,7 +2211,7 @@ const RAW_VEHICLES: Vehicle[] = [
             material: { zh: '合金底盘 + 精工ABS (Diecast & Precision ABS)', en: 'Diecast Chassis & Precision ABS' },
             releaseYear: 2022,
             status: 'limited',
-            imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/20241102_CR400BF-5021%40G6353.jpg/1280px-20241102_CR400BF-5021%40G6353.jpg',
+            imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/4/45/CR400BF-Z-3142%40BJN_%2820240619082153%29.jpg',
             notes: { zh: '中车官方正版编号限量典藏，内置全车暖白LED车厢内饰照明与数码声音芯片', en: 'Official CRRC licensed edition with factory warm-white interior lighting and DCC sound chip' },
           },
         ],
@@ -2219,10 +2219,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '标准型 CR400BF-5021 驶入深圳北站', en: 'Standard CR400BF-5021 Entering Shenzhen North' },
-        caption: { zh: '图中是标准型 CR400BF-5021，不是智能型 CR400BF-Z。', en: 'This is standard-type CR400BF-5021, not a CR400BF-Z.' },
-        url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/20241102_CR400BF-5021%40G6353.jpg/1280px-20241102_CR400BF-5021%40G6353.jpg',
-        tag: { zh: '标准型车头', en: 'Standard Type' },
+        title: { zh: 'CR400BF-Z-3139 侧面', en: 'CR400BF-Z-3139 Side View' },
+        caption: { zh: '2026 年 9 月 29 日摄于北京，列车为 G8863 次。头车侧面可见红色和金黄色飘带，以及车号。', en: 'Taken in Beijing on 29 September 2026, on train G8863. The lead car shows the red and golden-yellow ribbons and its number.' },
+        url: 'https://upload.wikimedia.org/wikipedia/commons/2/21/CR400BF-Z-3139%40SPK_%2820260929155104%29.jpg',
+        tag: { zh: '头车侧面', en: 'Lead Car, Side View' },
       },
       {
         title: { zh: 'CR400BF-Z-3118 深圳北站智能型龙凤呈祥车体侧影', en: 'CR400BF-Z-3118 Smart Intelligent Livery at Shenzhenbei' },
@@ -2971,7 +2971,7 @@ const RAW_VEHICLES: Vehicle[] = [
       zh: '被广大火车迷亲切称呼为“绿巨人”的复兴号动力集中型动车组。用以全面升级中国广阔电气化铁路上的传统绿皮普速客车。采用靓丽的国槐绿底色配亮黄色贯穿腰线，向中国铁路数十年经典的绿色情怀致敬，在雪域高原川藏铁路拉林线上亦有一体化高原定制版飞驰。',
       en: 'Affectionately known as the "Green Giant", this 160 km/h concentrated-power EMU modernized traditional green passenger rail across China, including customized highland sets operating on the Lhasa-Nyingchi plateau line.',
     },
-    heroImage: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/FXD1-J0280%40HLC_%2820240115093352%29.jpg/1280px-FXD1-J0280%40HLC_%2820240115093352%29.jpg',
+    heroImage: 'https://upload.wikimedia.org/wikipedia/commons/1/11/FXD1-J0068%40SPK_%2820201123162222%29.jpg',
     liveries: [
       {
         id: 'cr200j-guohuai-green',
@@ -2979,8 +2979,8 @@ const RAW_VEHICLES: Vehicle[] = [
         type: 'standard',
         yearsActive: '2019 - 至今 / Present',
         operatorId: 'china_railway',
-        description: { zh: 'CR200J 的标准涂装为国槐绿配黄色腰带。注意：图中的 FXD1-J0280 是白色车身配绿色和红色的特殊涂装。', en: 'The standard CR200J scheme is locust green with a yellow stripe. Note: FXD1-J0280 in the photo wears a different white, green and red scheme.' },
-        photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/FXD1-J0280%40HLC_%2820240115093352%29.jpg/1280px-FXD1-J0280%40HLC_%2820240115093352%29.jpg',
+        description: { zh: '国槐绿车身配黄色腰带，车头前部为深灰色。图中为 FXD1-J0068，2020 年 11 月 23 日在北京牵引 D745 次。', en: 'Locust-green body with a yellow stripe and a dark-grey front. The photo shows FXD1-J0068 on train D745 in Beijing on 23 November 2020.' },
+        photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/1/11/FXD1-J0068%40SPK_%2820201123162222%29.jpg',
         isRetired: false,
         scaleModels: [
           {
@@ -2991,7 +2991,7 @@ const RAW_VEHICLES: Vehicle[] = [
             material: { zh: '重合金属动力转向架 + 高保真国槐绿珠光面漆', en: 'Diecast Mechanism & Locust Green Enamel' },
             releaseYear: 2021,
             status: 'available',
-            imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/FXD1-J0280%40HLC_%2820240115093352%29.jpg/1280px-FXD1-J0280%40HLC_%2820240115093352%29.jpg',
+            imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/1/11/FXD1-J0068%40SPK_%2820201123162222%29.jpg',
             notes: { zh: '长鸣招牌代表作，动力车推拉运行平稳，车头 LED 头尾灯真实换向，附送水贴车号', en: 'Smooth push-pull performance with reversible LED lamps and water-slide decal numbers' },
           },
         ],
@@ -3005,10 +3005,10 @@ const RAW_VEHICLES: Vehicle[] = [
         tag: { zh: '重联车钩', en: 'Coupled Noses' },
       },
       {
-        title: { zh: 'FXD1-J0280 牵引 D35 次', en: 'FXD1-J0280 on Train D35' },
-        caption: { zh: 'FXD1-J0280 为白色车身配绿色和红色，与标准国槐绿涂装不同。', en: 'FXD1-J0280 in white, green and red, different from the standard locust-green scheme.' },
-        url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/FXD1-J0280%40HLC_%2820240115093352%29.jpg/1280px-FXD1-J0280%40HLC_%2820240115093352%29.jpg',
-        tag: { zh: '白绿红涂装', en: 'White, Green and Red' },
+        title: { zh: 'FXD1-J0076 牵引 D28 次', en: 'FXD1-J0076 on Train D28' },
+        caption: { zh: '2025 年 8 月 29 日摄于北京，绿色车身配黄色腰带，列车由深圳开来。', en: 'Taken in Beijing on 29 August 2025: green body with a yellow stripe, arriving from Shenzhen.' },
+        url: 'https://upload.wikimedia.org/wikipedia/commons/d/df/FXD1-J0076%40NXH_%2820250829122240%29.jpg',
+        tag: { zh: '整列侧面', en: 'Full Train' },
       },
       {
         title: { zh: 'CR200J-2039 停靠金华站', en: 'CR200J-2039 at Jinhua' },
@@ -5740,8 +5740,8 @@ const RAW_VEHICLES: Vehicle[] = [
         yearsActive: '2007 - 至今 / Present',
         operatorId: 'singapore_airlines',
         isRetired: false,
-        description: { zh: '标准涂装为蓝金腰线和金色飞鸟尾翼。注意：图中是 SG50 彩绘的 9V-SKI，不是标准涂装的 9V-SKU。', en: 'The standard scheme has blue and gold cheatlines and a golden bird on the tail. Note: the photo shows 9V-SKI in the SG50 livery, not 9V-SKU.' },
-        photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/f/f4/Singapore_Airlines_A380_9V-SKI_at_LSZH_%2820039713823%29.jpg',
+        description: { zh: '白色机身配蓝金腰线，深蓝色尾翼上有金色飞鸟。图中为 9V-SKU，2019 年 10 月 3 日在伦敦希思罗机场跑道上。', en: 'White fuselage with blue and gold cheatlines and a golden bird on the dark-blue tail. The photo shows 9V-SKU on the runway at London Heathrow on 3 October 2019.' },
+        photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/6/68/Singapore_Airlines%2C_9V-SKU%2C_Airbus_A380-841_%2849597228007%29.jpg',
         scaleModels: [
           {
             id: 'jcw-sia-a388-standard',
@@ -5751,7 +5751,7 @@ const RAW_VEHICLES: Vehicle[] = [
             material: { zh: '锌合金 / 压铸全金属', en: 'Diecast Metal Alloy' },
             releaseYear: 2020,
             status: 'available',
-            imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/f/f4/Singapore_Airlines_A380_9V-SKI_at_LSZH_%2820039713823%29.jpg',
+            imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/6/68/Singapore_Airlines%2C_9V-SKU%2C_Airbus_A380-841_%2849597228007%29.jpg',
             notes: { zh: 'JC Wings 全金属压铸模型，配可转动罗罗 Trent 900 涡扇叶片与橡胶转动轮组', en: 'JC Wings 1:400 diecast with rolling gears and spinning Trent 900 fan blades.' },
           },
         ],
@@ -6275,10 +6275,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: '阿提哈德 A350-1000 (A6-XWF)', en: 'Etihad A350-1000 (A6-XWF)' },
-        caption: { zh: '注意：图中是空客 A350-1000，不是波音 787-9，飞机在地面。', en: 'Note: this is an Airbus A350-1000 on the ground, not a Boeing 787-9.' },
-        url: 'https://upload.wikimedia.org/wikipedia/commons/c/cc/Etihad_Airways%2C_A6-XWF%2C_Airbus_A350-1041.jpg',
-        tag: { zh: 'A350-1000', en: 'A350-1000' },
+        title: { zh: '787-9 (A6-BLP) 曼彻斯特机场起飞', en: '787-9 (A6-BLP) Taking Off from Manchester' },
+        caption: { zh: '2026 年 1 月 10 日，前轮已离地。尾翼和后机身为金、棕、米色多面体图案。', en: 'Taken on 10 January 2026 with the nose wheel off the ground. The tail and rear fuselage carry gold, brown and beige facets.' },
+        url: 'https://upload.wikimedia.org/wikipedia/commons/b/bb/Etihad_Airways_Boeing_787-9_A6-BLP_taking_off_Manchester_Airport.jpg',
+        tag: { zh: '起飞', en: 'Takeoff' },
       },
     ],
   },
@@ -6833,17 +6833,17 @@ const RAW_VEHICLES: Vehicle[] = [
       zh: '印度洋宝石之国的国家载旗航空宽体主力！斯里兰卡航空以斯里兰卡国鸟——华美开屏的“锡兰孔雀（Monara）”为图腾，机尾展开红、黄、青、绿四色绚烂羽翼，机身配以印度洋深海碧蓝波浪线条。机组空乘身着传统手工刺绣孔雀花纹莎丽，洋溢着印度洋海岛的热情与优雅。',
       en: 'Flag carrier of the pearl of the Indian Ocean, featuring the stunning colorful peacock (Monara) emblem and deep marine blue waves.',
     },
-    heroImage: 'https://upload.wikimedia.org/wikipedia/commons/3/34/Front_Sri_Lankan_A330_4R-ALT_Chennai_Jul25_R16_07941.jpg',
+    heroImage: 'https://upload.wikimedia.org/wikipedia/commons/6/6f/SriLankan_Airlines_%284R-ALM%29_Airbus_A330-343_at_Sydney_Airport.jpg',
     liveries: [
       {
         id: 'alk-a333-peacock',
-        name: { zh: '斯里兰卡航空经典五彩孔雀开屏标准涂装 (4R-ALT)', en: 'SriLankan Airlines Ceylon Peacock Livery (4R-ALT)' },
+        name: { zh: '斯里兰卡航空经典五彩孔雀开屏标准涂装 (4R-ALM)', en: 'SriLankan Airlines Ceylon Peacock Livery (4R-ALM)' },
         type: 'standard',
         yearsActive: '2014 - 至今 / Present',
         operatorId: 'srilankan_airlines',
         isRetired: false,
-        description: { zh: '标准涂装的尾翼为彩色孔雀图案。注意：图中的 4R-ALT 是 A330-200，不是 A330-300，从正前方看不到尾翼图案。', en: 'The standard scheme has a colourful peacock on the tail. Note: 4R-ALT in the photo is an A330-200, not an A330-300, and the tail artwork is hidden from the front.' },
-        photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/3/34/Front_Sri_Lankan_A330_4R-ALT_Chennai_Jul25_R16_07941.jpg',
+        description: { zh: '白色机身，尾翼为红、绿、橙色孔雀图案。图中为 A330-343 4R-ALM，2025 年 9 月在悉尼机场。', en: 'White fuselage with a red, green and orange peacock on the tail. The photo shows A330-343 4R-ALM at Sydney in September 2025.' },
+        photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/6/6f/SriLankan_Airlines_%284R-ALM%29_Airbus_A330-343_at_Sydney_Airport.jpg',
         scaleModels: [
           {
             id: 'jcw-alk-a333',
@@ -6853,7 +6853,7 @@ const RAW_VEHICLES: Vehicle[] = [
             material: { zh: '锌合金 / 压铸全金属', en: 'Diecast Metal Alloy' },
             releaseYear: 2017,
             status: 'available',
-            imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/3/34/Front_Sri_Lankan_A330_4R-ALT_Chennai_Jul25_R16_07941.jpg',
+            imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/6/6f/SriLankan_Airlines_%284R-ALM%29_Airbus_A330-343_at_Sydney_Airport.jpg',
             notes: { zh: 'JC Wings 旗舰合金 A330 模具，机尾孔雀四色渐变羽毛开印生动艳丽', en: 'JC Wings 1:400 diecast featuring the vivid peacock feather tail print.' },
           },
         ],
@@ -6861,10 +6861,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: 'A330-200 (4R-ALT) 金奈机场推出', en: 'A330-200 (4R-ALT) Pushback at Chennai' },
-        caption: { zh: '从正前方拍摄，牵引车正在推飞机。注意：这是 A330-200，不是 A330-300。', en: 'Head-on view with a tug at the nose. Note: this is an A330-200, not an A330-300.' },
-        url: 'https://upload.wikimedia.org/wikipedia/commons/3/34/Front_Sri_Lankan_A330_4R-ALT_Chennai_Jul25_R16_07941.jpg',
-        tag: { zh: '推出', en: 'Pushback' },
+        title: { zh: 'A330-343 (4R-ALL) 成田机场起飞', en: 'A330-343 (4R-ALL) Taking Off from Narita' },
+        caption: { zh: '2019 年 3 月 16 日，4R-ALL 执行 UL455 航班飞往科伦坡，前轮已抬离跑道。', en: '4R-ALL departing for Colombo as UL455 on 16 March 2019, with the nose wheel off the runway.' },
+        url: 'https://upload.wikimedia.org/wikipedia/commons/6/65/Airbus_A330-343_%E2%80%984R-ALL%E2%80%99_SriLankan_%2848595265506%29.jpg',
+        tag: { zh: '起飞', en: 'Takeoff' },
       },
     ],
   },
@@ -7837,17 +7837,17 @@ const RAW_VEHICLES: Vehicle[] = [
       zh: '全球航空业最具号召力的跨界联名文化传奇！长荣航空自 2005 年起与日本三丽鸥（Sanrio）联名打造 Hello Kitty 系列彩绘机。其中波音 777-300ER（B-16701）喷涂的“牵手机（Hand-in-Hand）”号，整机两侧长达数十米的机身上绘制了 Hello Kitty、美乐蒂、布丁狗、酷企鹅等 19 位三丽鸥全明星角色手拉手跨越地球的温馨画面，传达世界友谊无国界的美好理念。',
       en: 'The world-famous EVA Air & Sanrio crossover masterpiece ("Hand-in-Hand"). Featuring Hello Kitty, My Melody, Pompompurin, Badtz-Maru, and 19 Sanrio characters holding hands around the world.',
     },
-    heroImage: 'https://upload.wikimedia.org/wikipedia/commons/b/ba/Eva_Air_Boeing_777-300ER_B-16701_%2850859896286%29.jpg',
+    heroImage: 'https://upload.wikimedia.org/wikipedia/commons/1/13/EVA_Airways_%28Hello_Kitty_Sanrio_Family_livery%29%2C_Boeing_777-300ER%2C_B-16703_-_TPE_%2836358191660%29.jpg',
     liveries: [
       {
         id: 'eva-77w-hand-in-hand',
-        name: { zh: '三丽鸥全明星牵手跨越地球特别彩绘 (B-16701)', en: 'Sanrio Family Hand-in-Hand Special Livery (B-16701)' },
+        name: { zh: '三丽鸥全明星牵手跨越地球特别彩绘 (B-16703)', en: 'Sanrio Family Hand-in-Hand Special Livery (B-16703)' },
         type: 'special',
         yearsActive: '2013 - 至今 / Present',
         operatorId: 'eva_air',
         isRetired: false,
-        description: { zh: '注意：图中的 B-16701 是星空联盟涂装，白色机身、黑色尾翼，不是 Hello Kitty 彩绘。', en: 'Note: B-16701 in the photo wears the white Star Alliance livery with a black tail, not the Hello Kitty livery.' },
-        photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/b/ba/Eva_Air_Boeing_777-300ER_B-16701_%2850859896286%29.jpg',
+        description: { zh: '白色机身绘有手牵手的 Hello Kitty 等三丽鸥角色，尾翼为长荣绿色。图中为 B-16703，2017 年 8 月在台湾桃园机场地面。', en: 'Hello Kitty and other Sanrio characters hand in hand on a white fuselage, with the green EVA tail. The photo shows B-16703 on the ground at Taiwan Taoyuan in August 2017.' },
+        photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/1/13/EVA_Airways_%28Hello_Kitty_Sanrio_Family_livery%29%2C_Boeing_777-300ER%2C_B-16703_-_TPE_%2836358191660%29.jpg',
         scaleModels: [
           {
             id: 'ph-eva-kitty-400',
@@ -7857,7 +7857,7 @@ const RAW_VEHICLES: Vehicle[] = [
             material: { zh: '合金压铸机身与官方授权细腻彩绘', en: 'Diecast Metal with Licensed Multi-Color Tampo' },
             releaseYear: 2014,
             status: 'available',
-            imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/b/ba/Eva_Air_Boeing_777-300ER_B-16701_%2850859896286%29.jpg',
+            imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/1/13/EVA_Airways_%28Hello_Kitty_Sanrio_Family_livery%29%2C_Boeing_777-300ER%2C_B-16703_-_TPE_%2836358191660%29.jpg',
             notes: { zh: '模玩界极具纪念价值的 Kitty 系列经典收藏，精细呈现每个三丽鸥角色的表情与细节', en: 'Famous 1:400 diecast model replicating EVA Air\'s flagship Sanrio jet.' },
           },
         ],
@@ -7865,10 +7865,10 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
     detailPhotos: [
       {
-        title: { zh: 'B-16701 星空联盟涂装', en: 'B-16701 in Star Alliance Livery' },
-        caption: { zh: '注意：图中是星空联盟涂装，不是 Hello Kitty 彩绘。来源没有注明机场。', en: 'Note: this is the Star Alliance livery, not the Hello Kitty one. The source does not name the airport.' },
-        url: 'https://upload.wikimedia.org/wikipedia/commons/b/ba/Eva_Air_Boeing_777-300ER_B-16701_%2850859896286%29.jpg',
-        tag: { zh: '星空联盟涂装', en: 'Star Alliance' },
+        title: { zh: 'B-16703 桃园机场进近', en: 'B-16703 on Approach to Taoyuan' },
+        caption: { zh: '2018 年 7 月 15 日，B-16703 放下起落架，进近桃园机场 05L 跑道，机身可见 Hello Kitty 等三丽鸥角色。', en: 'B-16703 on final approach to runway 05L at Taoyuan on 15 July 2018, gear down, with Hello Kitty and other Sanrio characters on the fuselage.' },
+        url: 'https://upload.wikimedia.org/wikipedia/commons/8/8e/B-16703_EVA_Airways_Boeing_777-35E%28ER%29_Final_Approach_TPE_RW05L_20180715%284X6%29.jpg',
+        tag: { zh: '进近', en: 'Approach' },
       },
     ],
   },

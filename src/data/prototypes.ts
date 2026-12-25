@@ -520,9 +520,9 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       zh: '中国普速干线迈入动车时代的核心试验平台。首次实现了传统机车牵引与动力分散动车组客室服务设施的一体化兼容整合。',
       en: 'The pioneering push-pull standard EMU prototype, modernizing China non-high-speed trunk rail networks.'
     },
-    photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/0/00/FXD1-J0280%40HLC_%2820240115093352%29.jpg',
-    photoCaption: { zh: '图为量产车 FXD1-J0280，2024 年 1 月，不是先导试验车', en: 'Production unit FXD1-J0280 in January 2024, not a prototype' },
-    liveryName: { zh: '国槐绿配黄色双腰线经典提速涂装', en: 'Locust Green with Double Yellow Waistlines' },
+    photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/e/ea/CR200J-3_002%40BCR_%2820170927152741%29.jpg',
+    photoCaption: { zh: '图为 CR200J 动力车样车 CR200J-3 002，2017 年 9 月 27 日，北京国家铁道试验中心', en: 'CR200J power car prototype CR200J-3 002 at the National Railway Test Centre, Beijing, 27 September 2017' },
+    liveryName: { zh: '白色车身配蓝色条带（图中状态）', en: 'White with a blue band (as photographed)' },
     currentStatus: { zh: '持续承担普速电气化提速客车任务', en: 'In service on national electrified lines' },
   },
 
