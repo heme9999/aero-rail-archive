@@ -1,6 +1,7 @@
 import { useState, useMemo } from 'react';
 import { VEHICLES, OPERATORS, CONTINENT_ORDER, COUNTRY_ORDER } from './data/database';
-import type { Vehicle } from './types';
+import { matchesVehicle, queryTerms } from './lib/search';
+import { useSelectedVehicle } from './lib/useSelectedVehicle';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { FilterBar } from './components/FilterBar';
@@ -20,7 +21,7 @@ export function App() {
   const [selectedOperator, setSelectedOperator] = useState<string>('all');
   const [selectedBrand, setSelectedBrand] = useState<string>('all');
 
-  const [selectedVehicle, setSelectedVehicle] = useState<Vehicle | null>(null);
+  const { vehicle: selectedVehicle, open: openVehicle, close: closeVehicle } = useSelectedVehicle();
   const [isSubmitOpen, setIsSubmitOpen] = useState<boolean>(false);
 
   // Compute overall stats
@@ -57,61 +58,10 @@ export function App() {
 
   // Filter vehicles
   const filteredVehicles = useMemo(() => {
+    const terms = queryTerms(searchQuery);
     const filtered = VEHICLES.filter((vehicle) => {
       // 1. Search Query
-      if (searchQuery.trim()) {
-        const query = searchQuery.toLowerCase().trim();
-        const matchNameZh = vehicle.modelName.zh.toLowerCase().includes(query);
-        const matchNameEn = vehicle.modelName.en.toLowerCase().includes(query);
-        const matchCode = vehicle.code.toLowerCase().includes(query);
-        const matchMfgZh = vehicle.manufacturer.zh.toLowerCase().includes(query);
-        const matchMfgEn = vehicle.manufacturer.en.toLowerCase().includes(query);
-        const matchCountry = vehicle.country.zh.toLowerCase().includes(query);
-        
-        // Search in liveries
-        const matchLivery = vehicle.liveries.some(
-          (liv) =>
-            liv.name.zh.toLowerCase().includes(query) ||
-            liv.name.en.toLowerCase().includes(query)
-        );
-
-        // Search in models
-        const matchModel = vehicle.liveries.some((liv) =>
-          liv.scaleModels.some(
-            (m) =>
-              m.brand.toLowerCase().includes(query) ||
-              m.itemCode.toLowerCase().includes(query) ||
-              m.scale.toLowerCase().includes(query)
-          )
-        );
-
-        // Search in prototypes
-        const matchPrototype = vehicle.prototype ? (
-          vehicle.prototype.name.zh.toLowerCase().includes(query) ||
-          vehicle.prototype.name.en.toLowerCase().includes(query) ||
-          vehicle.prototype.codeNumber.toLowerCase().includes(query) ||
-          vehicle.prototype.significance.zh.toLowerCase().includes(query) ||
-          vehicle.prototype.significance.en.toLowerCase().includes(query) ||
-          vehicle.prototype.testLocation.zh.toLowerCase().includes(query) ||
-          vehicle.prototype.testLocation.en.toLowerCase().includes(query) ||
-          vehicle.prototype.liveryName.zh.toLowerCase().includes(query) ||
-          vehicle.prototype.liveryName.en.toLowerCase().includes(query)
-        ) : false;
-
-        if (
-          !matchNameZh &&
-          !matchNameEn &&
-          !matchCode &&
-          !matchMfgZh &&
-          !matchMfgEn &&
-          !matchCountry &&
-          !matchLivery &&
-          !matchModel &&
-          !matchPrototype
-        ) {
-          return false;
-        }
-      }
+      if (!matchesVehicle(vehicle, terms)) return false;
 
       // 2. Category
       if (effectiveCategory !== 'all' && vehicle.category !== effectiveCategory) {
@@ -209,6 +159,23 @@ export function App() {
     setSelectedBrand('all');
   };
 
+  // 切换标签页时清掉会与之冲突的下拉筛选，避免两处条件互相矛盾
+  const handleTabChange = (tab: string) => {
+    setActiveTab(tab);
+    setSelectedCategory('all');
+    if (tab === 'retired') setSelectedStatus('all');
+  };
+
+  const handleCategoryChange = (category: string) => {
+    if (activeTab === 'aviation' || activeTab === 'railway') setActiveTab('all');
+    setSelectedCategory(category);
+  };
+
+  const handleStatusChange = (status: string) => {
+    if (activeTab === 'retired') setActiveTab('all');
+    setSelectedStatus(status);
+  };
+
   const handleSelectTag = (tag: string) => {
     if (searchQuery.trim().toLowerCase() === tag.trim().toLowerCase()) {
       setSearchQuery('');
@@ -222,15 +189,23 @@ export function App() {
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col font-sans selection:bg-sky-500 selection:text-white">
+      <a
+        href="#archive"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:px-4 focus:py-2 focus:rounded-xl focus:bg-sky-500 focus:text-slate-950 focus:font-semibold"
+      >
+        跳到档案列表 / Skip to archive
+      </a>
+
       {/* Header */}
       <Header
         activeTab={activeTab}
-        setActiveTab={setActiveTab}
+        setActiveTab={handleTabChange}
         searchQuery={searchQuery}
         setSearchQuery={setSearchQuery}
         onOpenSubmit={() => setIsSubmitOpen(true)}
       />
 
+      <main className="flex-1 w-full">
       {/* Hero Section */}
       <Hero
         totalVehicles={totalVehicles}
@@ -243,20 +218,22 @@ export function App() {
 
       {/* Scale Models Dedicated View OR Vehicle Grid */}
       {activeTab === 'models' ? (
-        <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-1 w-full">
+        <section id="archive" tabIndex={-1} className="outline-none scroll-mt-40 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
           <ScaleModelView
             vehicles={VEHICLES}
-            onSelectVehicle={(v) => setSelectedVehicle(v)}
+            searchQuery={searchQuery}
+            onClearSearch={() => setSearchQuery('')}
+            onSelectVehicle={openVehicle}
           />
-        </main>
+        </section>
       ) : (
         <>
           {/* Filter Bar */}
           <FilterBar
-            selectedCategory={selectedCategory}
-            setSelectedCategory={setSelectedCategory}
-            selectedStatus={selectedStatus}
-            setSelectedStatus={setSelectedStatus}
+            selectedCategory={effectiveCategory}
+            setSelectedCategory={handleCategoryChange}
+            selectedStatus={effectiveStatus}
+            setSelectedStatus={handleStatusChange}
             selectedCountry={selectedCountry}
             setSelectedCountry={setSelectedCountry}
             selectedOperator={selectedOperator}
@@ -269,7 +246,7 @@ export function App() {
           />
 
           {/* Main Grid Content */}
-          <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-1 w-full">
+          <section id="archive" tabIndex={-1} className="outline-none scroll-mt-40 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
             
             {/* Section sub-heading */}
             <div className="mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-800 pb-3">
@@ -295,12 +272,12 @@ export function App() {
                   )}
                 </h2>
                 <p className="text-xs text-slate-400 font-mono">
-                  点击任意卡片查看 2D 侧视涂装演变细节、技术参数及各大模型厂商对应开模货号
+                  点击任意卡片查看涂装演变细节、技术参数及各大模型厂商对应货号
                 </p>
               </div>
 
-              <div className="text-xs text-slate-400 font-mono flex items-center gap-1 select-none">
-                <span>当前收录:</span>
+              <div role="status" className="text-xs text-slate-400 font-mono flex items-center gap-1 select-none">
+                <span>当前显示:</span>
                 <span className="text-sky-400 font-bold tabular-nums px-1.5 py-0.5 rounded bg-sky-500/10 border border-sky-500/20">{filteredVehicles.length}</span>
                 <span>/ {totalVehicles} 款</span>
               </div>
@@ -313,14 +290,14 @@ export function App() {
                   <VehicleCard
                     key={vehicle.id}
                     vehicle={vehicle}
-                    onSelect={(v) => setSelectedVehicle(v)}
+                    onSelect={openVehicle}
                   />
                 ))}
               </div>
             ) : (
               /* Empty state */
               <div className="bg-slate-900/60 craft-border rounded-2xl p-12 text-center max-w-md mx-auto my-12 space-y-4">
-                <SearchX className="w-12 h-12 text-slate-500 mx-auto" />
+                <SearchX className="w-12 h-12 text-slate-400 mx-auto" />
                 <h3 className="text-base font-bold text-white">
                   未找到匹配档案 / No Records Found
                 </h3>
@@ -335,20 +312,18 @@ export function App() {
                 </button>
               </div>
             )}
-          </main>
+          </section>
         </>
       )}
 
-      {/* Modals */}
-      <VehicleModal
-        vehicle={selectedVehicle}
-        onClose={() => setSelectedVehicle(null)}
-      />
+      </main>
 
-      <SubmitModal
-        isOpen={isSubmitOpen}
-        onClose={() => setIsSubmitOpen(false)}
-      />
+      {/* Modals */}
+      {selectedVehicle && (
+        <VehicleModal key={selectedVehicle.id} vehicle={selectedVehicle} onClose={closeVehicle} />
+      )}
+
+      {isSubmitOpen && <SubmitModal onClose={() => setIsSubmitOpen(false)} />}
 
       {/* Footer */}
       <Footer />

@@ -2940,12 +2940,6 @@ const RAW_VEHICLES: Vehicle[] = [
         url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/JR_Central_SCMaglev_L0_Series_Shinkansen_201408081006.jpg/1280px-JR_Central_SCMaglev_L0_Series_Shinkansen_201408081006.jpg',
         tag: { zh: '603时速车头', en: 'Record-Breaking Nose' },
       },
-      {
-        title: { zh: '侧向超导电磁铁与低温杜瓦瓶冷冻液系统安装舱位', en: 'Superconducting Bogie Magnets & Cryogenic Enclosures' },
-        caption: { zh: '铌钛合金超导线圈浸泡在液氦深冷环境中，零电阻产生高达 5 特斯拉的强磁场实现自稳定悬浮。', en: 'Liquid-helium cooled NbTi superconducting magnets producing 5 Tesla levitation fields.' },
-        url: 'https://upload.wikimedia.org/wikipedia/commons/d/df/SCMaglev_L0_Series_Yamanashi_Test_Center.jpg',
-        tag: { zh: '超导磁体结构', en: 'Superconducting Bogie' },
-      },
     ],
   },
 

@@ -1,7 +1,10 @@
 import React from 'react';
 import type { Vehicle } from '../types';
 import { OPERATORS } from '../data/database';
-import { Plane, Train, Gauge, Users, ArrowUpRight, Box, History, Camera } from 'lucide-react';
+import { vehicleHref } from '../lib/useSelectedVehicle';
+import { ArchiveImage } from './ArchiveImage';
+import { StatusBadge } from './StatusBadge';
+import { Plane, Train, Gauge, Users, ArrowUpRight, Box, Camera } from 'lucide-react';
 
 interface VehicleCardProps {
   vehicle: Vehicle;
@@ -10,7 +13,6 @@ interface VehicleCardProps {
 
 export const VehicleCard: React.FC<VehicleCardProps> = ({ vehicle, onSelect }) => {
   const isAviation = vehicle.category === 'aviation';
-  const isRetired = vehicle.status === 'retired';
 
   // Gather all unique scale model brands associated with this vehicle's liveries
   const modelBrands = Array.from(
@@ -25,17 +27,16 @@ export const VehicleCard: React.FC<VehicleCardProps> = ({ vehicle, onSelect }) =
   );
 
   return (
-    <div
-      onClick={() => onSelect(vehicle)}
-      className="btn-press group relative bg-slate-900/90 rounded-2xl craft-border craft-border-hover transition-[transform,border-color,box-shadow] duration-200 ease-out flex flex-col overflow-hidden cursor-pointer active:scale-[0.985] select-none"
+    <article
+      className="vehicle-card btn-press group relative bg-slate-900/90 rounded-2xl craft-border craft-border-hover transition-[transform,border-color,box-shadow] duration-200 ease-out flex flex-col overflow-hidden cursor-pointer active:scale-[0.985] select-none"
     >
       {/* Image & Overlay Header */}
       <div className="relative h-48 sm:h-52 w-full overflow-hidden bg-slate-950">
-        <img
-          src={vehicle.heroImage}
-          alt={vehicle.modelName.en}
+        <ArchiveImage
+          url={vehicle.heroImage}
+          alt={vehicle.modelName.zh}
+          sizes="(min-width: 1024px) 400px, (min-width: 768px) 45vw, 92vw"
           className="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-500 ease-out"
-          loading="lazy"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent pointer-events-none" />
 
@@ -50,21 +51,11 @@ export const VehicleCard: React.FC<VehicleCardProps> = ({ vehicle, onSelect }) =
             }`}
           >
             {isAviation ? <Plane className="w-3.5 h-3.5 text-sky-400" /> : <Train className="w-3.5 h-3.5 text-amber-400" />}
-            <span>{isAviation ? '航空民航 / Aviation' : '高速铁道 / Railway'}</span>
+            <span>{isAviation ? '航空民航 / Aviation' : '铁道 / Railway'}</span>
           </span>
 
           {/* Status Tag */}
-          {isRetired ? (
-            <span className="inline-flex items-center space-x-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-rose-950/80 text-rose-300 border border-rose-500/30 backdrop-blur-md">
-              <History className="w-3 h-3 text-rose-400" />
-              <span>已退役 ({vehicle.retiredYear})</span>
-            </span>
-          ) : (
-            <span className="inline-flex items-center space-x-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-950/80 text-emerald-300 border border-emerald-500/30 backdrop-blur-md">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-              <span>现役运营 / In Service</span>
-            </span>
-          )}
+          <StatusBadge vehicle={vehicle} />
         </div>
 
         {/* Badges on bottom */}
@@ -93,7 +84,18 @@ export const VehicleCard: React.FC<VehicleCardProps> = ({ vehicle, onSelect }) =
           {/* Bilingual Title */}
           <div className="mb-2">
             <h3 className="text-base sm:text-lg font-bold text-white group-hover:text-sky-400 transition-colors duration-150">
-              {vehicle.modelName.zh}
+              <a
+                href={vehicleHref(vehicle.id)}
+                onClick={(e) => {
+                  // 保留 Ctrl/⌘/Shift 点击“在新标签页打开”的浏览器默认行为
+                  if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+                  e.preventDefault();
+                  onSelect(vehicle);
+                }}
+                className="outline-none after:absolute after:inset-0 after:z-10 after:rounded-2xl focus-visible:after:ring-2 focus-visible:after:ring-inset focus-visible:after:ring-sky-400"
+              >
+                {vehicle.modelName.zh}
+              </a>
             </h3>
             <p className="text-xs text-slate-400 font-mono tracking-tight">
               {vehicle.modelName.en}
@@ -125,7 +127,7 @@ export const VehicleCard: React.FC<VehicleCardProps> = ({ vehicle, onSelect }) =
 
           {/* Operators */}
           <div className="flex flex-wrap items-center gap-1.5 mb-3">
-            <span className="text-[11px] text-slate-500 font-mono">运营/航司:</span>
+            <span className="text-[11px] text-slate-400 font-mono">运营/航司:</span>
             {vehicle.operatorIds.map((opId) => {
               const op = OPERATORS[opId];
               return (
@@ -177,6 +179,6 @@ export const VehicleCard: React.FC<VehicleCardProps> = ({ vehicle, onSelect }) =
         )}
 
       </div>
-    </div>
+    </article>
   );
 };

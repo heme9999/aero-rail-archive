@@ -50,6 +50,13 @@ npm run dev
 npm run build
 ```
 
+### 5. 图片核对与署名
+图片来自 Wikimedia Commons。新增或更换图片后请运行：
+```bash
+npm run images:check   # 核对图片是否存在、路径是否正确
+npm run images:update  # 同时更新作者与许可信息 (src/data/imageCredits.ts)
+```
+
 ---
 
 ## 🌐 在线体验 / Live Demo

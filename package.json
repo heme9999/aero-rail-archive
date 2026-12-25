@@ -8,7 +8,9 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "npm run build && wrangler dev",
-    "deploy": "npm run build && wrangler deploy"
+    "deploy": "npm run build && wrangler deploy",
+    "images:check": "node scripts/update-image-credits.mjs",
+    "images:update": "node scripts/update-image-credits.mjs --write"
   },
   "dependencies": {
     "lucide-react": "^1.55.0",

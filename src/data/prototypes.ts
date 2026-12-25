@@ -35,7 +35,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       zh: '开启“Xtra Widebody”宽体新纪元的首发原型机。全机碳纤维复合材料应用比例高达 53%，配备劳斯莱斯遄达 XWB 引擎。机身侧面呈现修长典雅的机体流线与标志性墨镜侠风挡，验证了一体化机翼弯曲弧度自动气动调节与客舱压力舒适度。',
       en: 'The first flight prototype of the A350 XWB, featuring 53% composite airframe and Rolls-Royce Trent XWB turbofans, showcasing the sleek side profile and sunglasses cockpit.'
     },
-    photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/5/52/Airbus_A350-941_F-WWCF_MSN002_ILA_Berlin_2016_17.jpg',
+    photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/3/3f/Airbus_A350-941_F-WWCF_MSN002_ILA_Berlin_2016_17.jpg',
     liveryName: { zh: '空中客车碳纤维复合材料 (Carbon Fibre) 科技原厂涂装 (机身侧面特写)', en: 'Airbus Carbon Fiber House Demonstration Livery (Side Profile)' },
     currentStatus: { zh: '空中客车集团专属飞行试验平台与航展展示机', en: 'Active Airbus flight test and demonstration platform' },
   },
@@ -305,7 +305,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
       zh: '极地探险与热带海岛短距起降（STOL）的通用航空传奇原型。验证了可在未经铺设沙滩、极地雪地与海面浮筒间自由换装的通用起落架架构。',
       en: 'The legendary STOL utility bush plane prototype, capable of operating from ice caps, sandbars, and water floats.'
     },
-    photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/f/ff/Winair_DHC-6_Twin_Otter_%40_SXM.jpg',
+    photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/b/be/Winair_DHC-6_Twin_Otter_%40_SXM.jpg',
     liveryName: { zh: '德哈维兰加拿大经典红白原厂涂装', en: 'de Havilland Canada Classic Factory Colors' },
     currentStatus: { zh: '加拿大航空航天遗产中心典藏', en: 'Preserved in Canadian Aviation Heritage' },
   },

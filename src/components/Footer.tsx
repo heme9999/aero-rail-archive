@@ -1,10 +1,12 @@
 import React from 'react';
 import { Globe } from 'lucide-react';
 
+const YEAR = new Date().getFullYear();
+
 export const Footer: React.FC = () => {
   return (
-    <footer className="mt-16 border-t border-slate-800/80 bg-slate-950 py-10 px-4 sm:px-6 lg:px-8 text-xs text-slate-500">
-      <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+    <footer className="mt-16 border-t border-slate-800/80 bg-slate-950 py-10 text-xs text-slate-400">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
         
         {/* Left branding */}
         <div className="space-y-1.5 text-center md:text-left">
@@ -14,8 +16,11 @@ export const Footer: React.FC = () => {
           <p className="max-w-xl text-slate-400">
             致力于为全球飞机爱好者（Aviation Geeks）、铁道迷（Railfans / Spotters）及模型收藏家（Scale Modelers）打造的现代开放图鉴与退役数字化档案馆。
           </p>
-          <p className="font-mono text-[11px] text-slate-500">
+          <p className="font-mono text-[11px] text-slate-400">
             Dedicated digital encyclopedia & scale model archives for spotters, historians, and scale model enthusiasts worldwide.
+          </p>
+          <p className="max-w-xl text-slate-400">
+            图片来自 Wikimedia Commons，著作权归各作者所有；作者与许可信息列于每份载具详情的图片下方。
           </p>
         </div>
 
@@ -41,8 +46,8 @@ export const Footer: React.FC = () => {
 
       </div>
 
-      <div className="max-w-7xl mx-auto mt-6 pt-6 border-t border-slate-900 text-center text-[11px] text-slate-600 font-mono">
-        © {new Date().getFullYear()} AERO·RAIL ARCHIVE. 非盈利爱好者图鉴收录项目 / Non-profit Enthusiast Project.
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6 pt-6 border-t border-slate-900 text-center text-[11px] text-slate-400 font-mono">
+        © {YEAR} AERO·RAIL ARCHIVE. 非盈利爱好者图鉴收录项目 / Non-profit Enthusiast Project.
       </div>
     </footer>
   );

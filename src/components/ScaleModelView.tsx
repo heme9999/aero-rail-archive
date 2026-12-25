@@ -1,9 +1,14 @@
 import React, { useState } from 'react';
 import type { Vehicle, ScaleModelItem, Livery } from '../types';
-import { ExternalLink, Sparkles, Filter } from 'lucide-react';
+import { ExternalLink, Sparkles, Filter, SearchX } from 'lucide-react';
+import { isModelPhoto } from '../lib/images';
+import { matchesModel, queryTerms } from '../lib/search';
+import { ArchiveImage } from './ArchiveImage';
 
 interface ScaleModelViewProps {
   vehicles: Vehicle[];
+  searchQuery: string;
+  onClearSearch: () => void;
   onSelectVehicle: (v: Vehicle) => void;
 }
 
@@ -15,6 +20,8 @@ interface FlattenedModel {
 
 export const ScaleModelView: React.FC<ScaleModelViewProps> = ({
   vehicles,
+  searchQuery,
+  onClearSearch,
   onSelectVehicle,
 }) => {
   const [selectedBrandFilter, setSelectedBrandFilter] = useState<string>('all');
@@ -50,7 +57,10 @@ export const ScaleModelView: React.FC<ScaleModelViewProps> = ({
     { label: 'HO 比例 (1:87) 16.5mm', id: 'HO' },
   ];
 
+  const terms = queryTerms(searchQuery);
+
   const filteredModels = allModels.filter((item) => {
+    if (!matchesModel(item.vehicle, item.livery, item.model, terms)) return false;
     if (
       selectedBrandFilter !== 'all' &&
       !item.model.brand.toLowerCase().includes(selectedBrandFilter.toLowerCase())
@@ -83,12 +93,17 @@ export const ScaleModelView: React.FC<ScaleModelViewProps> = ({
           收录 Aviation400、JC Wings、GeminiJets 飞机合金模型，以及日本 KATO、TOMIX，中国中车文创、长鸣火模等铁道模型品牌。
           从微缩模型的货号 SKU 直接溯源真实世界中的原型车号、涂装年代与服役历史。
         </p>
+        <p className="mt-2 text-xs text-slate-400 max-w-3xl leading-relaxed">
+          标注“真机/真车参考图”的照片为对应真机/真车，并非模型实物；货号与在售状态请以厂商官方信息为准。
+        </p>
 
         {/* Brand Filter Pills */}
         <div className="mt-4 flex flex-wrap gap-2">
           {brands.map((b) => (
             <button
               key={b.id}
+              type="button"
+              aria-pressed={selectedBrandFilter === b.id}
               onClick={() => setSelectedBrandFilter(b.id)}
               className={`btn-press px-3.5 py-1.5 text-xs rounded-xl font-mono transition-colors border select-none active:scale-95 cursor-pointer ${
                 selectedBrandFilter === b.id
@@ -108,6 +123,7 @@ export const ScaleModelView: React.FC<ScaleModelViewProps> = ({
           <Filter className="w-3.5 h-3.5 text-purple-400" />
           <span className="text-slate-400 font-mono">比例筛选 Scale:</span>
           <select
+            aria-label="模型比例 / Scale"
             value={selectedScaleFilter}
             onChange={(e) => setSelectedScaleFilter(e.target.value)}
             className="bg-slate-900/80 text-slate-200 border border-white/[0.08] hover:border-white/[0.2] rounded-xl px-3 py-1.5 focus:outline-none focus:border-purple-500 font-medium cursor-pointer transition-colors shadow-sm"
@@ -127,6 +143,24 @@ export const ScaleModelView: React.FC<ScaleModelViewProps> = ({
         </div>
       </div>
 
+      {filteredModels.length === 0 && (
+        <div className="bg-slate-900/60 craft-border rounded-2xl p-8 text-center max-w-md mx-auto space-y-4">
+          <SearchX className="w-10 h-10 text-slate-400 mx-auto" aria-hidden="true" />
+          <p className="text-sm text-slate-300">没有符合条件的模型 / No matching models</p>
+          <button
+            type="button"
+            onClick={() => {
+              setSelectedBrandFilter('all');
+              setSelectedScaleFilter('all');
+              onClearSearch();
+            }}
+            className="btn-press px-4 py-2 rounded-xl text-xs font-semibold bg-purple-600 text-white hover:bg-purple-500"
+          >
+            清除搜索与筛选 / Reset
+          </button>
+        </div>
+      )}
+
       {/* Grid of Models */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
         {filteredModels.map((item) => (
@@ -137,11 +171,15 @@ export const ScaleModelView: React.FC<ScaleModelViewProps> = ({
             <div>
               {/* Model Photo Banner with Showroom Styling */}
               <div className="relative h-48 bg-slate-950 overflow-hidden border-b border-purple-900/40">
-                <img
-                  src={item.model.imageUrl || item.livery.photoUrl}
-                  alt={`${item.model.brand} ${item.model.itemCode}`}
+                <ArchiveImage
+                  url={item.model.imageUrl || item.livery.photoUrl}
+                  alt={
+                    isModelPhoto(item.model.imageUrl)
+                      ? `${item.model.brand} ${item.model.itemCode} 相关实体模型照片`
+                      : `${item.vehicle.modelName.zh} 真实载具参考图`
+                  }
+                  sizes="(min-width: 1024px) 400px, (min-width: 768px) 45vw, 92vw"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  loading="lazy"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent" />
 
@@ -158,7 +196,7 @@ export const ScaleModelView: React.FC<ScaleModelViewProps> = ({
                   {/* Collector Diecast Badge */}
                   <span className="text-[10px] font-mono font-semibold px-2 py-0.5 rounded-full bg-indigo-950/90 text-indigo-300 border border-indigo-700/80 backdrop-blur-sm shadow-sm flex items-center space-x-1">
                     <Sparkles className="w-3 h-3 text-indigo-400" />
-                    <span>模型典藏 · DIECAST</span>
+                    <span>{isModelPhoto(item.model.imageUrl) ? '模型实拍' : '真机/真车参考图'}</span>
                   </span>
                 </div>
 
@@ -178,7 +216,7 @@ export const ScaleModelView: React.FC<ScaleModelViewProps> = ({
                 <div className="bg-slate-950/80 p-3 rounded-xl border border-slate-800 mb-3 space-y-1">
                   <div className="flex items-center justify-between text-[10px] text-sky-400 font-mono uppercase">
                     <span>复刻真实载具原型 Prototype</span>
-                    <span className="text-slate-500 text-[10px]">1:1 实车映射</span>
+                    <span className="text-slate-400 text-[10px]">1:1 实车映射</span>
                   </div>
                   <div className="text-sm font-bold text-white group-hover:text-sky-300 transition-colors">
                     {item.vehicle.modelName.zh}
@@ -208,7 +246,7 @@ export const ScaleModelView: React.FC<ScaleModelViewProps> = ({
             </div>
 
             {/* Bottom Status & Jump to Real Prototype */}
-            <div className="mt-4 pt-3 border-t border-slate-800 flex items-center justify-between">
+            <div className="mx-4 mb-4 pt-3 border-t border-slate-800 flex items-center justify-between">
               <div>
                 {item.model.status === 'limited' && (
                   <span className="text-xs text-amber-400 font-mono font-semibold">★ 限量典藏 Limited</span>

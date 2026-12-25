@@ -1,6 +1,11 @@
-import React, { useState, useEffect, useCallback } from 'react';
+import React, { useState } from 'react';
 import type { Vehicle } from '../types';
 import { OPERATORS } from '../data/database';
+import { isModelPhoto } from '../lib/images';
+import { useDialog } from '../lib/useDialog';
+import { ArchiveImage, ImageCredit } from './ArchiveImage';
+import { StatusBadge } from './StatusBadge';
+import { Lightbox } from './Lightbox';
 import {
   X,
   Plane,
@@ -9,131 +14,72 @@ import {
   Building,
   Camera,
   Maximize2,
-  ArrowLeft,
-  ChevronLeft,
-  ChevronRight,
   FlaskConical,
 } from 'lucide-react';
 
 interface VehicleModalProps {
-  vehicle: Vehicle | null;
+  vehicle: Vehicle;
   onClose: () => void;
 }
 
 export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) => {
-  if (!vehicle) return null;
-
   const [activeLiveryId, setActiveLiveryId] = useState<string>(
     vehicle.liveries[0]?.id || ''
   );
   const [activeDetailPhotoIndex, setActiveDetailPhotoIndex] = useState<number | null>(null);
   const [isPrototypePhotoOpen, setIsPrototypePhotoOpen] = useState<boolean>(false);
-
-  // Sync active livery if vehicle changes
-  useEffect(() => {
-    if (vehicle) {
-      setActiveLiveryId(vehicle.liveries[0]?.id || '');
-      setActiveDetailPhotoIndex(null);
-      setIsPrototypePhotoOpen(false);
-    }
-  }, [vehicle?.id]);
+  const dialogRef = useDialog(onClose);
 
   const activeLivery =
     vehicle.liveries.find((l) => l.id === activeLiveryId) || vehicle.liveries[0];
 
   const isAviation = vehicle.category === 'aviation';
-  const isRetired = vehicle.status === 'retired';
 
   const activeDetailPhoto =
-    activeDetailPhotoIndex !== null && vehicle.detailPhotos
-      ? vehicle.detailPhotos[activeDetailPhotoIndex]
-      : null;
+    activeDetailPhotoIndex !== null ? vehicle.detailPhotos[activeDetailPhotoIndex] : null;
 
-  const handlePrevPhoto = useCallback(() => {
-    if (vehicle.detailPhotos && vehicle.detailPhotos.length > 0) {
-      setActiveDetailPhotoIndex((prev) => {
-        if (prev === null) return 0;
-        return prev > 0 ? prev - 1 : vehicle.detailPhotos.length - 1;
-      });
-    }
-  }, [vehicle]);
-
-  const handleNextPhoto = useCallback(() => {
-    if (vehicle.detailPhotos && vehicle.detailPhotos.length > 0) {
-      setActiveDetailPhotoIndex((prev) => {
-        if (prev === null) return 0;
-        return prev < vehicle.detailPhotos.length - 1 ? prev + 1 : 0;
-      });
-    }
-  }, [vehicle]);
-
-  const handleClosePhoto = useCallback(() => {
-    setActiveDetailPhotoIndex(null);
-  }, []);
-
-  // Keyboard navigation: Escape closes photo or modal; Arrow keys navigate photos
-  useEffect(() => {
-    const handleKeyDown = (e: KeyboardEvent) => {
-      if (isPrototypePhotoOpen) {
-        if (e.key === 'Escape') {
-          e.preventDefault();
-          e.stopPropagation();
-          setIsPrototypePhotoOpen(false);
-        }
-      } else if (activeDetailPhotoIndex !== null) {
-        if (e.key === 'Escape') {
-          e.preventDefault();
-          e.stopPropagation();
-          handleClosePhoto();
-        } else if (e.key === 'ArrowLeft') {
-          e.preventDefault();
-          handlePrevPhoto();
-        } else if (e.key === 'ArrowRight') {
-          e.preventDefault();
-          handleNextPhoto();
-        }
-      } else {
-        if (e.key === 'Escape') {
-          onClose();
-        }
-      }
-    };
-
-    window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [isPrototypePhotoOpen, activeDetailPhotoIndex, handleClosePhoto, handlePrevPhoto, handleNextPhoto, onClose]);
+  const stepPhoto = (step: number) => {
+    const count = vehicle.detailPhotos.length;
+    setActiveDetailPhotoIndex((prev) => (prev === null ? 0 : (prev + step + count) % count));
+  };
+  const handlePrevPhoto = () => stepPhoto(-1);
+  const handleNextPhoto = () => stepPhoto(1);
+  const handleClosePhoto = () => setActiveDetailPhotoIndex(null);
 
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-950/80 backdrop-blur-md flex items-center justify-center p-3 sm:p-6 animate-backdrop-enter">
-      <div className="relative w-full max-w-5xl bg-slate-900 craft-border rounded-2xl shadow-2xl overflow-hidden flex flex-col max-h-[92vh] animate-modal-enter">
+    <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-950/80 backdrop-blur-md flex items-center justify-center p-3 sm:p-6 animate-backdrop-enter"
+      onMouseDown={(e) => {
+        if (e.target === e.currentTarget) onClose();
+      }}
+    >
+      <div
+        ref={dialogRef}
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="vehicle-dialog-title"
+        tabIndex={-1}
+        className="outline-none relative w-full max-w-5xl bg-slate-900 craft-border rounded-2xl shadow-2xl overflow-hidden flex flex-col max-h-[92vh] animate-modal-enter"
+      >
         
         {/* Header Bar */}
         <div className="sticky top-0 z-20 bg-slate-950/95 border-b border-white/[0.08] px-5 py-4 flex items-center justify-between backdrop-blur-sm">
-          <div className="flex items-center space-x-3">
+          <div className="flex items-center gap-3 min-w-0">
             <span
-              className={`p-2 rounded-xl ${
+              className={`shrink-0 hidden sm:block p-2 rounded-xl ${
                 isAviation ? 'bg-sky-950 text-sky-400 border border-sky-500/30' : 'bg-amber-950 text-amber-400 border border-amber-500/30'
               }`}
             >
               {isAviation ? <Plane className="w-5 h-5" /> : <Train className="w-5 h-5" />}
             </span>
-            <div>
-              <div className="flex items-center space-x-2">
-                <h2 className="text-lg sm:text-xl font-bold text-white">
+            <div className="min-w-0">
+              <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                <h2 id="vehicle-dialog-title" className="text-lg sm:text-xl font-bold text-white">
                   {vehicle.modelName.zh}
                 </h2>
                 <span className="font-mono text-xs px-2 py-0.5 rounded-md bg-slate-800 text-sky-400 border border-white/[0.08]">
                   {vehicle.code}
                 </span>
-                {isRetired ? (
-                  <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-rose-950/80 text-rose-300 border border-rose-500/30">
-                    已退役 ({vehicle.retiredYear})
-                  </span>
-                ) : (
-                  <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-emerald-950/80 text-emerald-300 border border-emerald-500/30">
-                    现役服役
-                  </span>
-                )}
+                <StatusBadge vehicle={vehicle} />
               </div>
               <p className="text-xs text-slate-400 font-mono">
                 {vehicle.modelName.en}
@@ -143,7 +89,7 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
 
           <button
             onClick={onClose}
-            className="btn-press p-2 rounded-xl bg-slate-800/80 hover:bg-slate-700 text-slate-400 hover:text-white transition-colors border border-white/[0.08] active:scale-95 cursor-pointer"
+            className="btn-press shrink-0 ml-3 p-2.5 rounded-xl bg-slate-800/80 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors border border-white/[0.08] active:scale-95 cursor-pointer"
             aria-label="关闭弹窗"
           >
             <X className="w-5 h-5" />
@@ -156,10 +102,13 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
           {/* Top Hero Banner & Specs */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
             {/* Main Picture */}
-            <div className="lg:col-span-7 rounded-2xl overflow-hidden border border-slate-800 bg-slate-950 relative group">
-              <img
-                src={activeLivery?.photoUrl || vehicle.heroImage}
-                alt={vehicle.modelName.en}
+            <div className="lg:col-span-7">
+            <div className="rounded-2xl overflow-hidden border border-slate-800 bg-slate-950 relative group">
+              <ArchiveImage
+                url={activeLivery?.photoUrl || vehicle.heroImage}
+                alt={`${vehicle.modelName.zh} · ${activeLivery?.name.zh ?? ''}`}
+                sizes="(min-width: 1024px) 560px, 92vw"
+                eager
                 className="w-full h-64 sm:h-80 object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-transparent pointer-events-none" />
@@ -169,6 +118,8 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
                 <div className="font-mono text-slate-400 text-xs">{activeLivery?.name.en}</div>
               </div>
             </div>
+            <ImageCredit url={activeLivery?.photoUrl || vehicle.heroImage} className="mt-2" />
+            </div>
 
             {/* Quick Specs & Overview */}
             <div className="lg:col-span-5 space-y-4">
@@ -177,28 +128,28 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
                   技术性能参数 / Technical Specifications
                 </div>
                 
-                <div className="flex items-center justify-between py-1 border-b border-slate-900">
-                  <span className="text-slate-400">制造厂商 Manufacturer:</span>
+                <div className="flex items-center justify-between gap-4 py-1 border-b border-slate-900">
+                  <span className="text-slate-400 shrink-0 max-w-[45%]">制造厂商 Manufacturer:</span>
                   <span className="text-white font-semibold text-right">{vehicle.manufacturer.zh}</span>
                 </div>
 
-                <div className="flex items-center justify-between py-1 border-b border-slate-900">
-                  <span className="text-slate-400">最高极速 Max Speed:</span>
+                <div className="flex items-center justify-between gap-4 py-1 border-b border-slate-900">
+                  <span className="text-slate-400 shrink-0 max-w-[45%]">最高极速 Max Speed:</span>
                   <span className="text-sky-300 font-bold text-right">{vehicle.specs.maxSpeed}</span>
                 </div>
 
-                <div className="flex items-center justify-between py-1 border-b border-slate-900">
-                  <span className="text-slate-400">定员/载客 Capacity:</span>
+                <div className="flex items-center justify-between gap-4 py-1 border-b border-slate-900">
+                  <span className="text-slate-400 shrink-0 max-w-[45%]">定员/载客 Capacity:</span>
                   <span className="text-white text-right">{vehicle.specs.capacity}</span>
                 </div>
 
-                <div className="flex items-center justify-between py-1 border-b border-slate-900">
-                  <span className="text-slate-400">{isAviation ? '最大航程 Range' : '牵引功率 Output'}:</span>
+                <div className="flex items-center justify-between gap-4 py-1 border-b border-slate-900">
+                  <span className="text-slate-400 shrink-0 max-w-[45%]">{isAviation ? '最大航程 Range' : '牵引功率 Output'}:</span>
                   <span className="text-white text-right">{vehicle.specs.rangeOrPower}</span>
                 </div>
 
-                <div className="flex items-center justify-between py-1">
-                  <span className="text-slate-400">车体/机身尺寸 Dimensions:</span>
+                <div className="flex items-center justify-between gap-4 py-1">
+                  <span className="text-slate-400 shrink-0 max-w-[45%]">车体/机身尺寸 Dimensions:</span>
                   <span className="text-slate-300 text-right">{vehicle.specs.length}</span>
                 </div>
               </div>
@@ -229,9 +180,9 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
 
           {/* Overview text (bilingual in same context) */}
           <div className="bg-slate-950/70 rounded-2xl p-5 border border-slate-800">
-            <h4 className="text-xs font-mono font-bold text-slate-400 uppercase tracking-wider mb-2">
+            <h3 className="text-xs font-mono font-bold text-slate-400 uppercase tracking-wider mb-2">
               载具历史档案 / Vehicle Overview & Legacy
-            </h4>
+            </h3>
             <p className="text-sm text-slate-200 leading-relaxed mb-2">
               {vehicle.overview.zh}
             </p>
@@ -297,21 +248,23 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
                   {/* Prototype Image with zoom trigger */}
                   <div className="lg:col-span-5 flex flex-col justify-between">
-                    <div
+                    <button
+                      type="button"
                       onClick={() => setIsPrototypePhotoOpen(true)}
-                      className="group relative rounded-xl overflow-hidden border border-sky-800/60 bg-slate-900 shadow-md cursor-pointer"
+                      aria-label={`放大查看：${vehicle.prototype.name.zh}`}
+                      className="group relative block w-full text-left rounded-xl overflow-hidden border border-sky-800/60 bg-slate-900 shadow-md cursor-pointer"
                     >
                       <div className="h-48 sm:h-56 overflow-hidden">
-                        <img
-                          src={vehicle.prototype.photoUrl}
-                          alt={vehicle.prototype.name.zh}
+                        <ArchiveImage
+                          url={vehicle.prototype.photoUrl}
+                          alt={`${vehicle.prototype.name.zh} 档案参考图`}
+                          sizes="(min-width: 1024px) 400px, 92vw"
                           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                          loading="lazy"
                         />
                       </div>
                       <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-transparent to-transparent pointer-events-none" />
                       <div className="absolute top-2.5 right-2.5 px-2 py-0.5 rounded bg-slate-950/80 text-[10px] font-mono font-semibold text-sky-300 border border-sky-800 backdrop-blur-sm">
-                        {isAviation ? '原型真机实拍' : '原型样车实拍'}
+                        参考实拍 / Reference
                       </div>
                       <div className="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between pointer-events-none">
                         <span className="text-[11px] font-mono font-semibold px-2 py-0.5 rounded bg-slate-950/90 text-sky-300 border border-sky-800 backdrop-blur-sm truncate max-w-[200px]">
@@ -321,10 +274,11 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
                           <Maximize2 className="w-3.5 h-3.5" />
                         </div>
                       </div>
-                    </div>
-                    <div className="mt-2 text-center text-[11px] text-slate-400 font-mono">
-                      {vehicle.prototype.name.zh} ({vehicle.prototype.codeNumber})
-                    </div>
+                    </button>
+                    <p className="mt-2 text-[11px] text-slate-400">
+                      配图可能是同型号的其他机号/车号，实际拍摄对象以下方图片来源为准。
+                    </p>
+                    <ImageCredit url={vehicle.prototype.photoUrl} className="mt-1" />
                   </div>
 
                   {/* Right: Technical milestones & specifications */}
@@ -402,15 +356,17 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
 
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
                 {vehicle.detailPhotos.map((photo, idx) => (
-                  <div
+                  <button
+                    type="button"
                     key={idx}
                     onClick={() => setActiveDetailPhotoIndex(idx)}
-                    className="group relative bg-slate-900 rounded-xl overflow-hidden border border-slate-800 hover:border-sky-500/70 transition-all cursor-pointer flex flex-col justify-between"
+                    className="group relative text-left bg-slate-900 rounded-xl overflow-hidden border border-slate-800 hover:border-sky-500/70 transition-all cursor-pointer flex flex-col justify-between"
                   >
                     <div className="relative h-44 overflow-hidden bg-slate-950">
-                      <img
-                        src={photo.url}
-                        alt={photo.title.en}
+                      <ArchiveImage
+                        url={photo.url}
+                        alt={photo.title.zh}
+                        sizes="(min-width: 1024px) 310px, (min-width: 640px) 45vw, 92vw"
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent" />
@@ -433,7 +389,7 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
                         {photo.caption.zh}
                       </p>
                     </div>
-                  </div>
+                  </button>
                 ))}
               </div>
             </div>
@@ -459,6 +415,7 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
                 return (
                   <button
                     key={liv.id}
+                    aria-pressed={isSelected}
                     onClick={() => setActiveLiveryId(liv.id)}
                     className={`btn-press px-3.5 py-2 rounded-xl text-xs font-medium whitespace-nowrap transition-colors border select-none active:scale-95 cursor-pointer ${
                       isSelected
@@ -512,7 +469,7 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
                   </div>
 
                   {activeLivery.scaleModels.length === 0 ? (
-                    <div className="text-xs text-slate-500 font-mono py-2">
+                    <div className="text-xs text-slate-400 font-mono py-2">
                       暂无主流厂商对应开模记录 / No scale models archived yet.
                     </div>
                   ) : (
@@ -525,11 +482,15 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
                           <div>
                             {/* Model photo preview with collector badge */}
                             <div className="relative h-36 bg-slate-950 overflow-hidden border-b border-purple-900/40">
-                              <img
-                                src={m.imageUrl || activeLivery.photoUrl}
-                                alt={`${m.brand} ${m.itemCode}`}
+                              <ArchiveImage
+                                url={m.imageUrl || activeLivery.photoUrl}
+                                alt={
+                                  isModelPhoto(m.imageUrl)
+                                    ? `${m.brand} ${m.itemCode} 相关实体模型照片`
+                                    : `${vehicle.modelName.zh} 真实载具参考图`
+                                }
+                                sizes="(min-width: 640px) 440px, 92vw"
                                 className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
-                                loading="lazy"
                               />
                               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent" />
                               <div className="absolute top-2 left-2 right-2 flex items-center justify-between">
@@ -542,7 +503,7 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
                                   </span>
                                 </div>
                                 <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-indigo-950/90 text-indigo-300 border border-indigo-700/80 backdrop-blur-sm">
-                                  模型典藏 DIECAST
+                                  {isModelPhoto(m.imageUrl) ? '模型实拍' : '真机/真车参考图'}
                                 </span>
                               </div>
                             </div>
@@ -565,7 +526,7 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
                               {m.notes && (
                                 <p className="text-[11px] text-slate-400 leading-tight">
                                   特点: {m.notes.zh}
-                                  <span className="block text-[10px] text-slate-500 font-mono mt-0.5">{m.notes.en}</span>
+                                  <span className="block text-[10px] text-slate-400 font-mono mt-0.5">{m.notes.en}</span>
                                 </p>
                               )}
                             </div>
@@ -573,7 +534,7 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
 
                           {/* Status Badge */}
                           <div className="p-3 pt-0 border-t border-slate-800/80 flex items-center justify-between text-[11px] mt-2">
-                            <span className="text-slate-500 font-mono">收藏状态:</span>
+                            <span className="text-slate-400 font-mono">收藏状态:</span>
                             {m.status === 'limited' && (
                               <span className="text-amber-400 font-mono font-semibold">★ 限量典藏 Limited Edition</span>
                             )}
@@ -599,219 +560,100 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
 
       </div>
 
-      {/* Lightbox Modal for Fullscreen Close-up Image */}
       {activeDetailPhoto && activeDetailPhotoIndex !== null && (
-        <div
-          className="fixed inset-0 z-[100] bg-slate-950/95 backdrop-blur-xl flex flex-col justify-between select-none animate-backdrop-enter"
-          onClick={handleClosePhoto}
-        >
-          {/* Top Navigation Bar */}
-          <div
-            className="w-full bg-slate-900/90 border-b border-white/[0.08] px-4 sm:px-6 py-3 flex items-center justify-between z-10 backdrop-blur-md shrink-0 shadow-lg"
-            onClick={(e) => e.stopPropagation()}
-          >
-            {/* Left: Prominent Back to Vehicle Details Button */}
-            <button
-              onClick={handleClosePhoto}
-              className="btn-press flex items-center space-x-2 px-3 sm:px-4 py-2 rounded-xl bg-slate-800 hover:bg-sky-500 hover:text-slate-950 text-slate-200 transition-colors text-xs sm:text-sm font-semibold group shadow-sm border border-white/[0.08] hover:border-sky-400 active:scale-95 cursor-pointer"
-              title="返回车型详情 (Esc) / Back to Vehicle Details"
-            >
-              <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform text-sky-400 group-hover:text-slate-950" />
-              <span>← 返回车型详情 / Back to Details</span>
-              <kbd className="hidden sm:inline-block ml-1.5 px-1.5 py-0.5 text-[10px] font-mono bg-slate-900 text-slate-400 group-hover:bg-sky-600 group-hover:text-white rounded border border-white/[0.1]">
-                ESC
-              </kbd>
-            </button>
-
-            {/* Center: Vehicle Name & Photo Index Indicator */}
-            <div className="flex items-center space-x-2 text-center">
+        <Lightbox
+          url={activeDetailPhoto.url}
+          alt={activeDetailPhoto.title.zh}
+          label={`特写大图：${activeDetailPhoto.title.zh}`}
+          heading={
+            <>
               <span className="hidden md:inline-block text-xs font-semibold text-slate-300 max-w-[260px] truncate">
                 {vehicle.modelName.zh}
               </span>
-              <span className="hidden md:inline-block text-slate-600">/</span>
-              <span className="text-xs font-mono font-bold text-sky-400 bg-sky-950/80 px-2.5 py-1 rounded-full border border-sky-500/30">
-                特写 <span className="tabular-nums">{activeDetailPhotoIndex + 1}</span> / <span className="tabular-nums">{vehicle.detailPhotos.length}</span>
+              <span className="text-xs font-mono font-bold text-sky-400 bg-sky-950/80 px-2.5 py-1 rounded-full border border-sky-500/30 tabular-nums whitespace-nowrap">
+                特写 {activeDetailPhotoIndex + 1} / {vehicle.detailPhotos.length}
               </span>
-            </div>
-
-            {/* Right: Close Viewer Button (returns to Vehicle Details) */}
-            <button
-              onClick={handleClosePhoto}
-              className="btn-press flex items-center space-x-1.5 px-3 py-2 rounded-xl bg-slate-800 hover:bg-rose-500 hover:text-white text-slate-300 transition-colors text-xs font-medium border border-white/[0.08] active:scale-95 cursor-pointer"
-              title="关闭特写返回车型详情 (Esc) / Close photo viewer"
-            >
-              <span className="hidden sm:inline">关闭特写</span>
-              <X className="w-4 h-4" />
-            </button>
-          </div>
-
-          {/* Main Photo Area with Navigation Arrows */}
-          <div
-            className="relative flex-1 flex items-center justify-center p-3 sm:p-6 overflow-hidden min-h-0"
-            onClick={(e) => e.stopPropagation()}
-          >
-            {/* Previous button */}
-            {vehicle.detailPhotos.length > 1 && (
-              <button
-                onClick={handlePrevPhoto}
-                className="absolute left-3 sm:left-6 z-20 p-2.5 sm:p-3 rounded-full bg-slate-900/80 hover:bg-sky-500 hover:text-slate-950 text-white border border-slate-700 transition-all backdrop-blur-md shadow-xl hover:scale-105"
-                title="上一张 (←) / Previous photo"
-              >
-                <ChevronLeft className="w-5 h-5 sm:w-6 sm:h-6" />
-              </button>
-            )}
-
-            {/* Photo */}
-            <div className="relative max-h-full max-w-full flex items-center justify-center">
-              <img
-                src={activeDetailPhoto.url}
-                alt={activeDetailPhoto.title.en}
-                className="max-h-[58vh] sm:max-h-[66vh] w-auto max-w-full rounded-2xl object-contain border border-slate-800 shadow-2xl"
-              />
-            </div>
-
-            {/* Next button */}
-            {vehicle.detailPhotos.length > 1 && (
-              <button
-                onClick={handleNextPhoto}
-                className="absolute right-3 sm:right-6 z-20 p-2.5 sm:p-3 rounded-full bg-slate-900/80 hover:bg-sky-500 hover:text-slate-950 text-white border border-slate-700 transition-all backdrop-blur-md shadow-xl hover:scale-105"
-                title="下一张 (→) / Next photo"
-              >
-                <ChevronRight className="w-5 h-5 sm:w-6 sm:h-6" />
-              </button>
-            )}
-          </div>
-
-          {/* Bottom Info Bar with Metadata and Thumbnails */}
-          <div
-            className="w-full bg-slate-900/95 border-t border-slate-800 px-4 sm:px-6 py-3.5 z-10 backdrop-blur-md shrink-0 shadow-2xl"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <div className="max-w-5xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-3">
-              <div className="space-y-1">
-                <div className="flex items-center space-x-2 flex-wrap gap-y-1">
-                  <span className="text-xs font-mono px-2 py-0.5 rounded bg-sky-950 text-sky-400 border border-sky-800">
-                    {activeDetailPhoto.tag.zh} / {activeDetailPhoto.tag.en}
-                  </span>
-                  <h3 className="text-sm sm:text-base font-bold text-white">
-                    {activeDetailPhoto.title.zh}
-                  </h3>
-                  <span className="text-xs text-slate-400 font-mono hidden lg:inline">
-                    ({activeDetailPhoto.title.en})
-                  </span>
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed max-w-3xl">
-                  {activeDetailPhoto.caption.zh}
-                </p>
-                <p className="text-[11px] text-slate-400 font-mono leading-tight max-w-3xl">
-                  {activeDetailPhoto.caption.en}
-                </p>
+            </>
+          }
+          onClose={handleClosePhoto}
+          onPrev={vehicle.detailPhotos.length > 1 ? handlePrevPhoto : undefined}
+          onNext={vehicle.detailPhotos.length > 1 ? handleNextPhoto : undefined}
+        >
+          <div className="max-w-5xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-3">
+            <div className="space-y-1 min-w-0">
+              <div className="flex items-center flex-wrap gap-x-2 gap-y-1">
+                <span className="text-xs font-mono px-2 py-0.5 rounded bg-sky-950 text-sky-400 border border-sky-800">
+                  {activeDetailPhoto.tag.zh} / {activeDetailPhoto.tag.en}
+                </span>
+                <h3 className="text-sm sm:text-base font-bold text-white">{activeDetailPhoto.title.zh}</h3>
+                <span className="text-xs text-slate-400 font-mono hidden lg:inline">
+                  ({activeDetailPhoto.title.en})
+                </span>
               </div>
-
-              {/* Thumbnails quick selector */}
-              {vehicle.detailPhotos.length > 1 && (
-                <div className="flex items-center space-x-2 overflow-x-auto pb-1 md:pb-0 shrink-0">
-                  {vehicle.detailPhotos.map((p, idx) => (
-                    <button
-                      key={idx}
-                      onClick={() => setActiveDetailPhotoIndex(idx)}
-                      className={`relative w-12 h-10 sm:w-14 sm:h-11 rounded-lg overflow-hidden border-2 transition-all shrink-0 ${
-                        idx === activeDetailPhotoIndex
-                          ? 'border-sky-400 ring-2 ring-sky-500/40 scale-105'
-                          : 'border-slate-700 opacity-60 hover:opacity-100 hover:border-slate-500'
-                      }`}
-                      title={p.title.zh}
-                    >
-                      <img src={p.url} alt="" className="w-full h-full object-cover" />
-                    </button>
-                  ))}
-                </div>
-              )}
+              <p className="text-xs text-slate-300 leading-relaxed max-w-3xl">{activeDetailPhoto.caption.zh}</p>
+              <p className="text-[11px] text-slate-400 font-mono leading-tight max-w-3xl">
+                {activeDetailPhoto.caption.en}
+              </p>
+              <ImageCredit url={activeDetailPhoto.url} />
             </div>
+
+            {vehicle.detailPhotos.length > 1 && (
+              <div className="flex items-center gap-2 overflow-x-auto p-1 shrink-0">
+                {vehicle.detailPhotos.map((p, idx) => (
+                  <button
+                    type="button"
+                    key={idx}
+                    onClick={() => setActiveDetailPhotoIndex(idx)}
+                    aria-label={`查看第 ${idx + 1} 张：${p.title.zh}`}
+                    aria-current={idx === activeDetailPhotoIndex}
+                    className={`relative w-12 h-10 sm:w-14 sm:h-11 rounded-lg overflow-hidden border-2 transition-all shrink-0 ${
+                      idx === activeDetailPhotoIndex
+                        ? 'border-sky-400 ring-2 ring-sky-500/40'
+                        : 'border-slate-700 opacity-60 hover:opacity-100 hover:border-slate-500'
+                    }`}
+                  >
+                    <ArchiveImage url={p.url} alt="" sizes="56px" className="w-full h-full object-cover" />
+                  </button>
+                ))}
+              </div>
+            )}
           </div>
-        </div>
+        </Lightbox>
       )}
 
-      {/* Lightbox Modal for Prototype Image */}
       {isPrototypePhotoOpen && vehicle.prototype && (
-        <div
-          className="fixed inset-0 z-[100] bg-slate-950/95 backdrop-blur-xl flex flex-col justify-between select-none animate-backdrop-enter"
-          onClick={() => setIsPrototypePhotoOpen(false)}
+        <Lightbox
+          url={vehicle.prototype.photoUrl}
+          alt={`${vehicle.prototype.name.zh} 档案参考图`}
+          label={`原型档案大图：${vehicle.prototype.name.zh}`}
+          heading={
+            <span className="hidden sm:inline text-xs font-mono font-bold text-sky-400 bg-sky-950/80 px-2.5 py-1 rounded-full border border-sky-500/30">
+              🔬 原型档案参考图 / Prototype Reference
+            </span>
+          }
+          onClose={() => setIsPrototypePhotoOpen(false)}
         >
-          {/* Top Bar */}
-          <div
-            className="w-full bg-slate-900/90 border-b border-white/[0.08] px-4 sm:px-6 py-3 flex items-center justify-between z-10 backdrop-blur-md shrink-0 shadow-lg"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <button
-              onClick={() => setIsPrototypePhotoOpen(false)}
-              className="btn-press flex items-center space-x-2 px-3 sm:px-4 py-2 rounded-xl bg-slate-800 hover:bg-sky-500 hover:text-slate-950 text-slate-200 transition-colors text-xs sm:text-sm font-semibold group shadow-sm border border-white/[0.08] hover:border-sky-400 active:scale-95 cursor-pointer"
-              title="返回车型详情 (Esc)"
-            >
-              <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform text-sky-400 group-hover:text-slate-950" />
-              <span>← 返回车型详情 / Back to Details</span>
-              <kbd className="hidden sm:inline-block ml-1.5 px-1.5 py-0.5 text-[10px] font-mono bg-slate-900 text-slate-400 group-hover:bg-sky-600 group-hover:text-white rounded border border-white/[0.1]">
-                ESC
-              </kbd>
-            </button>
-
-            <div className="flex items-center space-x-2 text-center">
-              <span className="text-xs font-mono font-bold text-sky-400 bg-sky-950/80 px-2.5 py-1 rounded-full border border-sky-500/30">
-                🔬 原型机实拍全屏大图 / Prototype Fullscreen
-              </span>
-            </div>
-
-            <button
-              onClick={() => setIsPrototypePhotoOpen(false)}
-              className="btn-press flex items-center space-x-1.5 px-3 py-2 rounded-xl bg-slate-800 hover:bg-rose-500 hover:text-white text-slate-300 transition-colors text-xs font-medium border border-white/[0.08] active:scale-95 cursor-pointer"
-            >
-              <span className="hidden sm:inline">关闭</span>
-              <X className="w-4 h-4" />
-            </button>
-          </div>
-
-          {/* Main Photo */}
-          <div
-            className="relative flex-1 flex items-center justify-center p-3 sm:p-6 overflow-hidden min-h-0"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <img
-              src={vehicle.prototype.photoUrl}
-              alt={vehicle.prototype.name.zh}
-              className="max-w-full max-h-full object-contain rounded-lg shadow-2xl transition-all duration-300 select-none pointer-events-auto"
-            />
-          </div>
-
-          {/* Bottom Bar Info */}
-          <div
-            className="w-full bg-slate-900/95 border-t border-slate-800 px-4 sm:px-6 py-3.5 z-10 backdrop-blur-md shrink-0 shadow-lg"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <div className="max-w-4xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-3">
-              <div>
-                <div className="flex items-center space-x-2 flex-wrap">
-                  <span className="text-sm sm:text-base font-bold text-white">
-                    {vehicle.prototype.name.zh} ({vehicle.prototype.codeNumber})
-                  </span>
-                  <span className="text-xs font-mono px-2 py-0.5 rounded bg-sky-950 text-sky-300 border border-sky-800">
-                    {vehicle.prototype.liveryName.zh}
-                  </span>
-                </div>
-                <p className="text-xs text-slate-300 mt-1 max-w-3xl">
-                  {vehicle.prototype.significance.zh}
-                </p>
-              </div>
-              <div className="text-right shrink-0">
-                <span className="text-xs font-mono text-emerald-400 block">
-                  状态: {vehicle.prototype.currentStatus.zh}
-                </span>
-                <span className="text-[11px] font-mono text-slate-400 block mt-0.5">
-                  节点: {vehicle.prototype.firstDate.zh}
+          <div className="max-w-5xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-3">
+            <div className="min-w-0">
+              <div className="flex items-center flex-wrap gap-x-2 gap-y-1">
+                <h3 className="text-sm sm:text-base font-bold text-white">
+                  {vehicle.prototype.name.zh} ({vehicle.prototype.codeNumber})
+                </h3>
+                <span className="text-xs font-mono px-2 py-0.5 rounded bg-sky-950 text-sky-300 border border-sky-800">
+                  {vehicle.prototype.liveryName.zh}
                 </span>
               </div>
+              <p className="text-xs text-slate-300 mt-1 max-w-3xl line-clamp-4 md:line-clamp-none">
+                {vehicle.prototype.significance.zh}
+              </p>
+              <ImageCredit url={vehicle.prototype.photoUrl} className="mt-1" />
+            </div>
+            <div className="md:text-right md:max-w-xs shrink-0 text-[11px] font-mono text-slate-400 space-y-0.5">
+              <p className="text-emerald-400">状态: {vehicle.prototype.currentStatus.zh}</p>
+              <p>节点: {vehicle.prototype.firstDate.zh}</p>
             </div>
           </div>
-        </div>
+        </Lightbox>
       )}
 
     </div>

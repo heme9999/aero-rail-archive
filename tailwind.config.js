@@ -7,7 +7,12 @@ export default {
   darkMode: 'class',
   theme: {
     extend: {
+      spacing: {
+        4.5: '1.125rem',
+      },
       colors: {
+        slate: { 850: '#172033' },
+        sky: { 850: '#0a5580' },
         aero: {
           50: '#f0f9ff',
           100: '#e0f2fe',

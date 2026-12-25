@@ -41,21 +41,22 @@ export const FilterBar: React.FC<FilterBarProps> = ({
     Boolean(searchQuery?.trim());
 
   return (
-    <div className="bg-slate-900/50 backdrop-blur-xl border-b border-white/[0.06] py-3 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3 text-xs">
+    <div className="bg-slate-900/50 backdrop-blur-xl border-b border-white/[0.06] py-3">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-3 text-xs">
         
         {/* Left Filter Selectors */}
-        <div className="flex flex-wrap items-center gap-2 sm:gap-2.5">
-          <div className="flex items-center text-slate-400 font-mono pr-1 font-medium">
+        <div className="w-full sm:w-auto grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2 sm:gap-2.5">
+          <div className="flex items-center text-slate-400 font-mono pr-1 font-medium col-span-2">
             <Filter className="w-3.5 h-3.5 mr-1.5 text-sky-400" />
             <span>筛选 Filters:</span>
           </div>
 
           {/* Category */}
           <select
+            aria-label="领域 / Domain"
             value={selectedCategory}
             onChange={(e) => setSelectedCategory(e.target.value)}
-            className="bg-slate-900/80 text-slate-200 border border-white/[0.08] hover:border-white/[0.2] rounded-xl px-3 py-1.5 focus:outline-none focus:border-sky-500/80 focus:ring-1 focus:ring-sky-500/30 font-medium cursor-pointer transition-colors shadow-sm"
+            className="bg-slate-900/80 text-slate-200 border border-white/[0.08] hover:border-white/[0.2] rounded-xl w-full sm:w-auto min-w-0 px-3 py-2 sm:py-1.5 focus:outline-none focus:border-sky-500/80 focus:ring-1 focus:ring-sky-500/30 font-medium cursor-pointer transition-colors shadow-sm"
           >
             <option value="all">领域: 全部 / All Domains</option>
             <option value="aviation">✈️ 航空民航 / Aviation</option>
@@ -64,20 +65,23 @@ export const FilterBar: React.FC<FilterBarProps> = ({
 
           {/* Status */}
           <select
+            aria-label="状态 / Status"
             value={selectedStatus}
             onChange={(e) => setSelectedStatus(e.target.value)}
-            className="bg-slate-900/80 text-slate-200 border border-white/[0.08] hover:border-white/[0.2] rounded-xl px-3 py-1.5 focus:outline-none focus:border-sky-500/80 focus:ring-1 focus:ring-sky-500/30 font-medium cursor-pointer transition-colors shadow-sm"
+            className="bg-slate-900/80 text-slate-200 border border-white/[0.08] hover:border-white/[0.2] rounded-xl w-full sm:w-auto min-w-0 px-3 py-2 sm:py-1.5 focus:outline-none focus:border-sky-500/80 focus:ring-1 focus:ring-sky-500/30 font-medium cursor-pointer transition-colors shadow-sm"
           >
             <option value="all">状态: 全部 / All Status</option>
             <option value="active">🟢 现役运营 / In Service</option>
             <option value="retired">🏛️ 已退役经典 / Retired</option>
+            <option value="prototype">🔬 试验样车 / Prototype</option>
           </select>
 
           {/* Country Grouped by Continent */}
           <select
+            aria-label="国家或地区 / Country"
             value={selectedCountry}
             onChange={(e) => setSelectedCountry(e.target.value)}
-            className="bg-slate-900/80 text-slate-200 border border-white/[0.08] hover:border-white/[0.2] rounded-xl px-3 py-1.5 focus:outline-none focus:border-sky-500/80 focus:ring-1 focus:ring-sky-500/30 font-medium cursor-pointer transition-colors shadow-sm"
+            className="bg-slate-900/80 text-slate-200 border border-white/[0.08] hover:border-white/[0.2] rounded-xl w-full sm:w-auto min-w-0 px-3 py-2 sm:py-1.5 focus:outline-none focus:border-sky-500/80 focus:ring-1 focus:ring-sky-500/30 font-medium cursor-pointer transition-colors shadow-sm"
           >
             <option value="all">国家/地区: 全部 / All Countries</option>
             <optgroup label="🌏 亚洲 / Asia">
@@ -109,7 +113,6 @@ export const FilterBar: React.FC<FilterBarProps> = ({
               <option value="FR">🇫🇷 法国 / France</option>
               <option value="GB">🇬🇧 英国 / United Kingdom</option>
               <option value="NL">🇳🇱 荷兰 / Netherlands</option>
-              <option value="EU">🇪🇺 欧洲联合 / Europe</option>
             </optgroup>
             <optgroup label="🌎 北美洲 / North America">
               <option value="US">🇺🇸 美国 / United States</option>
@@ -118,9 +121,10 @@ export const FilterBar: React.FC<FilterBarProps> = ({
 
           {/* Operator Selector Grouped by Continent and Domain */}
           <select
+            aria-label="运营机构 / Operator"
             value={selectedOperator}
             onChange={(e) => setSelectedOperator(e.target.value)}
-            className="bg-slate-900/80 text-slate-200 border border-white/[0.08] hover:border-white/[0.2] rounded-xl px-3 py-1.5 focus:outline-none focus:border-sky-500/80 focus:ring-1 focus:ring-sky-500/30 font-medium cursor-pointer transition-colors shadow-sm"
+            className="bg-slate-900/80 text-slate-200 border border-white/[0.08] hover:border-white/[0.2] rounded-xl w-full sm:w-auto min-w-0 px-3 py-2 sm:py-1.5 focus:outline-none focus:border-sky-500/80 focus:ring-1 focus:ring-sky-500/30 font-medium cursor-pointer transition-colors shadow-sm"
           >
             <option value="all">运营机构: 全部 / All Operators</option>
             <optgroup label="✈️ 亚洲航空公司 / Asian Airlines">
@@ -205,9 +209,10 @@ export const FilterBar: React.FC<FilterBarProps> = ({
 
           {/* Model Brands */}
           <select
+            aria-label="模型品牌 / Model brand"
             value={selectedBrand}
             onChange={(e) => setSelectedBrand(e.target.value)}
-            className="bg-slate-900/80 text-slate-200 border border-white/[0.08] hover:border-white/[0.2] rounded-xl px-3 py-1.5 focus:outline-none focus:border-sky-500/80 focus:ring-1 focus:ring-sky-500/30 font-medium cursor-pointer transition-colors shadow-sm"
+            className="bg-slate-900/80 text-slate-200 border border-white/[0.08] hover:border-white/[0.2] rounded-xl w-full sm:w-auto min-w-0 px-3 py-2 sm:py-1.5 focus:outline-none focus:border-sky-500/80 focus:ring-1 focus:ring-sky-500/30 font-medium cursor-pointer transition-colors shadow-sm"
           >
             <option value="all">模型品牌: 全部 / All Model Brands</option>
             <option value="Aviation400">✈️ Aviation400 (飞度)</option>

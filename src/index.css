@@ -49,10 +49,33 @@
 /* Tactile press feedback (Emil design engineering principle) */
 .btn-press {
   transition: transform 140ms var(--ease-out), background-color 140ms, border-color 140ms, opacity 140ms;
-  will-change: transform;
 }
 .btn-press:active {
   transform: scale(0.97);
+}
+
+/* 键盘焦点统一可见 */
+:where(a, button, select, input):focus-visible {
+  outline: 2px solid #38bdf8;
+  outline-offset: 2px;
+}
+
+/* 自带清空按钮，隐藏浏览器原生的 */
+input[type='search']::-webkit-search-cancel-button {
+  display: none;
+}
+
+.scrollbar-none {
+  scrollbar-width: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+/* 屏幕外的卡片先不参与布局与绘制 */
+.vehicle-card {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 540px;
 }
 
 /* Blueprint & Ambient Engineering Patterns */
