@@ -172,7 +172,7 @@ export const ScaleModelView: React.FC<ScaleModelViewProps> = ({
               {/* Model Photo Banner with Showroom Styling */}
               <div className="relative h-48 bg-slate-950 overflow-hidden border-b border-purple-900/40">
                 <ArchiveImage
-                  url={item.model.imageUrl || item.livery.photoUrl}
+                  url={item.model.imageUrl}
                   alt={
                     isModelPhoto(item.model.imageUrl)
                       ? `${item.vehicle.modelName.zh} 展出模型照片，不是 ${item.model.brand} ${item.model.itemCode} 商品`
@@ -194,7 +194,7 @@ export const ScaleModelView: React.FC<ScaleModelViewProps> = ({
                     </span>
                   </div>
                   {/* Collector Diecast Badge */}
-                  {(item.model.imageUrl || item.livery.photoUrl) && (
+                  {item.model.imageUrl && (
                     <span className="text-[10px] font-mono font-semibold px-2 py-0.5 rounded-full bg-indigo-950/90 text-indigo-300 border border-indigo-700/80 backdrop-blur-sm shadow-sm flex items-center space-x-1">
                       <Sparkles className="w-3 h-3 text-indigo-400" />
                       <span>{isModelPhoto(item.model.imageUrl) ? '展出模型（非本商品）' : '真机/真车参考图'}</span>
@@ -203,7 +203,7 @@ export const ScaleModelView: React.FC<ScaleModelViewProps> = ({
                 </div>
 
                 <PhotoNote
-                  url={item.model.imageUrl || item.livery.photoUrl}
+                  url={item.model.imageUrl}
                   className="absolute bottom-10 left-3"
                 />
 

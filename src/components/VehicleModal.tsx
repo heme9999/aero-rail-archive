@@ -484,7 +484,7 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
                             {/* Model photo preview with collector badge */}
                             <div className="relative h-36 bg-slate-950 overflow-hidden border-b border-purple-900/40">
                               <ArchiveImage
-                                url={m.imageUrl || activeLivery.photoUrl}
+                                url={m.imageUrl}
                                 alt={
                                   isModelPhoto(m.imageUrl)
                                     ? `${vehicle.modelName.zh} 展出模型照片，不是 ${m.brand} ${m.itemCode} 商品`
@@ -503,13 +503,13 @@ export const VehicleModal: React.FC<VehicleModalProps> = ({ vehicle, onClose }) 
                                     {m.scale}
                                   </span>
                                 </div>
-                                {(m.imageUrl || activeLivery.photoUrl) && (
+                                {m.imageUrl && (
                                   <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-indigo-950/90 text-indigo-300 border border-indigo-700/80 backdrop-blur-sm">
                                     {isModelPhoto(m.imageUrl) ? '展出模型（非本商品）' : '真机/真车参考图'}
                                   </span>
                                 )}
                               </div>
-                              <PhotoNote url={m.imageUrl || activeLivery.photoUrl} className="absolute bottom-2 left-2 right-2" />
+                              <PhotoNote url={m.imageUrl} className="absolute bottom-2 left-2 right-2" />
                             </div>
 
                             <div className="p-3">

@@ -6202,7 +6202,7 @@ const RAW_VEHICLES: Vehicle[] = [
     ],
   },
 
-  // 75. 阿提哈德航空 波音 787-9 "阿布扎比之面" 梦幻客机 (A6-BLH / A6-XWB / 阿联酋)
+  // 75. 阿提哈德航空 波音 787-9 "阿布扎比之面" 梦幻客机 (A6-BLH / 阿联酋)
   {
     id: 'etihad-787-9',
     category: 'aviation',
@@ -6247,18 +6247,6 @@ const RAW_VEHICLES: Vehicle[] = [
             imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/8/8d/Etihad_Boeing_787-9_Dreamliner_A6-BLH.jpg',
             notes: { zh: 'Phoenix 经典合金模型，超高精度印制尾翼复杂多面体几何渐变色块', en: 'Phoenix 1:400 diecast accurately reproducing the complex Facets of Abu Dhabi pattern.' },
           },
-        ],
-      },
-      {
-        id: 'ey-a35k-50years',
-        name: { zh: '阿联酋建国50周年 "50 Years" 特别纪念彩绘 (A6-XWB)', en: 'Etihad 50 Years of the UAE Commemorative Livery (A6-XWB)' },
-        type: 'special',
-        yearsActive: '2021 - 至今 / Present',
-        operatorId: 'etihad_airways',
-        isRetired: false,
-        description: { zh: '机身后段有金色 "50" 图案和彩色线条。注意：图中的 A6-XWB 是空客 A350-1000，不是波音 787-9。', en: 'A gold "50" with coloured lines on the rear fuselage. Note: A6-XWB is an Airbus A350-1000, not a Boeing 787-9.' },
-        photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/b/b7/Etihad_Airways_%2850_Years_Livery%29%2C_A6-XWB%2C_Airbus_A350-1041.jpg',
-        scaleModels: [
           {
             id: 'av400-ey-a35k-50',
             brand: 'Aviation400',
@@ -6267,8 +6255,8 @@ const RAW_VEHICLES: Vehicle[] = [
             material: { zh: '锌合金 / 压铸全金属', en: 'Diecast Metal Alloy' },
             releaseYear: 2022,
             status: 'available',
-            imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/b/b7/Etihad_Airways_%2850_Years_Livery%29%2C_A6-XWB%2C_Airbus_A350-1041.jpg',
-            notes: { zh: 'Aviation400 旗舰合金 A350-1000 模具，超精密呈现建国 50 周年纪念徽章', en: 'Aviation400 1:400 metal diecast with commemorative 50 Years livery markings.' },
+            imageUrl: '',
+            notes: { zh: '机型未确认：没有找到能证实 AV4076 对应机型和涂装的厂商或零售商页面，暂不配照片。', en: 'Type unconfirmed: no maker or retailer page was found that confirms the aircraft type or livery of AV4076, so no photo is shown.' },
           },
         ],
       },
@@ -6279,6 +6267,59 @@ const RAW_VEHICLES: Vehicle[] = [
         caption: { zh: '2026 年 1 月 10 日，前轮已离地。尾翼和后机身为金、棕、米色多面体图案。', en: 'Taken on 10 January 2026 with the nose wheel off the ground. The tail and rear fuselage carry gold, brown and beige facets.' },
         url: 'https://upload.wikimedia.org/wikipedia/commons/b/bb/Etihad_Airways_Boeing_787-9_A6-BLP_taking_off_Manchester_Airport.jpg',
         tag: { zh: '起飞', en: 'Takeoff' },
+      },
+    ],
+  },
+
+  // 107. 阿提哈德航空 空客 A350-1000 (A6-XWB / A6-XWF / 阿联酋)
+  // 参数来源：空客 A350-1000 官方页面；阿提哈德 2022-03-31 新闻稿与机队页面
+  {
+    id: 'etihad-a350-1000',
+    category: 'aviation',
+    modelName: { zh: '阿提哈德航空 空客 A350-1000', en: 'Etihad Airways Airbus A350-1000' },
+    code: 'A35K-ETD',
+    manufacturer: { zh: '空中客车 (Airbus)', en: 'Airbus' },
+    status: 'active',
+    firstServiceYear: 2022,
+    country: { zh: '阿联酋', en: 'United Arab Emirates' },
+    countryCode: 'AE',
+    operatorIds: ['etihad_airways'],
+    specs: {
+      maxSpeed: 'Mach 0.85 (巡航速度 / Cruise)',
+      capacity: '371 座 (商务舱 44 / 经济舱 327)',
+      rangeOrPower: '16,850 km (空客公布；阿提哈德机队页面标注最远 16,100 km)',
+      length: '73.78 m (翼展 Wingspan: 64.75 m)',
+    },
+    overview: {
+      zh: '2022 年 3 月 31 日，阿提哈德首架 A350-1000（A6-XWB）执行阿布扎比至巴黎的首个商业航班，这也是阿联酋航空公司运营的第一架 A350。客舱有 44 个带滑门的商务舱座位，经济舱 327 座，按 3-3-3 排列。飞机装两台罗尔斯·罗伊斯遄达 XWB-97 发动机。',
+      en: "Etihad's first A350-1000, A6-XWB, flew its inaugural commercial service from Abu Dhabi to Paris on 31 March 2022. It was the first A350 operated by a UAE airline. The cabin has 44 Business seats with sliding doors and 327 Economy seats in a 3-3-3 layout. Two Rolls-Royce Trent XWB-97 engines power the aircraft.",
+    },
+    heroImage: 'https://upload.wikimedia.org/wikipedia/commons/b/b7/Etihad_Airways_%2850_Years_Livery%29%2C_A6-XWB%2C_Airbus_A350-1041.jpg',
+    liveries: [
+      {
+        id: 'ey-a35k-50years',
+        name: { zh: '"Sustainability50" 阿联酋建国 50 周年彩绘 (A6-XWB)', en: '"Sustainability50" UAE 50th Anniversary Livery (A6-XWB)' },
+        type: 'special',
+        yearsActive: '2022 年亮相，现状未确认 / Unveiled 2022, current status unconfirmed',
+        operatorId: 'etihad_airways',
+        isRetired: false,
+        description: { zh: '后机身有金色 "50" 图案和红、绿、黑等色线条。阿提哈德将这架飞机命名为 "Sustainability50"，彩绘纪念阿联酋建国 50 周年，并呼应公司 2050 年净零碳排放的承诺。', en: 'A gold "50" with red, green and black lines on the rear fuselage. Etihad named the aircraft "Sustainability50"; the livery marks the 50th anniversary of the UAE and the airline\'s commitment to net-zero carbon emissions by 2050.' },
+        photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/b/b7/Etihad_Airways_%2850_Years_Livery%29%2C_A6-XWB%2C_Airbus_A350-1041.jpg',
+        scaleModels: [],
+      },
+    ],
+    detailPhotos: [
+      {
+        title: { zh: 'A350-1000 (A6-XWF) 伦敦希思罗机场', en: 'A350-1000 (A6-XWF) at London Heathrow' },
+        caption: { zh: '2022 年 10 月 10 日摄于地面。这架是金、棕、米色多面体标准涂装，没有 "50" 图案。', en: 'On the ground on 10 October 2022. This aircraft wears the standard gold, brown and beige faceted livery, without the "50".' },
+        url: 'https://upload.wikimedia.org/wikipedia/commons/c/cc/Etihad_Airways%2C_A6-XWF%2C_Airbus_A350-1041.jpg',
+        tag: { zh: '标准涂装', en: 'Standard livery' },
+      },
+      {
+        title: { zh: 'A350-1000 (A6-XWB) 降落纽约肯尼迪机场', en: 'A350-1000 (A6-XWB) Landing at New York JFK' },
+        caption: { zh: '2022 年 7 月 9 日，起落架已放下，正进近 22L 跑道，后机身可见 "50" 图案。', en: 'Gear down on approach to runway 22L on 9 July 2022, with the "50" visible on the rear fuselage.' },
+        url: 'https://upload.wikimedia.org/wikipedia/commons/d/d7/A6-XWB_JFK_Landing_22L_EY_A350_1041_Year_Of_The_Fiftieth_Small.png',
+        tag: { zh: '进近', en: 'Approach' },
       },
     ],
   },

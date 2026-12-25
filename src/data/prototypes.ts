@@ -2,7 +2,7 @@ import type { PrototypeInfo } from '../types';
 
 /**
  * 🔬 原型机与试验样车权威数据库 (Prototype & Testbed Archive)
- * 涵盖全系统 106 款载具，针对每一款机型与车型家族精准配备真实首飞/下线原型档案。
+ * 涵盖全系统 107 款载具，针对每一款机型与车型家族精准配备真实首飞/下线原型档案。
  */
 
 export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
@@ -1072,7 +1072,7 @@ export const PROTOTYPE_REGISTRY: Record<string, PrototypeInfo> = {
 };
 
 /**
- * 完整精确的 106 款载具 ID 到原型机/车 Key 的 1 对 1 映射表
+ * 完整精确的 107 款载具 ID 到原型机/车 Key 的 1 对 1 映射表
  * 杜绝任何因为模糊匹配造成的 C919 / CR400BF 误配问题！
  */
 export const VEHICLE_TO_PROTOTYPE_MAP: Record<string, string> = {
@@ -1118,6 +1118,7 @@ export const VEHICLE_TO_PROTOTYPE_MAP: Record<string, string> = {
   'saudia-787-9': 'boeing-787',
   'emirates-a380-800': 'airbus-a380-800',
   'etihad-787-9': 'boeing-787',
+  'etihad-a350-1000': 'airbus-a350-1000',
   'qatar-airways-a350-1000': 'airbus-a350-1000',
   'starflyer-a320': 'airbus-a320',
   'miat-787-9': 'boeing-787',
