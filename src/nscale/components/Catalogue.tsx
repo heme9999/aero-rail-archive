@@ -1,5 +1,5 @@
 import React, { useDeferredValue, useMemo, useState } from 'react';
-import { Search, SearchX } from 'lucide-react';
+import { Camera, Search, SearchX } from 'lucide-react';
 import { CATALOGUE, NO_FILTERS, REGIONS, TYPES, filterEntries, makerById, type NFilters } from '../catalogue';
 import { ModelCard } from './ModelCard';
 
@@ -31,19 +31,22 @@ export const Catalogue: React.FC<Props> = ({ filters, onChange }) => {
       }
       return map;
     };
-    return { region: tally('region'), maker: tally('maker'), type: tally('type') };
+    const photo = filterEntries(CATALOGUE, { ...deferred, photo: '1' }).length;
+    return { region: tally('region'), maker: tally('maker'), type: tally('type'), photo };
   }, [deferred]);
 
   const set = (patch: Partial<NFilters>) => onChange({ ...filters, ...patch });
   const total = (m: Map<string, number>) => [...m.values()].reduce((a, b) => a + b, 0);
-  const active = filters.region !== 'all' || filters.maker !== 'all' || filters.type !== 'all' || filters.q !== '';
+  const active = filters.region !== 'all' || filters.maker !== 'all' || filters.type !== 'all' || filters.photo !== 'all' || filters.q !== '';
+
+  const photoOnly = filters.photo !== 'all';
 
   const regionOptions = [{ id: 'all', label: { zh: '全部', en: 'All' } }, ...REGIONS];
 
   return (
     <div className="space-y-5">
       <div role="search" aria-label="筛选模型 / Filter models" className="rounded-2xl craft-border bg-slate-900/60 p-4 space-y-3">
-        <div className="flex flex-wrap gap-2" role="group" aria-label="原型所在地区 / Prototype region">
+        <div className="flex flex-wrap gap-2" role="group" aria-label="原型所在地区与照片 / Prototype region and photos">
           {regionOptions.map((r) => {
             const on = filters.region === r.id;
             const n = r.id === 'all' ? total(countBy.region) : countBy.region.get(r.id) ?? 0;
@@ -63,6 +66,19 @@ export const Catalogue: React.FC<Props> = ({ filters, onChange }) => {
               </button>
             );
           })}
+          <button
+            type="button"
+            aria-pressed={photoOnly}
+            onClick={() => set({ photo: photoOnly ? 'all' : '1' })}
+            className={`btn-press inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold border cursor-pointer sm:ml-auto ${
+              photoOnly
+                ? 'bg-amber-300 text-slate-950 border-amber-200'
+                : 'bg-slate-900 text-slate-300 border-white/[0.12] hover:border-white/[0.25]'
+            }`}
+          >
+            <Camera className="w-3.5 h-3.5" aria-hidden="true" />
+            有照片 / With photo <span className="tabular-nums font-normal">{countBy.photo}</span>
+          </button>
         </div>
 
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-[1fr_1fr_2fr]">

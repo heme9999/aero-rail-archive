@@ -2,6 +2,7 @@ import React from 'react';
 import { ArrowRight, ExternalLink } from 'lucide-react';
 import { typeLabel, type NEntry } from '../catalogue';
 import type { Bilingual, NModel } from '../types';
+import { PhotoButton, PhotoCredit } from './NPhoto';
 
 const RETAILERS = /(^|\.)(j-scale\.com|modellbahnshop-lippe\.com)$/;
 const isRetailer = (url: string) => RETAILERS.test(new URL(url).hostname);
@@ -32,13 +33,27 @@ const Row: React.FC<{ label: string; value: Bilingual }> = ({ label, value }) =>
 );
 
 export const ModelCard: React.FC<{ entry: NEntry }> = ({ entry }) => {
-  const { model, maker, proto, operator, country, type, nameLang } = entry;
+  const { model, maker, proto, operator, country, type, nameLang, photo, sourcePhoto } = entry;
   const label = typeLabel.get(type)!;
   const set = contents(model);
   const released = year(model);
+  const sourceLabel =
+    sourcePhoto && !photo ? '去来源页看图 / See photo at source'
+    : isRetailer(model.source) ? '零售商页面 / Retailer'
+    : '厂家页面 / Maker';
 
   return (
     <article className="n-card flex flex-col rounded-2xl bg-slate-900/60 craft-border craft-border-hover p-4 transition-colors">
+      {photo && (
+        <figure className="-mx-4 -mt-4 mb-4">
+          <PhotoButton photo={photo} sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw" className="rounded-t-2xl" />
+          <figcaption className="px-4 pt-3 text-xs leading-relaxed text-slate-300">
+            {photo.caption.zh}
+            <span lang="en" className="block text-slate-400">{photo.caption.en}</span>
+            <PhotoCredit photo={photo} />
+          </figcaption>
+        </figure>
+      )}
       <div className="flex items-start justify-between gap-3 text-xs">
         <div className="min-w-0">
           <span className="font-bold text-emerald-300">{maker.name.zh}</span>
@@ -68,10 +83,10 @@ export const ModelCard: React.FC<{ entry: NEntry }> = ({ entry }) => {
           href={model.source}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label={`${maker.name.zh} ${model.itemNo} 的来源页面 / Source page`}
+          aria-label={`${sourceLabel}：${maker.name.zh} ${model.itemNo}`}
           className="inline-flex items-center gap-1 py-1 text-sky-300 hover:text-sky-200 underline underline-offset-4"
         >
-          {isRetailer(model.source) ? '零售商页面 / Retailer' : '厂家页面 / Maker'}
+          {sourceLabel}
           <ExternalLink className="w-3 h-3" aria-hidden="true" />
         </a>
         {model.vehicle && (

@@ -4,8 +4,10 @@ import { N_MODELS_JP } from './data/models-jp';
 import { N_MODELS_NA } from './data/models-na';
 import { N_MAKERS } from './data/makers';
 import { N_OPERATORS } from './data/operators';
+import { MODEL_PHOTOS } from './data/model-photos';
 import { N_PROTOTYPES } from './data/prototypes';
-import type { Bilingual, NMaker, NModel, NOperator, NPrototype, NRegion, NType } from './types';
+import { NO_SOURCE_PHOTO } from './data/source-photos';
+import type { Bilingual, NMaker, NModel, NOperator, NPhoto, NPrototype, NRegion, NType } from './types';
 
 export const REGIONS: { id: NRegion; label: Bilingual }[] = [
   { id: 'JP', label: { zh: '日本', en: 'Japan' } },
@@ -61,6 +63,9 @@ export interface NEntry {
   /** 产品原名的语言，供读屏软件与字体选择 */
   nameLang: 'ja' | 'en';
   text: string;
+  photo?: NPhoto;
+  /** 来源页面有这款模型的实物照 */
+  sourcePhoto: boolean;
 }
 
 export const makerById = new Map(N_MAKERS.map((m) => [m.id, m]));
@@ -80,8 +85,11 @@ function toEntries(region: NRegion, models: NModel[]): NEntry[] {
     const operator = N_OPERATORS[model.op];
     const country = COUNTRIES[operator.country];
     const type: NType = model.starter ? 'starter' : proto.type;
+    const key = `${model.maker}/${model.itemNo}`;
     return {
-      key: `${model.maker}/${model.itemNo}`,
+      key,
+      photo: MODEL_PHOTOS.get(key),
+      sourcePhoto: !NO_SOURCE_PHOTO[model.maker]?.includes(model.itemNo),
       model, region, type, maker, proto, operator, country,
       nameLang: /[぀-ヿ一-鿿]/.test(model.name) ? 'ja' : 'en',
       text: normalize(
@@ -94,29 +102,33 @@ function toEntries(region: NRegion, models: NModel[]): NEntry[] {
   });
 }
 
+/** 有照片的排在前面，其余保持地区顺序 */
 export const CATALOGUE: NEntry[] = [
   ...toEntries('JP', N_MODELS_JP),
   ...toEntries('CN', N_MODELS_CN),
   ...toEntries('EU', N_MODELS_EU),
   ...toEntries('NA', N_MODELS_NA),
-];
+].sort((a, b) => Number(!a.photo) - Number(!b.photo));
 
 export interface NFilters {
   region: string;
   maker: string;
   type: string;
+  /** all 或 1（只看有照片的） */
+  photo: string;
   q: string;
 }
 
-export const NO_FILTERS: NFilters = { region: 'all', maker: 'all', type: 'all', q: '' };
+export const NO_FILTERS: NFilters = { region: 'all', maker: 'all', type: 'all', photo: 'all', q: '' };
 
-export function filterEntries(entries: NEntry[], { region, maker, type, q }: NFilters): NEntry[] {
+export function filterEntries(entries: NEntry[], { region, maker, type, photo, q }: NFilters): NEntry[] {
   const terms = q.split(/\s+/).map(normalize).filter(Boolean);
   return entries.filter(
     (e) =>
       (region === 'all' || e.region === region) &&
       (maker === 'all' || e.model.maker === maker) &&
       (type === 'all' || e.type === type) &&
+      (photo === 'all' || e.photo !== undefined) &&
       terms.every((t) => e.text.includes(t)),
   );
 }

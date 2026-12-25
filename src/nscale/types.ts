@@ -60,6 +60,8 @@ export interface NPhoto {
   /** Commons 存储目录 */
   dir: string;
   width: number;
+  /** 画面很宽，裁成 3:2 会切掉主体，改为完整显示 */
+  wide?: true;
   author: string;
   license: string;
   licenseUrl?: string;

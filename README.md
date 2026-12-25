@@ -60,8 +60,10 @@ npm run images:update  # 同时更新作者与许可信息 (src/data/imageCredit
 N 比例模型专页（`/n-scale`）的数据在 `src/nscale/data/`，修改后检查：
 
 ```bash
-npm run nscale:check   # 必填字段、来源网址、重复货号、引用是否有效
+npm run nscale:check   # 必填字段、来源网址、重复货号、引用、图片许可与路径是否有效
 ```
+
+条目照片在 `model-photos.ts`，只收授权允许转载的模型实拍图；来源页面没有模型照片的条目要记进 `source-photos.ts`。
 
 ---
 

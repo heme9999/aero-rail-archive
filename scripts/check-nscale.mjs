@@ -1,10 +1,11 @@
 // 检查 N 比例模型目录：必填字段、来源网址、重复货号、引用是否有效。
 // 用法: npm run nscale:check
+import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 
 const load = (name) => import(new URL(`../src/nscale/data/${name}.ts`, import.meta.url));
-const [jp, cn, eu, na, { N_MAKERS }, { N_OPERATORS }, { N_PROTOTYPES }, { N_PHOTOS }] = await Promise.all(
-  ['models-jp', 'models-cn', 'models-eu', 'models-na', 'makers', 'operators', 'prototypes', 'photos'].map(load),
+const [jp, cn, eu, na, { N_MAKERS }, { N_OPERATORS }, { N_PROTOTYPES }, { N_PHOTOS }, { MODEL_PHOTOS }, { NO_SOURCE_PHOTO }] = await Promise.all(
+  ['models-jp', 'models-cn', 'models-eu', 'models-na', 'makers', 'operators', 'prototypes', 'photos', 'model-photos', 'source-photos'].map(load),
 );
 const regions = { JP: jp.N_MODELS_JP, CN: cn.N_MODELS_CN, EU: eu.N_MODELS_EU, NA: na.N_MODELS_NA };
 
@@ -101,12 +102,24 @@ for (const m of N_MAKERS) {
   if (!m.name.zh || !m.name.en || !m.intro.zh || !m.intro.en || !m.sources.length) errors.push(`厂家 ${m.id}: 资料不完整`);
   for (const s of m.sources) checkUrl(s.url, `厂家 ${m.id}`);
 }
-for (const [id, p] of Object.entries(N_PHOTOS)) {
-  if (!p.author || !p.license || !p.caption.zh || !p.caption.en) errors.push(`图片 ${id}: 作者、许可或说明缺失`);
+// 只收允许转载和改编的许可，不收 NC、ND
+const LICENSES = /^(CC BY(-SA)? [1-4]\.0|CC0|Public domain)$/;
+for (const [id, p] of [...Object.entries(N_PHOTOS), ...MODEL_PHOTOS]) {
+  const fail = (msg) => errors.push(`图片 ${id}: ${msg}`);
+  if (!p.author || !p.caption.zh || !p.caption.en) fail('作者或说明缺失');
+  if (!LICENSES.test(p.license)) fail(`许可不在名单内 ${p.license}`);
+  if (p.license.startsWith('CC') && !p.licenseUrl) fail('缺少许可链接');
+  const md5 = createHash('md5').update(decodeURIComponent(p.file)).digest('hex');
+  if (p.dir !== `${md5[0]}/${md5.slice(0, 2)}`) fail(`存储目录与文件名不符 ${p.dir}`);
+}
+const keys = new Set(Object.values(regions).flat().map((m) => `${m.maker}/${m.itemNo}`));
+for (const key of MODEL_PHOTOS.keys()) if (!keys.has(key)) errors.push(`模型照片 ${key}: 目录里没有这个条目`);
+for (const [maker, items] of Object.entries(NO_SOURCE_PHOTO)) {
+  for (const item of items) if (!keys.has(`${maker}/${item}`)) errors.push(`来源无照片 ${maker}/${item}: 目录里没有这个条目`);
 }
 
 const total = Object.values(regions).reduce((n, list) => n + list.length, 0);
-console.log(`N 比例模型 ${total} 款：${Object.entries(regions).map(([r, l]) => `${r} ${l.length}`).join('，')}`);
+console.log(`N 比例模型 ${total} 款：${Object.entries(regions).map(([r, l]) => `${r} ${l.length}`).join('，')}；有照片 ${MODEL_PHOTOS.size} 款`);
 for (const e of errors) console.error(e);
 if (errors.length) {
   console.error(`发现 ${errors.length} 个问题`);
